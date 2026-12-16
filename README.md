@@ -1,6 +1,6 @@
 # QBind
 
-The ligand-protein interactions constitute the third activity of the 3D-BioInfo community.  
+The ligand-protein interactions constitute the ligand-protein interaction activity of the 3D-BioInfo ELIXIR community.  
 
 This activity aims to create the conditions necessary for developing large-scale, high-quality, and
 sustainable datasets of ligand-protein complexes. The project is divided into three pipelines: one for
@@ -40,3 +40,8 @@ If you want to use slurm for high demanding processes, uncomment <code>label 'sl
 ## Usage
 
 The [documentation](./doc/documentation.md) for the pipelines is located in the [doc](./doc) folder.
+
+## Acknowledgments
+
+We gratefully acknowledge ELIXIR and the 3D-BioInfo community for their support and contributions. We would especially like to thank everyone who has actively contributed to the development of the QBind pipelines.
+
