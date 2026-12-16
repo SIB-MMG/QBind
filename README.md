@@ -32,7 +32,7 @@ If you do not download the docker image during the installation, you must create
 
 Run the test bash script to check if the pipelines are running correctly.
 <pre>
-<code>bash ./test/test.sh</code>
+<code>bash ./test/run_test.sh</code>
 </pre>
 
 If you want to use slurm for high demanding processes, uncomment <code>label 'slurm_job'</code> lines in [complexes_pipeline.nf](./Complexes/complexes_pipeline.nf) and [proteins_pipeline.nf](./Proteins/proteins_pipeline.nf).
