@@ -1,0 +1,5 @@
+#name [family] resid-ins resname phi psi omega chi1 chi2 chi3 chi4
+4AZEC []  132  GLU        -  109.790  175.838        -        -        -        -
+6UIPA []  132  GLU -129.502  114.335  164.214  -62.979  151.198  -13.411        -
+6UIPC []  132  GLU  -75.379   36.889  179.256  -38.195  145.574    9.809        -
+4AZEA []  132  GLU        -  100.245  163.301        -        -        -        -

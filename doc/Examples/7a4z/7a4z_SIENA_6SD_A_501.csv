@@ -1,0 +1,6 @@
+PDB code;PDB chains;Ligand PDB code;Active site identity;# Active site mutations;# Active site gaps;Backbone RMSD;All atom RMSD;
+2VX3;A ;D15_A_600;1;0;0;0.383029;1.643585;
+6EIJ;A ;B5Z_A_501;1;0;0;0.455771;1.229052;
+6S1I;C ;KR8_C_505;1;0;0;0.370768;0.938885;
+7O7K;B ;6ZV_B_504;1;0;0;0.550105;1.229548;
+7Z5N;E ;3NG_E_501;1;0;0;0.412790;1.019071;

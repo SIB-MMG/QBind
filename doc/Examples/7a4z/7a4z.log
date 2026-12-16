@@ -1,0 +1,98 @@
+3 D B I O I N F O   P I P E L I N E
+===================================
+PDB : 7a4z
+
+-----------------------------------
+
+PDB file found. mmCIF file found.
+
+-----------------------------------
+
+Structure check:
+                                             found
+    Nb protein(s)                                1
+    Nb strand(s)                                 1
+    DNA/RNA                                     No
+    Transmembrane                               No
+    Organism                          Homo sapiens
+    Expression system   Escherichia coli BL21(DE3)
+    Date                                2021-06-30
+    Method                       x-ray diffraction
+
+Structure content check is OK.
+
+-----------------------------------
+
+First quality check:
+                          found | allowed
+    Nb ligand(s)              1 | 2
+    Resolution            1.900 | 2.500
+    Rfree                 0.215 | 0.25
+    R-factor              0.175 | 0.2
+    RSRCC mean            0.915 | >=0.8
+    RSR mean              0.099 | <=0.3
+
+     Ramachandran outliers(%)    Rotamer outliers(%)    Clashscore    Bonds RMSZ    Angles RMSZ
+    --------------------------  ---------------------  ------------  ------------  -------------
+                0                       3.45               4.79          1.05          1.24
+
+First quality check is OK
+
+-----------------------------------
+
+Get ligand files and reactions:
+
+    6SD CIF file found.
+    
+-----------------------------------
+
+Ligand quality check:
+
+    Occupancy of 6SD A 501 is 100.0%.
+    Quality of ligand 6SD A 501 looks good.
+
+Ligand quality check is OK.
+
+-----------------------------------
+
+Second quality check:
+
+    Found 0 crystal contacts for 6SD A 501
+
+Second quality check is OK.
+
+-----------------------------------
+
+Third quality check:
+
+    Density map file retrieved.
+    EDIA looks good.
+
+Third quality check is OK.
+
+Best ligands: 6SD A 501
+
+-----------------------------------
+
+Get files and binding affinity:
+
+    Affinity found.
+    ProToss files retrieved.
+    SIENA ensemble retrieved for 6SD_A_501.
+    PoseEdit diagram retrieved for 6SD_A_501.
+    PDB-redo file found. mmCIF-redo file found.
+    No missing residue close to binding sites
+    PLIP found 12 typed interactions for 6SD_A_501.
+
+-----------------------------------
+
+Mutations and Post Translational Modifications (PTM):
+
+                        found
+    Mutations              10
+    PTM                     2
+
+===================================
+
+Completed at   : 2026-09-07 14:37:09
+

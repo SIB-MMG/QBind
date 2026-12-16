@@ -1,0 +1,2048 @@
+data_7A4Z
+
+_entry.id  7A4Z
+#
+loop_
+_entity.id
+_entity.type
+_entity.src_method
+_entity.pdbx_description
+_entity.formula_weight
+_entity.pdbx_number_of_molecules
+_entity.pdbx_ec
+_entity.pdbx_mutation
+_entity.pdbx_fragment
+_entity.details
+1  polymer      man  "Dual specificity tyrosine-phosphorylation-regulated kinase 1A"  41647.129    1  2.7.12.1  ?  ?  ?  
+2  non-polymer  syn  3-(4-methoxyphenyl)-1~{H}-pyrazol-5-amine                          189.214    1  ?         ?  ?  ?  
+3  water        nat  water                                                               18.015  234  ?         ?  ?  ?  
+#
+loop_
+_struct_asym.id
+_struct_asym.pdbx_blank_PDB_chainid_flag
+_struct_asym.pdbx_modified
+_struct_asym.entity_id
+_struct_asym.details
+A  ?     N  1  ?  
+B  ?     N  2  ?  
+C  ?     N  3  ?  
+#
+_pdbx_vrpt_database.id             PDB
+_pdbx_vrpt_database.code           7A4Z
+_pdbx_vrpt_database.extended_code  pdb_00007a4z
+#
+_pdbx_vrpt_exptl.ordinal  1
+_pdbx_vrpt_exptl.method   x-ray
+#
+_pdbx_vrpt_summary.entry_id                    7A4Z
+_pdbx_vrpt_summary.extended_entry_id           pdb_00007a4z
+_pdbx_vrpt_summary.PDB_deposition_date         2020-08-20
+_pdbx_vrpt_summary.PDB_revision_number         4
+_pdbx_vrpt_summary.PDB_revision_date           2024-11-13
+_pdbx_vrpt_summary.report_creation_date        2026-03-09:10:57
+_pdbx_vrpt_summary.attempted_validation_steps  molprobity,validation-pack,xtriage,eds,mogul,buster-report,validation_schema,percentiles,writexml,writecif,writepdf
+_pdbx_vrpt_summary.ligands_for_buster_report   Y
+#
+loop_
+_pdbx_vrpt_entity.id
+_pdbx_vrpt_entity.type
+_pdbx_vrpt_entity.description
+1  polymer      "Dual specificity tyrosine-phosphorylation-regulated kinase 1A"  
+2  non-polymer  3-(4-methoxyphenyl)-1~{H}-pyrazol-5-amine  
+3  water        water  
+#
+loop_
+_pdbx_vrpt_asym.label_asym_id
+_pdbx_vrpt_asym.entity_id
+A  1  
+B  2  
+C  3  
+#
+loop_
+_pdbx_vrpt_percentile_list.id
+_pdbx_vrpt_percentile_list.range
+_pdbx_vrpt_percentile_list.exp_method
+1  all  x-ray  
+2  1.9  x-ray  
+#
+loop_
+_pdbx_vrpt_percentile_type.id
+_pdbx_vrpt_percentile_type.type
+1  all_atom_clashscore           
+2  Ramachandran_outlier_percent  
+3  rotamer_outliers_percent      
+4  RSRZ_outliers_percent         
+5  R_value_R_free                
+#
+loop_
+_pdbx_vrpt_percentile_conditions.id
+_pdbx_vrpt_percentile_conditions.percentile_list_id
+_pdbx_vrpt_percentile_conditions.type_id
+_pdbx_vrpt_percentile_conditions.rank
+_pdbx_vrpt_percentile_conditions.number_entries_total
+_pdbx_vrpt_percentile_conditions.res_high
+_pdbx_vrpt_percentile_conditions.res_low
+ 1  1  1   54.69  190562     ?     ?  
+ 2  2  1   50.90    8410  1.90  1.90  
+ 3  1  2  100.00  187476     ?     ?  
+ 4  2  2  100.00    8333  1.90  1.90  
+ 5  1  3   32.40  187428     ?     ?  
+ 6  2  3   25.44    8333  1.90  1.90  
+ 7  1  4   30.48  180081     ?     ?  
+ 8  2  4   32.49    7790  1.90  1.90  
+ 9  1  5   68.49  180053     ?     ?  
+10  2  5   65.33    7789  1.90  1.90  
+#
+loop_
+_pdbx_vrpt_percentile_entity_view.ordinal
+_pdbx_vrpt_percentile_entity_view.conditions_id
+_pdbx_vrpt_percentile_entity_view.type_id
+_pdbx_vrpt_percentile_entity_view.label_asym_id
+_pdbx_vrpt_percentile_entity_view.PDB_model_num
+_pdbx_vrpt_percentile_entity_view.entity_id
+_pdbx_vrpt_percentile_entity_view.auth_asym_id
+_pdbx_vrpt_percentile_entity_view.rank
+1  3  2  A  1  1  A  100.00  
+2  4  2  A  1  1  A  100.00  
+3  5  3  A  1  1  A   32.40  
+4  6  3  A  1  1  A   25.44  
+5  7  4  A  1  1  A   30.48  
+6  8  4  A  1  1  A   32.49  
+#
+_pdbx_vrpt_summary_entity_geometry.ordinal          1
+_pdbx_vrpt_summary_entity_geometry.PDB_model_num    1
+_pdbx_vrpt_summary_entity_geometry.entity_id        1
+_pdbx_vrpt_summary_entity_geometry.label_asym_id    A
+_pdbx_vrpt_summary_entity_geometry.auth_asym_id     A
+_pdbx_vrpt_summary_entity_geometry.angles_RMSZ      1.24
+_pdbx_vrpt_summary_entity_geometry.bonds_RMSZ       1.05
+_pdbx_vrpt_summary_entity_geometry.num_bonds_RMSZ   2736
+_pdbx_vrpt_summary_entity_geometry.num_angles_RMSZ  3685
+#
+_pdbx_vrpt_summary_geometry.ordinal                        1
+_pdbx_vrpt_summary_geometry.percent_ramachandran_outliers  0.00
+_pdbx_vrpt_summary_geometry.percent_rotamer_outliers       3.45
+_pdbx_vrpt_summary_geometry.clashscore                     4.79
+_pdbx_vrpt_summary_geometry.num_H_reduce                   2718
+_pdbx_vrpt_summary_geometry.num_bonds_RMSZ                 2736
+_pdbx_vrpt_summary_geometry.bonds_RMSZ                     1.05
+_pdbx_vrpt_summary_geometry.num_angles_RMSZ                3685
+_pdbx_vrpt_summary_geometry.angles_RMSZ                    1.24
+#
+_pdbx_vrpt_summary_diffraction.exp_method                x-ray
+_pdbx_vrpt_summary_diffraction.ordinal                   1
+_pdbx_vrpt_summary_diffraction.bulk_solvent_b            38.023
+_pdbx_vrpt_summary_diffraction.Wilson_B_estimate         28.452
+_pdbx_vrpt_summary_diffraction.I_over_sigma              4.27(1.90A)
+_pdbx_vrpt_summary_diffraction.num_miller_indices        33613
+_pdbx_vrpt_summary_diffraction.bulk_solvent_k            0.362
+_pdbx_vrpt_summary_diffraction.Padilla_Yeates_L_mean     0.494
+_pdbx_vrpt_summary_diffraction.Padilla_Yeates_L2_mean    0.328
+_pdbx_vrpt_summary_diffraction.Fo_Fc_correlation         0.960
+_pdbx_vrpt_summary_diffraction.DCC_R                     0.1847
+_pdbx_vrpt_summary_diffraction.DCC_Rfree                 0.2244
+_pdbx_vrpt_summary_diffraction.EDS_R                     0.1852
+_pdbx_vrpt_summary_diffraction.EDS_res_high              1.90
+_pdbx_vrpt_summary_diffraction.EDS_res_low               25.00
+_pdbx_vrpt_summary_diffraction.Wilson_B_aniso            "[28.463,28.463,28.431,0.000,0.000,0.000]"
+_pdbx_vrpt_summary_diffraction.data_anisotropy           0.001
+_pdbx_vrpt_summary_diffraction.trans_NCS_details         "The largest off-origin peak in the Patterson function is 5.27% of the height of the origin peak. No significant pseudotranslation is detected."
+_pdbx_vrpt_summary_diffraction.B_factor_type             FULL
+_pdbx_vrpt_summary_diffraction.acentric_outliers         0
+_pdbx_vrpt_summary_diffraction.centric_outliers          1
+_pdbx_vrpt_summary_diffraction.data_completeness         98.89
+_pdbx_vrpt_summary_diffraction.number_reflns_R_free      1691
+_pdbx_vrpt_summary_diffraction.percent_free_reflections  4.98
+_pdbx_vrpt_summary_diffraction.percent_RSRZ_outliers     5.45
+_pdbx_vrpt_summary_diffraction.PDB_resolution_high       1.90
+_pdbx_vrpt_summary_diffraction.PDB_resolution_low        25.00
+_pdbx_vrpt_summary_diffraction.PDB_R                     0.1749
+_pdbx_vrpt_summary_diffraction.PDB_Rfree                 0.2151
+_pdbx_vrpt_summary_diffraction.density_fitness_version   1.0.12
+_pdbx_vrpt_summary_diffraction.CCP4_version              "9.0.010 (Gargrove)"
+#
+loop_
+_pdbx_vrpt_model_instance.id
+_pdbx_vrpt_model_instance.PDB_model_num
+_pdbx_vrpt_model_instance.entity_id
+_pdbx_vrpt_model_instance.label_asym_id
+_pdbx_vrpt_model_instance.label_seq_id
+_pdbx_vrpt_model_instance.label_comp_id
+_pdbx_vrpt_model_instance.auth_asym_id
+_pdbx_vrpt_model_instance.auth_seq_id
+_pdbx_vrpt_model_instance.label_alt_id
+_pdbx_vrpt_model_instance.PDB_ins_code
+_pdbx_vrpt_model_instance.count_angle_outliers
+_pdbx_vrpt_model_instance.count_clashes
+_pdbx_vrpt_model_instance.count_symm_clashes
+_pdbx_vrpt_model_instance.count_mogul_bond_outliers
+_pdbx_vrpt_model_instance.count_mogul_angle_outliers
+_pdbx_vrpt_model_instance.count_mogul_torsion_outliers
+_pdbx_vrpt_model_instance.ligand_of_interest
+  1  1  1  A   21  MET  A  147  .  ?        ?     ?     ?     ?     ?     ?  ?     
+  2  1  1  A   22  ILE  A  148  .  ?        ?     ?     ?     ?     ?     ?  ?     
+  3  1  1  A   23  VAL  A  149  .  ?        ?     ?     ?     ?     ?     ?  ?     
+  4  1  1  A   24  LYS  A  150  .  ?        ?     ?     ?     ?     ?     ?  ?     
+  5  1  1  A   25  ASN  A  151  .  ?        ?     ?     ?     ?     ?     ?  ?     
+  6  1  1  A   26  GLY  A  152  .  ?        ?     ?     ?     ?     ?     ?  ?     
+  7  1  1  A   27  GLU  A  153  .  ?        ?     ?     ?     ?     ?     ?  ?     
+  8  1  1  A   28  LYS  A  154  .  ?        ?     ?     ?     ?     ?     ?  ?     
+  9  1  1  A   29  TRP  A  155  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 10  1  1  A   30  MET  A  156  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 11  1  1  A   31  ASP  A  157  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 12  1  1  A   32  ARG  A  158  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 13  1  1  A   33  TYR  A  159  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 14  1  1  A   34  GLU  A  160  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 15  1  1  A   35  ILE  A  161  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 16  1  1  A   36  ASP  A  162  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 17  1  1  A   37  SER  A  163  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 18  1  1  A   38  LEU  A  164  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 19  1  1  A   39  ILE  A  165  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 20  1  1  A   40  GLY  A  166  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 21  1  1  A   41  LYS  A  167  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 22  1  1  A   42  GLY  A  168  .  ?        ?     1     ?     ?     ?     ?  ?     
+ 23  1  1  A   43  SER  A  169  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 24  1  1  A   44  PHE  A  170  .  ?        ?     1     ?     ?     ?     ?  ?     
+ 25  1  1  A   45  GLY  A  171  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 26  1  1  A   46  GLN  A  172  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 27  1  1  A   47  VAL  A  173  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 28  1  1  A   48  VAL  A  174  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 29  1  1  A   49  LYS  A  175  .  ?        ?     1     ?     ?     ?     ?  ?     
+ 30  1  1  A   50  ALA  A  176  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 31  1  1  A   51  TYR  A  177  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 32  1  1  A   52  ASP  A  178  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 33  1  1  A   53  ARG  A  179  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 34  1  1  A   54  VAL  A  180  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 35  1  1  A   55  GLU  A  181  .  ?        ?     ?     1     ?     ?     ?  ?     
+ 36  1  1  A   56  GLN  A  182  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 37  1  1  A   57  GLU  A  183  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 38  1  1  A   58  TRP  A  184  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 39  1  1  A   59  VAL  A  185  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 40  1  1  A   60  ALA  A  186  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 41  1  1  A   61  ILE  A  187  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 42  1  1  A   62  LYS  A  188  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 43  1  1  A   63  ILE  A  189  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 44  1  1  A   64  ILE  A  190  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 45  1  1  A   65  LYS  A  191  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 46  1  1  A   66  ASN  A  192  .  ?        ?     1     ?     ?     ?     ?  ?     
+ 47  1  1  A   67  LYS  A  193  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 48  1  1  A   68  LYS  A  194  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 49  1  1  A   69  ALA  A  195  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 50  1  1  A   70  PHE  A  196  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 51  1  1  A   71  LEU  A  197  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 52  1  1  A   72  ASN  A  198  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 53  1  1  A   73  GLN  A  199  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 54  1  1  A   74  ALA  A  200  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 55  1  1  A   75  GLN  A  201  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 56  1  1  A   76  ILE  A  202  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 57  1  1  A   77  GLU  A  203  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 58  1  1  A   78  VAL  A  204  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 59  1  1  A   79  ARG  A  205  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 60  1  1  A   80  LEU  A  206  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 61  1  1  A   81  LEU  A  207  .  ?        ?     2     ?     ?     ?     ?  ?     
+ 62  1  1  A   82  GLU  A  208  .  ?        ?     2     ?     ?     ?     ?  ?     
+ 63  1  1  A   83  LEU  A  209  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 64  1  1  A   84  MET  A  210  .  ?        ?     2     ?     ?     ?     ?  ?     
+ 65  1  1  A   85  ASN  A  211  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 66  1  1  A   86  LYS  A  212  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 67  1  1  A   87  HIS  A  213  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 68  1  1  A   88  ASP  A  214  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 69  1  1  A   89  THR  A  215  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 70  1  1  A   90  GLU  A  216  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 71  1  1  A   91  MET  A  217  .  ?        ?     4     ?     ?     ?     ?  ?     
+ 72  1  1  A   92  LYS  A  218  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 73  1  1  A   93  TYR  A  219  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 74  1  1  A   94  TYR  A  220  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 75  1  1  A   95  ILE  A  221  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 76  1  1  A   96  VAL  A  222  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 77  1  1  A   97  HIS  A  223  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 78  1  1  A   98  LEU  A  224  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 79  1  1  A   99  LYS  A  225  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 80  1  1  A  100  ARG  A  226  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 81  1  1  A  101  HIS  A  227  .  ?        ?     3     ?     ?     ?     ?  ?     
+ 82  1  1  A  102  PHE  A  228  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 83  1  1  A  103  MET  A  229  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 84  1  1  A  104  PHE  A  230  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 85  1  1  A  105  ARG  A  231  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 86  1  1  A  106  ASN  A  232  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 87  1  1  A  107  HIS  A  233  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 88  1  1  A  108  LEU  A  234  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 89  1  1  A  109  CYS  A  235  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 90  1  1  A  110  LEU  A  236  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 91  1  1  A  111  VAL  A  237  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 92  1  1  A  112  PHE  A  238  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 93  1  1  A  113  GLU  A  239  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 94  1  1  A  114  MET  A  240  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 95  1  1  A  115  LEU  A  241  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 96  1  1  A  116  SER  A  242  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 97  1  1  A  117  TYR  A  243  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 98  1  1  A  118  ASN  A  244  .  ?        ?     ?     ?     ?     ?     ?  ?     
+ 99  1  1  A  119  LEU  A  245  .  ?        ?     ?     ?     ?     ?     ?  ?     
+100  1  1  A  120  TYR  A  246  .  ?        ?     ?     ?     ?     ?     ?  ?     
+101  1  1  A  121  ASP  A  247  .  ?        ?     1     ?     ?     ?     ?  ?     
+102  1  1  A  122  LEU  A  248  .  ?        ?     1     ?     ?     ?     ?  ?     
+103  1  1  A  123  LEU  A  249  .  ?        ?     2     ?     ?     ?     ?  ?     
+104  1  1  A  124  ARG  A  250  .  ?        ?     ?     ?     ?     ?     ?  ?     
+105  1  1  A  125  ASN  A  251  .  ?        ?     ?     ?     ?     ?     ?  ?     
+106  1  1  A  126  THR  A  252  .  ?        ?     ?     ?     ?     ?     ?  ?     
+107  1  1  A  127  ASN  A  253  .  ?        ?     ?     ?     ?     ?     ?  ?     
+108  1  1  A  128  PHE  A  254  .  ?        ?     ?     ?     ?     ?     ?  ?     
+109  1  1  A  129  ARG  A  255  .  ?        ?     ?     ?     ?     ?     ?  ?     
+110  1  1  A  130  GLY  A  256  .  ?        ?     ?     ?     ?     ?     ?  ?     
+111  1  1  A  131  VAL  A  257  .  ?        ?     ?     ?     ?     ?     ?  ?     
+112  1  1  A  132  SER  A  258  .  ?        ?     ?     ?     ?     ?     ?  ?     
+113  1  1  A  133  LEU  A  259  .  ?        ?     ?     ?     ?     ?     ?  ?     
+114  1  1  A  134  ASN  A  260  .  ?        ?     ?     ?     ?     ?     ?  ?     
+115  1  1  A  135  LEU  A  261  .  ?        ?     ?     ?     ?     ?     ?  ?     
+116  1  1  A  136  THR  A  262  .  ?        ?     ?     ?     ?     ?     ?  ?     
+117  1  1  A  137  ARG  A  263  .  ?        ?     ?     ?     ?     ?     ?  ?     
+118  1  1  A  138  LYS  A  264  .  ?        ?     ?     ?     ?     ?     ?  ?     
+119  1  1  A  139  PHE  A  265  .  ?        ?     ?     ?     ?     ?     ?  ?     
+120  1  1  A  140  ALA  A  266  .  ?        ?     ?     ?     ?     ?     ?  ?     
+121  1  1  A  141  GLN  A  267  .  ?        ?     ?     ?     ?     ?     ?  ?     
+122  1  1  A  142  GLN  A  268  .  ?        ?     ?     ?     ?     ?     ?  ?     
+123  1  1  A  143  MET  A  269  .  ?        ?     ?     ?     ?     ?     ?  ?     
+124  1  1  A  144  CYS  A  270  .  ?        ?     ?     ?     ?     ?     ?  ?     
+125  1  1  A  145  THR  A  271  .  ?        ?     3     ?     ?     ?     ?  ?     
+126  1  1  A  146  ALA  A  272  .  ?        ?     ?     ?     ?     ?     ?  ?     
+127  1  1  A  147  LEU  A  273  .  ?        ?     ?     ?     ?     ?     ?  ?     
+128  1  1  A  148  LEU  A  274  .  ?        ?     1     ?     ?     ?     ?  ?     
+129  1  1  A  149  PHE  A  275  .  ?        ?     ?     ?     ?     ?     ?  ?     
+130  1  1  A  150  LEU  A  276  .  ?        ?     ?     ?     ?     ?     ?  ?     
+131  1  1  A  151  ALA  A  277  .  ?        ?     ?     ?     ?     ?     ?  ?     
+132  1  1  A  152  THR  A  278  .  ?        ?     ?     ?     ?     ?     ?  ?     
+133  1  1  A  153  PRO  A  279  .  ?        ?     ?     ?     ?     ?     ?  ?     
+134  1  1  A  154  GLU  A  280  .  ?        ?     ?     ?     ?     ?     ?  ?     
+135  1  1  A  155  LEU  A  281  .  ?        ?     ?     ?     ?     ?     ?  ?     
+136  1  1  A  156  SER  A  282  .  ?        ?     ?     ?     ?     ?     ?  ?     
+137  1  1  A  157  ILE  A  283  .  ?        ?     ?     ?     ?     ?     ?  ?     
+138  1  1  A  158  ILE  A  284  .  ?        ?     ?     ?     ?     ?     ?  ?     
+139  1  1  A  159  HIS  A  285  .  ?        ?     ?     ?     ?     ?     ?  ?     
+140  1  1  A  160  CYS  A  286  .  ?        ?     ?     ?     ?     ?     ?  ?     
+141  1  1  A  161  ASP  A  287  .  ?        ?     ?     ?     ?     ?     ?  ?     
+142  1  1  A  162  LEU  A  288  .  ?        ?     ?     ?     ?     ?     ?  ?     
+143  1  1  A  163  LYS  A  289  .  ?        ?     ?     ?     ?     ?     ?  ?     
+144  1  1  A  164  PRO  A  290  .  ?        ?     ?     ?     ?     ?     ?  ?     
+145  1  1  A  165  GLU  A  291  .  ?        ?     ?     ?     ?     ?     ?  ?     
+146  1  1  A  166  ASN  A  292  .  ?        ?     ?     ?     ?     ?     ?  ?     
+147  1  1  A  167  ILE  A  293  .  ?        ?     ?     ?     ?     ?     ?  ?     
+148  1  1  A  168  LEU  A  294  .  ?        ?     ?     ?     ?     ?     ?  ?     
+149  1  1  A  169  LEU  A  295  .  ?        ?     ?     ?     ?     ?     ?  ?     
+150  1  1  A  170  CYS  A  296  .  ?        ?     ?     ?     ?     ?     ?  ?     
+151  1  1  A  171  ASN  A  297  .  ?        ?     ?     ?     ?     ?     ?  ?     
+152  1  1  A  172  PRO  A  298  .  ?        ?     ?     ?     ?     ?     ?  ?     
+153  1  1  A  173  LYS  A  299  .  ?        ?     ?     ?     ?     ?     ?  ?     
+154  1  1  A  174  ARG  A  300  .  ?        ?     ?     ?     ?     ?     ?  ?     
+155  1  1  A  175  SER  A  301  .  ?        ?     ?     ?     ?     ?     ?  ?     
+156  1  1  A  176  ALA  A  302  .  ?        ?     ?     ?     ?     ?     ?  ?     
+157  1  1  A  177  ILE  A  303  .  ?        ?     ?     ?     ?     ?     ?  ?     
+158  1  1  A  178  LYS  A  304  .  ?        ?     ?     ?     ?     ?     ?  ?     
+159  1  1  A  179  ILE  A  305  .  ?        ?     ?     ?     ?     ?     ?  ?     
+160  1  1  A  180  VAL  A  306  .  ?        ?     ?     ?     ?     ?     ?  ?     
+161  1  1  A  181  ASP  A  307  .  ?        ?     ?     ?     ?     ?     ?  ?     
+162  1  1  A  182  PHE  A  308  .  ?        ?     ?     ?     ?     ?     ?  ?     
+163  1  1  A  183  GLY  A  309  .  ?        ?     ?     ?     ?     ?     ?  ?     
+164  1  1  A  184  SER  A  310  .  ?        ?     ?     ?     ?     ?     ?  ?     
+165  1  1  A  185  SER  A  311  .  ?        ?     ?     ?     ?     ?     ?  ?     
+166  1  1  A  186  CYS  A  312  .  ?        ?     ?     ?     ?     ?     ?  ?     
+167  1  1  A  187  GLN  A  313  .  ?        ?     ?     ?     ?     ?     ?  ?     
+168  1  1  A  188  LEU  A  314  .  ?        ?     ?     ?     ?     ?     ?  ?     
+169  1  1  A  189  GLY  A  315  .  ?        ?     ?     ?     ?     ?     ?  ?     
+170  1  1  A  190  GLN  A  316  .  ?        ?     1     ?     ?     ?     ?  ?     
+171  1  1  A  191  ARG  A  317  .  ?        ?     1     ?     ?     ?     ?  ?     
+172  1  1  A  192  ILE  A  318  .  ?        ?     ?     ?     ?     ?     ?  ?     
+173  1  1  A  193  TYR  A  319  .  ?        ?     ?     ?     ?     ?     ?  ?     
+174  1  1  A  194  GLN  A  320  .  ?        ?     ?     ?     ?     ?     ?  ?     
+175  1  1  A  195  PTR  A  321  .  ?        ?     ?     ?     1     1     1  ?     
+176  1  1  A  196  ILE  A  322  .  ?        ?     ?     ?     ?     ?     ?  ?     
+177  1  1  A  197  GLN  A  323  .  ?        ?     ?     ?     ?     ?     ?  ?     
+178  1  1  A  198  SER  A  324  .  ?        ?     ?     ?     ?     ?     ?  ?     
+179  1  1  A  199  ARG  A  325  .  ?        ?     ?     ?     ?     ?     ?  ?     
+180  1  1  A  200  PHE  A  326  .  ?        ?     ?     ?     ?     ?     ?  ?     
+181  1  1  A  201  TYR  A  327  .  ?        ?     ?     ?     ?     ?     ?  ?     
+182  1  1  A  202  ARG  A  328  .  ?        ?     ?     ?     ?     ?     ?  ?     
+183  1  1  A  203  SER  A  329  .  ?        ?     ?     ?     ?     ?     ?  ?     
+184  1  1  A  204  PRO  A  330  .  ?        ?     ?     ?     ?     ?     ?  ?     
+185  1  1  A  205  GLU  A  331  .  ?        ?     ?     ?     ?     ?     ?  ?     
+186  1  1  A  206  VAL  A  332  .  ?        ?     ?     ?     ?     ?     ?  ?     
+187  1  1  A  207  LEU  A  333  .  ?        ?     ?     ?     ?     ?     ?  ?     
+188  1  1  A  208  LEU  A  334  .  ?        ?     ?     ?     ?     ?     ?  ?     
+189  1  1  A  209  GLY  A  335  .  ?        ?     ?     ?     ?     ?     ?  ?     
+190  1  1  A  210  MET  A  336  .  ?        ?     ?     ?     ?     ?     ?  ?     
+191  1  1  A  211  PRO  A  337  .  ?        ?     ?     ?     ?     ?     ?  ?     
+192  1  1  A  212  TYR  A  338  .  ?        ?     ?     ?     ?     ?     ?  ?     
+193  1  1  A  213  ASP  A  339  .  ?        ?     ?     ?     ?     ?     ?  ?     
+194  1  1  A  214  LEU  A  340  .  ?        ?     ?     ?     ?     ?     ?  ?     
+195  1  1  A  215  ALA  A  341  .  ?        ?     ?     ?     ?     ?     ?  ?     
+196  1  1  A  216  ILE  A  342  .  ?        ?     ?     ?     ?     ?     ?  ?     
+197  1  1  A  217  ASP  A  343  .  ?        ?     ?     ?     ?     ?     ?  ?     
+198  1  1  A  218  MET  A  344  .  ?        ?     ?     ?     ?     ?     ?  ?     
+199  1  1  A  219  TRP  A  345  .  ?        ?     ?     ?     ?     ?     ?  ?     
+200  1  1  A  220  SER  A  346  .  ?        ?     ?     ?     ?     ?     ?  ?     
+201  1  1  A  221  LEU  A  347  .  ?        ?     ?     ?     ?     ?     ?  ?     
+202  1  1  A  222  GLY  A  348  .  ?        ?     ?     ?     ?     ?     ?  ?     
+203  1  1  A  223  CYS  A  349  .  ?        ?     ?     ?     ?     ?     ?  ?     
+204  1  1  A  224  ILE  A  350  .  ?        ?     ?     ?     ?     ?     ?  ?     
+205  1  1  A  225  LEU  A  351  .  ?        ?     ?     ?     ?     ?     ?  ?     
+206  1  1  A  226  VAL  A  352  .  ?        ?     ?     ?     ?     ?     ?  ?     
+207  1  1  A  227  GLU  A  353  .  ?        ?     ?     ?     ?     ?     ?  ?     
+208  1  1  A  228  MET  A  354  .  ?        ?     ?     ?     ?     ?     ?  ?     
+209  1  1  A  229  HIS  A  355  .  ?        ?     ?     ?     ?     ?     ?  ?     
+210  1  1  A  230  THR  A  356  .  ?        ?     ?     ?     ?     ?     ?  ?     
+211  1  1  A  231  GLY  A  357  .  ?        ?     ?     ?     ?     ?     ?  ?     
+212  1  1  A  232  GLU  A  358  .  ?        ?     ?     ?     ?     ?     ?  ?     
+213  1  1  A  233  PRO  A  359  .  ?        ?     ?     ?     ?     ?     ?  ?     
+214  1  1  A  234  LEU  A  360  .  ?        ?     ?     ?     ?     ?     ?  ?     
+215  1  1  A  235  PHE  A  361  .  ?        ?     ?     ?     ?     ?     ?  ?     
+216  1  1  A  236  SER  A  362  .  ?        ?     ?     ?     ?     ?     ?  ?     
+217  1  1  A  237  GLY  A  363  .  ?        ?     ?     ?     ?     ?     ?  ?     
+218  1  1  A  238  ALA  A  364  .  ?        ?     ?     ?     ?     ?     ?  ?     
+219  1  1  A  239  ASN  A  365  .  ?        ?     ?     ?     ?     ?     ?  ?     
+220  1  1  A  240  GLU  A  366  .  ?        ?     ?     ?     ?     ?     ?  ?     
+221  1  1  A  241  VAL  A  367  .  ?        ?     ?     ?     ?     ?     ?  ?     
+222  1  1  A  242  ASP  A  368  .  ?        ?     ?     ?     ?     ?     ?  ?     
+223  1  1  A  243  GLN  A  369  .  ?        ?     ?     ?     ?     ?     ?  ?     
+224  1  1  A  244  MET  A  370  .  ?        ?     ?     ?     ?     ?     ?  ?     
+225  1  1  A  245  ASN  A  371  .  ?        ?     ?     ?     ?     ?     ?  ?     
+226  1  1  A  246  LYS  A  372  .  ?        ?     ?     ?     ?     ?     ?  ?     
+227  1  1  A  247  ILE  A  373  .  ?        ?     ?     ?     ?     ?     ?  ?     
+228  1  1  A  248  VAL  A  374  .  ?        ?     ?     ?     ?     ?     ?  ?     
+229  1  1  A  249  GLU  A  375  .  ?        ?     ?     ?     ?     ?     ?  ?     
+230  1  1  A  250  VAL  A  376  .  ?        ?     1     ?     ?     ?     ?  ?     
+231  1  1  A  251  LEU  A  377  .  ?        ?     ?     ?     ?     ?     ?  ?     
+232  1  1  A  252  GLY  A  378  .  ?        ?     ?     ?     ?     ?     ?  ?     
+233  1  1  A  253  ILE  A  379  .  ?        ?     ?     ?     ?     ?     ?  ?     
+234  1  1  A  254  PRO  A  380  .  ?        ?     ?     ?     ?     ?     ?  ?     
+235  1  1  A  255  PRO  A  381  .  ?        ?     ?     ?     ?     ?     ?  ?     
+236  1  1  A  256  ALA  A  382  .  ?        ?     ?     ?     ?     ?     ?  ?     
+237  1  1  A  257  HIS  A  383  .  ?        ?     ?     ?     ?     ?     ?  ?     
+238  1  1  A  258  ILE  A  384  .  ?        ?     ?     ?     ?     ?     ?  ?     
+239  1  1  A  259  LEU  A  385  .  ?        ?     ?     ?     ?     ?     ?  ?     
+240  1  1  A  260  ASP  A  386  .  ?        ?     ?     ?     ?     ?     ?  ?     
+241  1  1  A  261  GLN  A  387  .  ?        ?     ?     ?     ?     ?     ?  ?     
+242  1  1  A  262  ALA  A  388  .  ?        ?     ?     ?     ?     ?     ?  ?     
+243  1  1  A  263  PRO  A  389  .  ?        ?     ?     ?     ?     ?     ?  ?     
+244  1  1  A  264  LYS  A  390  .  ?        ?     1     ?     ?     ?     ?  ?     
+245  1  1  A  265  ALA  A  391  .  ?        ?     ?     ?     ?     ?     ?  ?     
+246  1  1  A  266  ARG  A  392  .  ?        ?     1     ?     ?     ?     ?  ?     
+247  1  1  A  267  LYS  A  393  .  ?        ?     2     ?     ?     ?     ?  ?     
+248  1  1  A  268  PHE  A  394  .  ?        ?     ?     ?     ?     ?     ?  ?     
+249  1  1  A  269  PHE  A  395  .  ?        ?     ?     ?     ?     ?     ?  ?     
+250  1  1  A  270  GLU  A  396  .  ?        ?     ?     ?     ?     ?     ?  ?     
+251  1  1  A  271  LYS  A  397  .  ?        ?     ?     ?     ?     ?     ?  ?     
+252  1  1  A  272  LEU  A  398  .  ?        ?     3     ?     ?     ?     ?  ?     
+253  1  1  A  273  PRO  A  399  .  ?        ?     2     ?     ?     ?     ?  ?     
+254  1  1  A  274  ASP  A  400  .  ?        ?     ?     ?     ?     ?     ?  ?     
+255  1  1  A  275  GLY  A  401  .  ?        ?     ?     ?     ?     ?     ?  ?     
+256  1  1  A  276  THR  A  402  .  ?        ?     ?     ?     ?     ?     ?  ?     
+257  1  1  A  277  TRP  A  403  .  ?        ?     ?     ?     ?     ?     ?  ?     
+258  1  1  A  278  ASN  A  404  .  ?        ?     1     ?     ?     ?     ?  ?     
+259  1  1  A  279  LEU  A  405  .  ?        ?     ?     ?     ?     ?     ?  ?     
+260  1  1  A  280  LYS  A  406  .  ?        ?     1     ?     ?     ?     ?  ?     
+261  1  1  A  281  LYS  A  407  .  ?        ?     ?     ?     ?     ?     ?  ?     
+262  1  1  A  282  THR  A  408  .  ?        ?     1     ?     ?     ?     ?  ?     
+263  1  1  A  283  LYS  A  409  .  ?        ?     ?     ?     ?     ?     ?  ?     
+264  1  1  A  284  ASP  A  410  .  ?        ?     ?     ?     ?     ?     ?  ?     
+265  1  1  A  289  TYR  A  415  .  ?        ?     ?     ?     ?     ?     ?  ?     
+266  1  1  A  290  LYS  A  416  .  ?        ?     ?     ?     ?     ?     ?  ?     
+267  1  1  A  291  PRO  A  417  .  ?        ?     ?     ?     ?     ?     ?  ?     
+268  1  1  A  292  PRO  A  418  .  ?        ?     ?     ?     ?     ?     ?  ?     
+269  1  1  A  293  GLY  A  419  .  ?        ?     ?     ?     ?     ?     ?  ?     
+270  1  1  A  294  THR  A  420  .  ?        ?     ?     ?     ?     ?     ?  ?     
+271  1  1  A  295  ARG  A  421  .  ?        ?     1     ?     ?     ?     ?  ?     
+272  1  1  A  296  LYS  A  422  .  ?        ?     ?     ?     ?     ?     ?  ?     
+273  1  1  A  297  LEU  A  423  .  ?        ?     ?     ?     ?     ?     ?  ?     
+274  1  1  A  298  HIS  A  424  .  ?        ?     ?     ?     ?     ?     ?  ?     
+275  1  1  A  299  ASN  A  425  .  ?        ?     ?     ?     ?     ?     ?  ?     
+276  1  1  A  300  ILE  A  426  .  ?        ?     ?     ?     ?     ?     ?  ?     
+277  1  1  A  301  LEU  A  427  .  ?        ?     ?     ?     ?     ?     ?  ?     
+278  1  1  A  302  GLY  A  428  .  ?        ?     ?     ?     ?     ?     ?  ?     
+279  1  1  A  303  VAL  A  429  .  ?        ?     ?     ?     ?     ?     ?  ?     
+280  1  1  A  304  GLU  A  430  .  ?        ?     ?     ?     ?     ?     ?  ?     
+281  1  1  A  305  THR  A  431  .  ?        ?     ?     ?     ?     ?     ?  ?     
+282  1  1  A  306  GLY  A  432  .  ?        ?     ?     ?     ?     ?     ?  ?     
+283  1  1  A  307  GLY  A  433  .  ?        ?     ?     ?     ?     ?     ?  ?     
+284  1  1  A  308  PRO  A  434  .  ?        ?     ?     ?     ?     ?     ?  ?     
+285  1  1  A  309  GLY  A  435  .  ?        ?     ?     ?     ?     ?     ?  ?     
+286  1  1  A  310  GLY  A  436  .  ?        ?     ?     ?     ?     ?     ?  ?     
+287  1  1  A  311  ARG  A  437  .  ?        ?     ?     ?     ?     ?     ?  ?     
+288  1  1  A  312  ARG  A  438  .  ?        ?     ?     ?     ?     ?     ?  ?     
+289  1  1  A  313  ALA  A  439  .  ?        ?     ?     ?     ?     ?     ?  ?     
+290  1  1  A  314  GLY  A  440  .  ?        ?     ?     ?     ?     ?     ?  ?     
+291  1  1  A  315  GLU  A  441  .  ?        ?     ?     ?     ?     ?     ?  ?     
+292  1  1  A  316  SER  A  442  .  ?        ?     ?     ?     ?     ?     ?  ?     
+293  1  1  A  317  GLY  A  443  .  ?        ?     ?     ?     ?     ?     ?  ?     
+294  1  1  A  318  HIS  A  444  .  ?        ?     ?     ?     ?     ?     ?  ?     
+295  1  1  A  319  THR  A  445  .  ?        ?     ?     ?     ?     ?     ?  ?     
+296  1  1  A  320  VAL  A  446  .  ?        1     ?     ?     ?     ?     ?  ?     
+297  1  1  A  321  ALA  A  447  .  ?        ?     ?     ?     ?     ?     ?  ?     
+298  1  1  A  322  ASP  A  448  .  ?        ?     ?     ?     ?     ?     ?  ?     
+299  1  1  A  323  TYR  A  449  .  ?        ?     ?     ?     ?     ?     ?  ?     
+300  1  1  A  324  LEU  A  450  .  ?        ?     ?     ?     ?     ?     ?  ?     
+301  1  1  A  325  LYS  A  451  .  ?        ?     ?     ?     ?     ?     ?  ?     
+302  1  1  A  326  PHE  A  452  .  ?        ?     ?     ?     ?     ?     ?  ?     
+303  1  1  A  327  LYS  A  453  .  ?        ?     ?     ?     ?     ?     ?  ?     
+304  1  1  A  328  ASP  A  454  .  ?        ?     ?     ?     ?     ?     ?  ?     
+305  1  1  A  329  LEU  A  455  .  ?        ?     ?     ?     ?     ?     ?  ?     
+306  1  1  A  330  ILE  A  456  .  ?        ?     ?     ?     ?     ?     ?  ?     
+307  1  1  A  331  LEU  A  457  .  ?        ?     ?     ?     ?     ?     ?  ?     
+308  1  1  A  332  ARG  A  458  .  ?        ?     1     ?     ?     ?     ?  ?     
+309  1  1  A  333  MET  A  459  .  ?        ?     ?     ?     ?     ?     ?  ?     
+310  1  1  A  334  LEU  A  460  .  ?        ?     ?     ?     ?     ?     ?  ?     
+311  1  1  A  335  ASP  A  461  .  ?        ?     ?     ?     ?     ?     ?  ?     
+312  1  1  A  336  TYR  A  462  .  ?        ?     ?     ?     ?     ?     ?  ?     
+313  1  1  A  337  ASP  A  463  .  ?        ?     ?     ?     ?     ?     ?  ?     
+314  1  1  A  338  PRO  A  464  .  ?        ?     ?     ?     ?     ?     ?  ?     
+315  1  1  A  339  LYS  A  465  .  ?        ?     ?     ?     ?     ?     ?  ?     
+316  1  1  A  340  THR  A  466  .  ?        ?     ?     ?     ?     ?     ?  ?     
+317  1  1  A  341  ARG  A  467  .  ?        ?     ?     ?     ?     ?     ?  ?     
+318  1  1  A  342  ILE  A  468  .  ?        ?     1     ?     ?     ?     ?  ?     
+319  1  1  A  343  GLN  A  469  .  ?        1     ?     ?     ?     ?     ?  ?     
+320  1  1  A  344  PRO  A  470  .  ?        ?     ?     ?     ?     ?     ?  ?     
+321  1  1  A  345  TYR  A  471  .  ?        ?     ?     ?     ?     ?     ?  ?     
+322  1  1  A  346  TYR  A  472  .  ?        ?     ?     1     ?     ?     ?  ?     
+323  1  1  A  347  ALA  A  473  .  ?        ?     ?     ?     ?     ?     ?  ?     
+324  1  1  A  348  LEU  A  474  .  ?        ?     ?     ?     ?     ?     ?  ?     
+325  1  1  A  349  GLN  A  475  .  ?        ?     ?     ?     ?     ?     ?  ?     
+326  1  1  A  350  HIS  A  476  .  ?        ?     ?     ?     ?     ?     ?  ?     
+327  1  1  A  351  SER  A  477  .  ?        ?     ?     ?     ?     ?     ?  ?     
+328  1  1  A  352  PHE  A  478  .  ?        ?     ?     ?     ?     ?     ?  ?     
+329  1  1  A  353  PHE  A  479  .  ?        ?     ?     ?     ?     ?     ?  ?     
+330  1  1  A  354  LYS  A  480  .  ?        ?     ?     ?     ?     ?     ?  ?     
+331  1  1  A  355  LYS  A  481  .  ?        ?     ?     ?     ?     ?     ?  ?     
+332  1  2  B    .  6SD  A  501  .  ?        ?     ?     ?     1     2     ?  Y     
+333  1  3  C    .  HOH  A  601  .  ?        ?     1     ?     ?     ?     ?  ?     
+334  1  3  C    .  HOH  A  602  .  ?        ?     1     ?     ?     ?     ?  ?     
+335  1  3  C    .  HOH  A  603  .  ?        ?     1     ?     ?     ?     ?  ?     
+336  1  3  C    .  HOH  A  604  .  ?        ?     1     ?     ?     ?     ?  ?     
+337  1  3  C    .  HOH  A  605  .  ?        ?     ?     ?     ?     ?     ?  ?     
+338  1  3  C    .  HOH  A  606  .  ?        ?     1     ?     ?     ?     ?  ?     
+339  1  3  C    .  HOH  A  607  .  ?        ?     1     ?     ?     ?     ?  ?     
+340  1  3  C    .  HOH  A  608  .  ?        ?     ?     ?     ?     ?     ?  ?     
+341  1  3  C    .  HOH  A  609  .  ?        ?     ?     ?     ?     ?     ?  ?     
+342  1  3  C    .  HOH  A  610  .  ?        ?     ?     ?     ?     ?     ?  ?     
+343  1  3  C    .  HOH  A  611  .  ?        ?     ?     ?     ?     ?     ?  ?     
+344  1  3  C    .  HOH  A  612  .  ?        ?     ?     ?     ?     ?     ?  ?     
+345  1  3  C    .  HOH  A  613  .  ?        ?     ?     ?     ?     ?     ?  ?     
+346  1  3  C    .  HOH  A  614  .  ?        ?     ?     ?     ?     ?     ?  ?     
+347  1  3  C    .  HOH  A  615  .  ?        ?     ?     ?     ?     ?     ?  ?     
+348  1  3  C    .  HOH  A  616  .  ?        ?     ?     ?     ?     ?     ?  ?     
+349  1  3  C    .  HOH  A  617  .  ?        ?     ?     ?     ?     ?     ?  ?     
+350  1  3  C    .  HOH  A  618  .  ?        ?     ?     ?     ?     ?     ?  ?     
+351  1  3  C    .  HOH  A  619  .  ?        ?     ?     ?     ?     ?     ?  ?     
+352  1  3  C    .  HOH  A  620  .  ?        ?     ?     ?     ?     ?     ?  ?     
+353  1  3  C    .  HOH  A  621  .  ?        ?     ?     ?     ?     ?     ?  ?     
+354  1  3  C    .  HOH  A  622  .  ?        ?     ?     ?     ?     ?     ?  ?     
+355  1  3  C    .  HOH  A  623  .  ?        ?     ?     ?     ?     ?     ?  ?     
+356  1  3  C    .  HOH  A  624  .  ?        ?     ?     ?     ?     ?     ?  ?     
+357  1  3  C    .  HOH  A  625  .  ?        ?     ?     ?     ?     ?     ?  ?     
+358  1  3  C    .  HOH  A  626  .  ?        ?     ?     ?     ?     ?     ?  ?     
+359  1  3  C    .  HOH  A  627  .  ?        ?     ?     ?     ?     ?     ?  ?     
+360  1  3  C    .  HOH  A  628  .  ?        ?     ?     ?     ?     ?     ?  ?     
+361  1  3  C    .  HOH  A  629  .  ?        ?     ?     ?     ?     ?     ?  ?     
+362  1  3  C    .  HOH  A  630  .  ?        ?     ?     ?     ?     ?     ?  ?     
+363  1  3  C    .  HOH  A  631  .  ?        ?     ?     ?     ?     ?     ?  ?     
+364  1  3  C    .  HOH  A  632  .  ?        ?     ?     ?     ?     ?     ?  ?     
+365  1  3  C    .  HOH  A  633  .  ?        ?     ?     ?     ?     ?     ?  ?     
+366  1  3  C    .  HOH  A  634  .  ?        ?     ?     ?     ?     ?     ?  ?     
+367  1  3  C    .  HOH  A  635  .  ?        ?     ?     ?     ?     ?     ?  ?     
+368  1  3  C    .  HOH  A  636  .  ?        ?     ?     ?     ?     ?     ?  ?     
+369  1  3  C    .  HOH  A  637  .  ?        ?     ?     ?     ?     ?     ?  ?     
+370  1  3  C    .  HOH  A  638  .  ?        ?     ?     ?     ?     ?     ?  ?     
+371  1  3  C    .  HOH  A  639  .  ?        ?     ?     ?     ?     ?     ?  ?     
+372  1  3  C    .  HOH  A  640  .  ?        ?     ?     ?     ?     ?     ?  ?     
+373  1  3  C    .  HOH  A  641  .  ?        ?     ?     ?     ?     ?     ?  ?     
+374  1  3  C    .  HOH  A  642  .  ?        ?     ?     ?     ?     ?     ?  ?     
+375  1  3  C    .  HOH  A  643  .  ?        ?     ?     ?     ?     ?     ?  ?     
+376  1  3  C    .  HOH  A  644  .  ?        ?     ?     ?     ?     ?     ?  ?     
+377  1  3  C    .  HOH  A  645  .  ?        ?     ?     ?     ?     ?     ?  ?     
+378  1  3  C    .  HOH  A  646  .  ?        ?     ?     ?     ?     ?     ?  ?     
+379  1  3  C    .  HOH  A  647  .  ?        ?     ?     ?     ?     ?     ?  ?     
+380  1  3  C    .  HOH  A  648  .  ?        ?     ?     ?     ?     ?     ?  ?     
+381  1  3  C    .  HOH  A  649  .  ?        ?     ?     ?     ?     ?     ?  ?     
+382  1  3  C    .  HOH  A  650  .  ?        ?     ?     ?     ?     ?     ?  ?     
+383  1  3  C    .  HOH  A  651  .  ?        ?     ?     ?     ?     ?     ?  ?     
+384  1  3  C    .  HOH  A  652  .  ?        ?     ?     ?     ?     ?     ?  ?     
+385  1  3  C    .  HOH  A  653  .  ?        ?     ?     ?     ?     ?     ?  ?     
+386  1  3  C    .  HOH  A  654  .  ?        ?     ?     ?     ?     ?     ?  ?     
+387  1  3  C    .  HOH  A  655  .  ?        ?     ?     ?     ?     ?     ?  ?     
+388  1  3  C    .  HOH  A  656  .  ?        ?     ?     ?     ?     ?     ?  ?     
+389  1  3  C    .  HOH  A  657  .  ?        ?     ?     ?     ?     ?     ?  ?     
+390  1  3  C    .  HOH  A  658  .  ?        ?     ?     ?     ?     ?     ?  ?     
+391  1  3  C    .  HOH  A  659  .  ?        ?     ?     ?     ?     ?     ?  ?     
+392  1  3  C    .  HOH  A  660  .  ?        ?     ?     ?     ?     ?     ?  ?     
+393  1  3  C    .  HOH  A  661  .  ?        ?     ?     ?     ?     ?     ?  ?     
+394  1  3  C    .  HOH  A  662  .  ?        ?     ?     ?     ?     ?     ?  ?     
+395  1  3  C    .  HOH  A  663  .  ?        ?     ?     ?     ?     ?     ?  ?     
+396  1  3  C    .  HOH  A  664  .  ?        ?     ?     ?     ?     ?     ?  ?     
+397  1  3  C    .  HOH  A  665  .  ?        ?     ?     ?     ?     ?     ?  ?     
+398  1  3  C    .  HOH  A  666  .  ?        ?     ?     ?     ?     ?     ?  ?     
+399  1  3  C    .  HOH  A  667  .  ?        ?     ?     ?     ?     ?     ?  ?     
+400  1  3  C    .  HOH  A  668  .  ?        ?     ?     ?     ?     ?     ?  ?     
+401  1  3  C    .  HOH  A  669  .  ?        ?     ?     ?     ?     ?     ?  ?     
+402  1  3  C    .  HOH  A  670  .  ?        ?     ?     ?     ?     ?     ?  ?     
+403  1  3  C    .  HOH  A  671  .  ?        ?     ?     ?     ?     ?     ?  ?     
+404  1  3  C    .  HOH  A  672  .  ?        ?     ?     ?     ?     ?     ?  ?     
+405  1  3  C    .  HOH  A  673  .  ?        ?     ?     ?     ?     ?     ?  ?     
+406  1  3  C    .  HOH  A  674  .  ?        ?     ?     ?     ?     ?     ?  ?     
+407  1  3  C    .  HOH  A  675  .  ?        ?     ?     ?     ?     ?     ?  ?     
+408  1  3  C    .  HOH  A  676  .  ?        ?     ?     ?     ?     ?     ?  ?     
+409  1  3  C    .  HOH  A  677  .  ?        ?     ?     ?     ?     ?     ?  ?     
+410  1  3  C    .  HOH  A  678  .  ?        ?     ?     ?     ?     ?     ?  ?     
+411  1  3  C    .  HOH  A  679  .  ?        ?     ?     ?     ?     ?     ?  ?     
+412  1  3  C    .  HOH  A  680  .  ?        ?     ?     ?     ?     ?     ?  ?     
+413  1  3  C    .  HOH  A  681  .  ?        ?     ?     ?     ?     ?     ?  ?     
+414  1  3  C    .  HOH  A  682  .  ?        ?     ?     ?     ?     ?     ?  ?     
+415  1  3  C    .  HOH  A  683  .  ?        ?     ?     ?     ?     ?     ?  ?     
+416  1  3  C    .  HOH  A  684  .  ?        ?     ?     ?     ?     ?     ?  ?     
+417  1  3  C    .  HOH  A  685  .  ?        ?     ?     ?     ?     ?     ?  ?     
+418  1  3  C    .  HOH  A  686  .  ?        ?     ?     ?     ?     ?     ?  ?     
+419  1  3  C    .  HOH  A  687  .  ?        ?     ?     ?     ?     ?     ?  ?     
+420  1  3  C    .  HOH  A  688  .  ?        ?     ?     ?     ?     ?     ?  ?     
+421  1  3  C    .  HOH  A  689  .  ?        ?     ?     ?     ?     ?     ?  ?     
+422  1  3  C    .  HOH  A  690  .  ?        ?     ?     ?     ?     ?     ?  ?     
+423  1  3  C    .  HOH  A  691  .  ?        ?     ?     ?     ?     ?     ?  ?     
+424  1  3  C    .  HOH  A  692  .  ?        ?     ?     ?     ?     ?     ?  ?     
+425  1  3  C    .  HOH  A  693  .  ?        ?     ?     ?     ?     ?     ?  ?     
+426  1  3  C    .  HOH  A  694  .  ?        ?     ?     ?     ?     ?     ?  ?     
+427  1  3  C    .  HOH  A  695  .  ?        ?     ?     ?     ?     ?     ?  ?     
+428  1  3  C    .  HOH  A  696  .  ?        ?     ?     ?     ?     ?     ?  ?     
+429  1  3  C    .  HOH  A  697  .  ?        ?     ?     ?     ?     ?     ?  ?     
+430  1  3  C    .  HOH  A  698  .  ?        ?     ?     ?     ?     ?     ?  ?     
+431  1  3  C    .  HOH  A  699  .  ?        ?     ?     ?     ?     ?     ?  ?     
+432  1  3  C    .  HOH  A  700  .  ?        ?     ?     ?     ?     ?     ?  ?     
+433  1  3  C    .  HOH  A  701  .  ?        ?     ?     ?     ?     ?     ?  ?     
+434  1  3  C    .  HOH  A  702  .  ?        ?     ?     ?     ?     ?     ?  ?     
+435  1  3  C    .  HOH  A  703  .  ?        ?     ?     ?     ?     ?     ?  ?     
+436  1  3  C    .  HOH  A  704  .  ?        ?     ?     ?     ?     ?     ?  ?     
+437  1  3  C    .  HOH  A  705  .  ?        ?     ?     ?     ?     ?     ?  ?     
+438  1  3  C    .  HOH  A  706  .  ?        ?     ?     ?     ?     ?     ?  ?     
+439  1  3  C    .  HOH  A  707  .  ?        ?     ?     ?     ?     ?     ?  ?     
+440  1  3  C    .  HOH  A  708  .  ?        ?     ?     ?     ?     ?     ?  ?     
+441  1  3  C    .  HOH  A  709  .  ?        ?     ?     ?     ?     ?     ?  ?     
+442  1  3  C    .  HOH  A  710  .  ?        ?     ?     ?     ?     ?     ?  ?     
+443  1  3  C    .  HOH  A  711  .  ?        ?     ?     ?     ?     ?     ?  ?     
+444  1  3  C    .  HOH  A  712  .  ?        ?     ?     ?     ?     ?     ?  ?     
+445  1  3  C    .  HOH  A  713  .  ?        ?     ?     ?     ?     ?     ?  ?     
+446  1  3  C    .  HOH  A  714  .  ?        ?     ?     ?     ?     ?     ?  ?     
+447  1  3  C    .  HOH  A  715  .  ?        ?     ?     ?     ?     ?     ?  ?     
+448  1  3  C    .  HOH  A  716  .  ?        ?     ?     ?     ?     ?     ?  ?     
+449  1  3  C    .  HOH  A  717  .  ?        ?     ?     ?     ?     ?     ?  ?     
+450  1  3  C    .  HOH  A  718  .  ?        ?     1     ?     ?     ?     ?  ?     
+451  1  3  C    .  HOH  A  719  .  ?        ?     1     ?     ?     ?     ?  ?     
+452  1  3  C    .  HOH  A  720  .  ?        ?     ?     ?     ?     ?     ?  ?     
+453  1  3  C    .  HOH  A  721  .  ?        ?     ?     ?     ?     ?     ?  ?     
+454  1  3  C    .  HOH  A  722  .  ?        ?     ?     ?     ?     ?     ?  ?     
+455  1  3  C    .  HOH  A  723  .  ?        ?     ?     ?     ?     ?     ?  ?     
+456  1  3  C    .  HOH  A  724  .  ?        ?     ?     ?     ?     ?     ?  ?     
+457  1  3  C    .  HOH  A  725  .  ?        ?     ?     ?     ?     ?     ?  ?     
+458  1  3  C    .  HOH  A  726  .  ?        ?     ?     ?     ?     ?     ?  ?     
+459  1  3  C    .  HOH  A  727  .  ?        ?     ?     ?     ?     ?     ?  ?     
+460  1  3  C    .  HOH  A  728  .  ?        ?     ?     ?     ?     ?     ?  ?     
+461  1  3  C    .  HOH  A  729  .  ?        ?     ?     ?     ?     ?     ?  ?     
+462  1  3  C    .  HOH  A  730  .  ?        ?     ?     ?     ?     ?     ?  ?     
+463  1  3  C    .  HOH  A  731  .  ?        ?     ?     ?     ?     ?     ?  ?     
+464  1  3  C    .  HOH  A  732  .  ?        ?     ?     ?     ?     ?     ?  ?     
+465  1  3  C    .  HOH  A  733  .  ?        ?     ?     ?     ?     ?     ?  ?     
+466  1  3  C    .  HOH  A  734  .  ?        ?     ?     ?     ?     ?     ?  ?     
+467  1  3  C    .  HOH  A  735  .  ?        ?     ?     ?     ?     ?     ?  ?     
+468  1  3  C    .  HOH  A  736  .  ?        ?     ?     ?     ?     ?     ?  ?     
+469  1  3  C    .  HOH  A  737  .  ?        ?     ?     ?     ?     ?     ?  ?     
+470  1  3  C    .  HOH  A  738  .  ?        ?     ?     ?     ?     ?     ?  ?     
+471  1  3  C    .  HOH  A  739  .  ?        ?     ?     ?     ?     ?     ?  ?     
+472  1  3  C    .  HOH  A  740  .  ?        ?     ?     ?     ?     ?     ?  ?     
+473  1  3  C    .  HOH  A  741  .  ?        ?     ?     ?     ?     ?     ?  ?     
+474  1  3  C    .  HOH  A  742  .  ?        ?     ?     ?     ?     ?     ?  ?     
+475  1  3  C    .  HOH  A  743  .  ?        ?     ?     ?     ?     ?     ?  ?     
+476  1  3  C    .  HOH  A  744  .  ?        ?     ?     ?     ?     ?     ?  ?     
+477  1  3  C    .  HOH  A  745  .  ?        ?     ?     ?     ?     ?     ?  ?     
+478  1  3  C    .  HOH  A  746  .  ?        ?     ?     ?     ?     ?     ?  ?     
+479  1  3  C    .  HOH  A  747  .  ?        ?     ?     ?     ?     ?     ?  ?     
+480  1  3  C    .  HOH  A  748  .  ?        ?     ?     ?     ?     ?     ?  ?     
+481  1  3  C    .  HOH  A  749  .  ?        ?     ?     ?     ?     ?     ?  ?     
+482  1  3  C    .  HOH  A  750  .  ?        ?     ?     ?     ?     ?     ?  ?     
+483  1  3  C    .  HOH  A  751  .  ?        ?     ?     ?     ?     ?     ?  ?     
+484  1  3  C    .  HOH  A  752  .  ?        ?     ?     ?     ?     ?     ?  ?     
+485  1  3  C    .  HOH  A  753  .  ?        ?     ?     ?     ?     ?     ?  ?     
+486  1  3  C    .  HOH  A  754  .  ?        ?     ?     ?     ?     ?     ?  ?     
+487  1  3  C    .  HOH  A  755  .  ?        ?     ?     ?     ?     ?     ?  ?     
+488  1  3  C    .  HOH  A  756  .  ?        ?     ?     ?     ?     ?     ?  ?     
+489  1  3  C    .  HOH  A  757  .  ?        ?     ?     ?     ?     ?     ?  ?     
+490  1  3  C    .  HOH  A  758  .  ?        ?     ?     ?     ?     ?     ?  ?     
+491  1  3  C    .  HOH  A  759  .  ?        ?     ?     ?     ?     ?     ?  ?     
+492  1  3  C    .  HOH  A  760  .  ?        ?     ?     ?     ?     ?     ?  ?     
+493  1  3  C    .  HOH  A  761  .  ?        ?     ?     ?     ?     ?     ?  ?     
+494  1  3  C    .  HOH  A  762  .  ?        ?     ?     ?     ?     ?     ?  ?     
+495  1  3  C    .  HOH  A  763  .  ?        ?     ?     ?     ?     ?     ?  ?     
+496  1  3  C    .  HOH  A  764  .  ?        ?     ?     ?     ?     ?     ?  ?     
+497  1  3  C    .  HOH  A  765  .  ?        ?     ?     ?     ?     ?     ?  ?     
+498  1  3  C    .  HOH  A  766  .  ?        ?     ?     ?     ?     ?     ?  ?     
+499  1  3  C    .  HOH  A  767  .  ?        ?     ?     ?     ?     ?     ?  ?     
+500  1  3  C    .  HOH  A  768  .  ?        ?     ?     ?     ?     ?     ?  ?     
+501  1  3  C    .  HOH  A  769  .  ?        ?     ?     ?     ?     ?     ?  ?     
+502  1  3  C    .  HOH  A  770  .  ?        ?     ?     ?     ?     ?     ?  ?     
+503  1  3  C    .  HOH  A  771  .  ?        ?     ?     ?     ?     ?     ?  ?     
+504  1  3  C    .  HOH  A  772  .  ?        ?     ?     ?     ?     ?     ?  ?     
+505  1  3  C    .  HOH  A  773  .  ?        ?     ?     ?     ?     ?     ?  ?     
+506  1  3  C    .  HOH  A  774  .  ?        ?     ?     ?     ?     ?     ?  ?     
+507  1  3  C    .  HOH  A  775  .  ?        ?     ?     ?     ?     ?     ?  ?     
+508  1  3  C    .  HOH  A  776  .  ?        ?     ?     ?     ?     ?     ?  ?     
+509  1  3  C    .  HOH  A  777  .  ?        ?     ?     ?     ?     ?     ?  ?     
+510  1  3  C    .  HOH  A  778  .  ?        ?     ?     ?     ?     ?     ?  ?     
+511  1  3  C    .  HOH  A  779  .  ?        ?     ?     ?     ?     ?     ?  ?     
+512  1  3  C    .  HOH  A  780  .  ?        ?     ?     ?     ?     ?     ?  ?     
+513  1  3  C    .  HOH  A  781  .  ?        ?     ?     ?     ?     ?     ?  ?     
+514  1  3  C    .  HOH  A  782  .  ?        ?     ?     ?     ?     ?     ?  ?     
+515  1  3  C    .  HOH  A  783  .  ?        ?     ?     ?     ?     ?     ?  ?     
+516  1  3  C    .  HOH  A  784  .  ?        ?     ?     ?     ?     ?     ?  ?     
+517  1  3  C    .  HOH  A  785  .  ?        ?     ?     ?     ?     ?     ?  ?     
+518  1  3  C    .  HOH  A  786  .  ?        ?     ?     ?     ?     ?     ?  ?     
+519  1  3  C    .  HOH  A  787  .  ?        ?     ?     ?     ?     ?     ?  ?     
+520  1  3  C    .  HOH  A  788  .  ?        ?     ?     ?     ?     ?     ?  ?     
+521  1  3  C    .  HOH  A  789  .  ?        ?     ?     ?     ?     ?     ?  ?     
+522  1  3  C    .  HOH  A  790  .  ?        ?     ?     ?     ?     ?     ?  ?     
+523  1  3  C    .  HOH  A  791  .  ?        ?     ?     ?     ?     ?     ?  ?     
+524  1  3  C    .  HOH  A  792  .  ?        ?     ?     ?     ?     ?     ?  ?     
+525  1  3  C    .  HOH  A  793  .  ?        ?     ?     ?     ?     ?     ?  ?     
+526  1  3  C    .  HOH  A  794  .  ?        ?     ?     ?     ?     ?     ?  ?     
+527  1  3  C    .  HOH  A  795  .  ?        ?     ?     ?     ?     ?     ?  ?     
+528  1  3  C    .  HOH  A  796  .  ?        ?     ?     ?     ?     ?     ?  ?     
+529  1  3  C    .  HOH  A  797  .  ?        ?     ?     ?     ?     ?     ?  ?     
+530  1  3  C    .  HOH  A  798  .  ?        ?     ?     ?     ?     ?     ?  ?     
+531  1  3  C    .  HOH  A  799  .  ?        ?     ?     ?     ?     ?     ?  ?     
+532  1  3  C    .  HOH  A  800  .  ?        ?     ?     ?     ?     ?     ?  ?     
+533  1  3  C    .  HOH  A  801  .  ?        ?     ?     ?     ?     ?     ?  ?     
+534  1  3  C    .  HOH  A  802  .  ?        ?     1     ?     ?     ?     ?  ?     
+535  1  3  C    .  HOH  A  803  .  ?        ?     ?     ?     ?     ?     ?  ?     
+536  1  3  C    .  HOH  A  804  .  ?        ?     ?     ?     ?     ?     ?  ?     
+537  1  3  C    .  HOH  A  805  .  ?        ?     ?     ?     ?     ?     ?  ?     
+538  1  3  C    .  HOH  A  806  .  ?        ?     ?     ?     ?     ?     ?  ?     
+539  1  3  C    .  HOH  A  807  .  ?        ?     ?     ?     ?     ?     ?  ?     
+540  1  3  C    .  HOH  A  808  .  ?        ?     ?     ?     ?     ?     ?  ?     
+541  1  3  C    .  HOH  A  809  .  ?        ?     ?     ?     ?     ?     ?  ?     
+542  1  3  C    .  HOH  A  810  .  ?        ?     ?     ?     ?     ?     ?  ?     
+543  1  3  C    .  HOH  A  811  .  ?        ?     ?     ?     ?     ?     ?  ?     
+544  1  3  C    .  HOH  A  812  .  ?        ?     ?     ?     ?     ?     ?  ?     
+545  1  3  C    .  HOH  A  813  .  ?        ?     ?     ?     ?     ?     ?  ?     
+546  1  3  C    .  HOH  A  814  .  ?        ?     ?     ?     ?     ?     ?  ?     
+547  1  3  C    .  HOH  A  815  .  ?        ?     ?     ?     ?     ?     ?  ?     
+548  1  3  C    .  HOH  A  816  .  ?        ?     ?     ?     ?     ?     ?  ?     
+549  1  3  C    .  HOH  A  817  .  ?        ?     ?     ?     ?     ?     ?  ?     
+550  1  3  C    .  HOH  A  818  .  ?        ?     ?     ?     ?     ?     ?  ?     
+551  1  3  C    .  HOH  A  819  .  ?        ?     ?     ?     ?     ?     ?  ?     
+552  1  3  C    .  HOH  A  820  .  ?        ?     ?     ?     ?     ?     ?  ?     
+553  1  3  C    .  HOH  A  821  .  ?        ?     ?     ?     ?     ?     ?  ?     
+554  1  3  C    .  HOH  A  822  .  ?        ?     ?     ?     ?     ?     ?  ?     
+555  1  3  C    .  HOH  A  823  .  ?        ?     ?     ?     ?     ?     ?  ?     
+556  1  3  C    .  HOH  A  824  .  ?        ?     ?     ?     ?     ?     ?  ?     
+557  1  3  C    .  HOH  A  825  .  ?        ?     ?     ?     ?     ?     ?  ?     
+558  1  3  C    .  HOH  A  826  .  ?        ?     ?     ?     ?     ?     ?  ?     
+559  1  3  C    .  HOH  A  827  .  ?        ?     ?     ?     ?     ?     ?  ?     
+560  1  3  C    .  HOH  A  828  .  ?        ?     ?     ?     ?     ?     ?  ?     
+561  1  3  C    .  HOH  A  829  .  ?        ?     ?     ?     ?     ?     ?  ?     
+562  1  3  C    .  HOH  A  830  .  ?        ?     ?     ?     ?     ?     ?  ?     
+563  1  3  C    .  HOH  A  831  .  ?        ?     ?     ?     ?     ?     ?  ?     
+564  1  3  C    .  HOH  A  832  .  ?        ?     ?     ?     ?     ?     ?  ?     
+565  1  3  C    .  HOH  A  833  .  ?        ?     ?     ?     ?     ?     ?  ?     
+566  1  3  C    .  HOH  A  834  .  ?        ?     ?     ?     ?     ?     ?  ?     
+#
+loop_
+_pdbx_vrpt_model_instance_geometry.ordinal
+_pdbx_vrpt_model_instance_geometry.instance_id
+_pdbx_vrpt_model_instance_geometry.rotamer_class
+_pdbx_vrpt_model_instance_geometry.phi
+_pdbx_vrpt_model_instance_geometry.psi
+_pdbx_vrpt_model_instance_geometry.ramachandran_class
+_pdbx_vrpt_model_instance_geometry.flippable_sidechain
+_pdbx_vrpt_model_instance_geometry.num_H_reduce
+_pdbx_vrpt_model_instance_geometry.OWAB
+_pdbx_vrpt_model_instance_geometry.num_bonds_RMSZ
+_pdbx_vrpt_model_instance_geometry.bonds_RMSZ
+_pdbx_vrpt_model_instance_geometry.num_angles_RMSZ
+_pdbx_vrpt_model_instance_geometry.angles_RMSZ
+_pdbx_vrpt_model_instance_geometry.program_for_bond_angle_geometry
+_pdbx_vrpt_model_instance_geometry.average_occupancy
+  1    1  ttt           ?       ?  ?           ?     8  87.430     8  0.95    10  1.39  molprobity  1.000  
+  2    2  ?         -81.1   117.5  Favored     ?     2  78.860     5  1.71     7  1.19  molprobity  1.000  
+  3    3  t        -117.5   106.2  Favored     ?     9  74.350     7  0.89    10  1.33  molprobity  1.000  
+  4    4  tttm      -70.4   145.0  Favored     ?    13  79.070     9  0.93    11  1.17  molprobity  1.000  
+  5    5  OUTLIER   -62.1   137.9  Favored     ?     6  60.370     8  1.00    11  1.27  molprobity  1.000  
+  6    6  ?          94.9   -20.9  Favored     ?     3  55.420     4  1.01     5  2.01  molprobity  1.000  
+  7    7  tt0       -46.5   132.1  Favored     ?     6  57.280     9  0.92    12  0.86  molprobity  1.000  
+  8    8  OUTLIER  -110.9   131.7  Favored     ?    13  57.670     9  0.69    11  1.29  molprobity  1.000  
+  9    9  m-10     -111.8   126.2  Favored     ?    10  42.700    16  0.63    23  0.92  molprobity  1.000  
+ 10   10  mtp        56.5    36.4  Favored     ?     9  51.590     8  0.89    10  1.95  molprobity  1.000  
+ 11   11  m-30       43.3    41.6  Favored     ?     4  53.030     8  1.06    11  1.15  molprobity  1.000  
+ 12   12  ttt180   -143.7   -49.7  Allowed     ?    13  32.620    11  1.04    14  1.27  molprobity  1.000  
+ 13   13  m-80     -111.0   130.2  Favored     ?     9  30.730    13  0.97    18  0.54  molprobity  1.000  
+ 14   14  tt0      -110.4   117.6  Favored     ?     6  45.740     9  1.14    12  1.14  molprobity  1.000  
+ 15   15  mm        -74.8   134.2  Favored     ?    11  38.470     8  1.09    11  1.22  molprobity  1.000  
+ 16   16  t70      -108.1   -58.0  Favored     ?     4  36.520     8  0.88    11  1.30  molprobity  1.000  
+ 17   17  p        -165.1   163.7  Favored     ?     5  35.550     6  1.17     8  1.70  molprobity  1.000  
+ 18   18  tp        -85.0   126.4  Favored     ?    11  39.260     8  0.81    11  0.96  molprobity  1.000  
+ 19   19  mt        -91.8   -47.3  Favored     ?    11  39.380     8  0.86    11  1.32  molprobity  1.000  
+ 20   20  ?        -161.5   160.9  Favored     ?     3  39.550     4  1.17     5  1.90  molprobity  1.000  
+ 21   21  mttt     -130.6   150.8  Favored     ?    13  58.880     9  0.86    11  0.92  molprobity  1.000  
+ 22   22  ?        -139.7  -174.9  Favored     ?     3  49.570     4  1.00     5  1.51  molprobity  1.000  
+ 23   23  p         -59.5   -29.3  Favored     ?     5  49.190     6  1.16     8  1.85  molprobity  1.000  
+ 24   24  p90       -75.7   -23.9  Favored     ?     9  44.980    12  1.01    16  0.70  molprobity  1.000  
+ 25   25  ?         139.7  -132.5  Favored     ?     3  37.430     4  1.78     5  1.43  molprobity  1.000  
+ 26   26  pt0      -144.0   159.5  Favored     ?     8  45.600     9  0.54    12  1.57  molprobity  1.000  
+ 27   27  t        -114.3   125.6  Favored     ?     9  29.910     7  1.34    10  0.84  molprobity  1.000  
+ 28   28  m        -120.2   148.5  Favored     ?     9  29.570     7  1.06    10  1.10  molprobity  1.000  
+ 29   29  tttt      -81.7   133.9  Favored     ?    13  33.870     9  0.48    11  1.63  molprobity  1.000  
+ 30   30  ?        -144.2   149.3  Favored     ?     5  26.680     5  1.11     7  1.02  molprobity  1.000  
+ 31   31  t80       -96.4   122.4  Favored     ?     9  26.960    13  0.74    18  0.68  molprobity  1.000  
+ 32   32  t0        -89.6   104.9  Favored     ?     4  29.540     8  0.81    11  0.99  molprobity  1.000  
+ 33   33  OUTLIER   -63.4   -21.4  Favored     ?    13  54.390    11  0.92    14  0.88  molprobity  1.000  
+ 34   34  t         -80.1   -56.1  Favored     ?     9  30.970     7  1.22    10  1.19  molprobity  1.000  
+ 35   35  mm-30     -76.8   -16.7  Favored     ?     6  38.860     9  0.82    12  1.32  molprobity  1.000  
+ 36   36  mt0        57.9    68.0  Allowed     1     8  37.770     9  0.96    12  1.18  molprobity  1.000  
+ 37   37  pt0      -162.9   156.0  Favored     ?     6  30.520     9  1.45    12  1.07  molprobity  1.000  
+ 38   38  m100      -77.4   145.6  Favored     ?    10  27.110    16  0.75    23  0.90  molprobity  1.000  
+ 39   39  m        -137.9   163.1  Favored     ?     9  24.560     7  1.08    10  1.14  molprobity  1.000  
+ 40   40  ?        -102.2   125.3  Favored     ?     5  25.000     5  1.18     7  1.52  molprobity  1.000  
+ 41   41  mt       -113.2   115.1  Favored     ?    11  26.310     8  0.74    11  1.19  molprobity  1.000  
+ 42   42  tttt      -84.2   112.4  Favored     ?    13  28.060     9  0.65    11  1.30  molprobity  1.000  
+ 43   43  mt       -102.0   110.8  Favored     ?    11  28.620     8  0.89    11  0.97  molprobity  1.000  
+ 44   44  mm        -81.6   140.1  Favored     ?    11  28.640     8  0.96    11  0.76  molprobity  1.000  
+ 45   45  mttt      -53.7   148.0  Favored     ?    13  39.460     9  0.87    11  0.86  molprobity  1.000  
+ 46   46  t0        -86.5    60.3  Favored     ?     6  49.870     8  0.79    11  1.29  molprobity  1.000  
+ 47   47  mmtm     -134.3   138.1  Favored     ?    13  40.830     9  1.28    11  1.70  molprobity  1.000  
+ 48   48  tttm      -48.7   -44.6  Favored     ?    13  46.240     9  0.86    11  1.31  molprobity  1.000  
+ 49   49  ?         -62.4   -46.5  Favored     ?     5  32.450     5  1.27     7  1.38  molprobity  1.000  
+ 50   50  m-80      -73.9   -42.5  Favored     ?     9  31.490    12  0.85    16  0.97  molprobity  1.000  
+ 51   51  tp        -54.2   -51.1  Favored     ?    11  30.380     8  0.90    11  0.80  molprobity  1.000  
+ 52   52  m110      -65.2   -37.3  Favored     ?     6  35.350     8  1.12    11  1.01  molprobity  1.000  
+ 53   53  tp40      -75.7   -36.7  Favored     ?     8  31.510     9  0.94    12  1.02  molprobity  1.000  
+ 54   54  ?         -67.1   -29.6  Favored     ?     5  29.280     5  1.80     7  0.91  molprobity  1.000  
+ 55   55  mt0       -64.1   -35.3  Favored     1     8  33.480     9  1.16    12  1.17  molprobity  1.000  
+ 56   56  mt        -66.7   -44.2  Favored     ?    11  29.720     8  1.29    11  1.13  molprobity  1.000  
+ 57   57  tt0       -55.9   -47.0  Favored     ?     6  30.500     9  1.53    12  1.79  molprobity  1.000  
+ 58   58  t         -62.1   -43.7  Favored     ?     9  28.040     7  1.49    10  0.75  molprobity  1.000  
+ 59   59  ttp-110   -59.8   -46.4  Favored     ?    13  37.350    11  0.90    14  0.74  molprobity  1.000  
+ 60   60  mt        -68.8   -42.5  Favored     ?    11  26.710     8  0.84    11  0.94  molprobity  1.000  
+ 61   61  mt        -61.9   -39.7  Favored     ?    11  29.090     8  1.09    11  1.08  molprobity  1.000  
+ 62   62  mt-10     -71.2   -34.9  Favored     ?     6  39.160     9  1.13    12  1.51  molprobity  1.000  
+ 63   63  tp        -61.2   -43.7  Favored     ?    11  38.440     8  0.72    11  1.51  molprobity  1.000  
+ 64   64  mtm       -65.9   -39.0  Favored     ?     9  34.300     8  1.32    10  1.64  molprobity  1.000  
+ 65   65  m110      -58.3   -37.7  Favored     1     6  46.640     8  1.16    11  1.57  molprobity  1.000  
+ 66   66  pttt      -85.1    10.0  Favored     ?    13  67.010     9  0.95    11  1.45  molprobity  1.000  
+ 67   67  m-70     -112.7    68.7  Allowed     ?     7  57.460    11  0.86    15  1.18  molprobity  1.000  
+ 68   68  p0        -64.2    99.5  Allowed     ?     4  90.120     8  1.10    11  1.41  molprobity  1.000  
+ 69   69  p        -138.7   166.6  Favored     ?     7  89.010     7  1.08    10  1.83  molprobity  1.000  
+ 70   70  OUTLIER   -71.3    -4.9  Favored     ?     6  91.400     9  1.02    12  1.15  molprobity  1.000  
+ 71   71  OUTLIER  -103.3   -10.4  Favored     ?     9  65.190     8  0.95    10  1.30  molprobity  1.000  
+ 72   72  OUTLIER   -79.0   -11.9  Favored     ?    13  45.960     9  1.29    11  1.07  molprobity  1.000  
+ 73   73  m-80      -92.6    21.5  Favored     ?     9  47.170    13  1.35    18  1.18  molprobity  1.000  
+ 74   74  m-80     -107.1    11.3  Favored     ?     9  34.960    13  1.12    18  0.99  molprobity  1.000  
+ 75   75  mm       -108.1   139.0  Favored     ?    11  29.980     8  1.73    11  1.70  molprobity  1.000  
+ 76   76  p         -56.8   139.2  Favored     ?     9  28.260     7  1.10    10  0.85  molprobity  1.000  
+ 77   77  t-90      -88.1   118.4  Favored     ?     7  37.720    11  1.28    15  0.79  molprobity  1.000  
+ 78   78  tp        -77.2   118.6  Favored     ?    11  29.090     8  0.87    11  1.08  molprobity  1.000  
+ 79   79  mttm      -82.6   -44.6  Favored     ?    13  31.950     9  0.79    11  0.85  molprobity  1.000  
+ 80   80  ptp90    -172.1   176.6  Favored     ?    13  33.740    11  1.01    14  0.97  molprobity  1.000  
+ 81   81  p-80     -144.6   152.3  Favored     1     7  31.340    11  0.99    15  1.11  molprobity  1.000  
+ 82   82  p90      -152.8   163.5  Favored     ?     9  33.540    12  1.06    16  0.72  molprobity  1.000  
+ 83   83  mmm       -96.6   134.3  Favored     ?     9  37.560     8  0.78    10  1.05  molprobity  1.000  
+ 84   84  t80      -145.7   119.5  Favored     ?     9  45.470    12  0.55    16  0.58  molprobity  1.000  
+ 85   85  mtp180     59.0    33.9  Favored     ?    13  65.320    11  0.80    14  1.30  molprobity  1.000  
+ 86   86  OUTLIER    68.6    20.6  Favored     ?     6  53.230     8  1.05    11  1.06  molprobity  1.000  
+ 87   87  m-70     -108.4   126.6  Favored     ?     7  36.810    11  1.09    15  0.95  molprobity  1.000  
+ 88   88  tp        -68.8   130.6  Favored     ?    11  29.050     8  0.84    11  1.64  molprobity  1.000  
+ 89   89  m        -120.5   123.3  Favored     ?     5  29.080     6  1.09     8  1.42  molprobity  1.000  
+ 90   90  mp       -110.5   124.3  Favored     ?    11  27.410     8  1.12    11  1.09  molprobity  1.000  
+ 91   91  t        -103.0   121.2  Favored     ?     9  25.500     7  1.38    10  0.76  molprobity  1.000  
+ 92   92  m-80     -115.6   159.9  Favored     ?     9  23.680    12  0.89    16  0.42  molprobity  1.000  
+ 93   93  pt0       -52.8   154.4  Favored     ?     6  27.540     9  1.35    12  0.72  molprobity  1.000  
+ 94   94  mmm       -73.5   139.4  Favored     ?     9  28.230     8  0.91    10  0.98  molprobity  1.000  
+ 95   95  mt       -120.2   179.0  Favored     ?    11  23.610     8  0.90    11  1.15  molprobity  1.000  
+ 96   96  t        -100.9  -151.2  Allowed     ?     5  24.860     6  1.50     8  0.93  molprobity  1.000  
+ 97   97  p90       -83.5   165.8  Favored     ?     9  22.720    13  0.71    18  0.61  molprobity  1.000  
+ 98   98  p0        -93.3   169.8  Favored     ?     6  22.200     8  1.15    11  0.97  molprobity  1.000  
+ 99   99  mt        -74.6   -19.8  Favored     ?    11  23.940     8  0.96    11  1.22  molprobity  1.000  
+100  100  t80       -68.7   -42.0  Favored     ?     9  32.240    13  1.18    18  1.31  molprobity  1.000  
+101  101  m-30      -60.4   -42.9  Favored     ?     4  27.650     8  1.59    11  1.68  molprobity  1.000  
+102  102  tp        -56.0   -48.1  Favored     ?    11  27.130     8  1.47    11  1.12  molprobity  1.000  
+103  103  mt        -63.6   -44.2  Favored     ?    11  31.030     8  0.95    11  1.58  molprobity  1.000  
+104  104  ttm110    -57.4   -36.1  Favored     ?    13  21.840    11  0.98    14  1.25  molprobity  0.730  
+105  105  m110      -72.7   -20.3  Favored     ?     6  28.460     8  0.82    11  1.52  molprobity  1.000  
+106  106  p         -87.8     1.4  Favored     ?     7  28.890     7  1.22    10  1.63  molprobity  1.000  
+107  107  m-40       61.8    37.0  Favored     ?     6  42.850     8  0.66    11  1.22  molprobity  1.000  
+108  108  m-80       56.6    34.2  Favored     ?     9  31.720    12  0.49    16  0.87  molprobity  1.000  
+109  109  mtt180    -98.0   -11.1  Favored     ?    13  56.060    11  0.91    14  0.85  molprobity  1.000  
+110  110  ?          94.0   161.3  Favored     ?     3  25.960     4  2.24     5  1.15  molprobity  1.000  
+111  111  m         -98.0   166.6  Allowed     ?     9  24.080     7  1.20    10  1.44  molprobity  1.000  
+112  112  p         -64.1   156.3  Favored     ?     5  27.800     6  1.44     8  0.85  molprobity  1.000  
+113  113  tp        -55.0   -36.5  Favored     ?    11  30.120     8  0.78    11  1.48  molprobity  1.000  
+114  114  m-40      -64.5   -40.4  Favored     ?     6  30.270     8  1.19    11  0.94  molprobity  1.000  
+115  115  tp        -75.5   -38.5  Favored     ?    11  25.410     8  0.93    11  1.57  molprobity  1.000  
+116  116  m         -54.9   -45.4  Favored     ?     7  23.490     7  0.98    10  1.46  molprobity  1.000  
+117  117  ttm110    -60.3   -45.7  Favored     ?    13  26.080    11  1.55    14  0.95  molprobity  1.000  
+118  118  mttt      -61.0   -41.9  Favored     ?    13  36.150     9  0.83    11  1.10  molprobity  1.000  
+119  119  m-10      -65.8   -45.8  Favored     ?     9  21.650    12  1.32    16  1.07  molprobity  1.000  
+120  120  ?         -56.4   -46.0  Favored     ?     5  22.770     5  1.36     7  0.92  molprobity  1.000  
+121  121  tt0       -64.0   -44.5  Favored     ?     8  33.600     9  0.81    12  0.76  molprobity  1.000  
+122  122  mt0       -61.5   -46.2  Favored     ?     8  21.580     9  0.79    12  1.33  molprobity  1.000  
+123  123  mmm       -69.5   -37.9  Favored     ?     9  20.880     8  1.26    10  0.75  molprobity  1.000  
+124  124  m         -64.5   -36.1  Favored     ?     5  22.040     6  1.43     8  1.43  molprobity  1.000  
+125  125  m         -65.6   -44.1  Favored     ?     7  24.060     7  0.75    10  1.37  molprobity  1.000  
+126  126  ?         -57.8   -48.0  Favored     ?     5  20.460     5  1.52     7  1.65  molprobity  1.000  
+127  127  mt        -63.9   -36.4  Favored     ?    11  21.850     8  0.92    11  1.72  molprobity  1.000  
+128  128  tp        -61.6   -43.9  Favored     ?    11  26.260     8  1.59    11  0.90  molprobity  1.000  
+129  129  t80       -62.2   -47.5  Favored     ?     9  26.140    12  0.94    16  0.60  molprobity  1.000  
+130  130  mt        -64.8   -24.3  Favored     ?    11  22.190     8  0.97    11  0.89  molprobity  1.000  
+131  131  ?         -83.1    -3.7  Favored     ?     5  23.830     5  1.38     7  1.25  molprobity  1.000  
+132  132  m         -46.1   122.5  Favored     ?     7  29.720     7  1.58    11  1.32  molprobity  1.000  
+133  133  Cg_exo    -46.0   -45.3  Favored     ?     7  31.500     8  0.52    11  0.48  molprobity  1.000  
+134  134  OUTLIER   -73.4   -10.0  Favored     ?     6  43.610     9  1.10    12  0.78  molprobity  1.000  
+135  135  mt       -101.1   -65.3  Allowed     ?    11  26.280     8  1.02    11  1.26  molprobity  1.000  
+136  136  m          51.3    50.2  Favored     ?     5  23.720     6  1.26     8  1.07  molprobity  1.000  
+137  137  mt        -95.8   125.8  Favored     ?    11  22.210     8  0.83    11  0.70  molprobity  1.000  
+138  138  mt        -95.8   118.7  Favored     ?    11  21.590     8  1.10    11  0.99  molprobity  1.000  
+139  139  t-90      -62.5   -50.8  Favored     ?     7  19.220    11  1.75    15  1.72  molprobity  1.000  
+140  140  m          77.0    -4.4  Favored     ?     5  21.040     6  1.15     8  1.26  molprobity  1.000  
+141  141  t0       -145.3    47.5  Allowed     ?     4  20.590     8  0.82    11  1.05  molprobity  1.000  
+142  142  mt        -75.0   133.6  Favored     ?    11  21.460     8  1.43    11  1.12  molprobity  1.000  
+143  143  pttt     -171.8   160.5  Favored     ?    13  24.880     9  1.14    12  1.62  molprobity  1.000  
+144  144  Cg_exo    -53.0   -36.9  Favored     ?     7  20.640     8  1.12    11  1.08  molprobity  1.000  
+145  145  mp0       -62.0   -26.2  Favored     ?     6  26.440     9  1.19    12  1.28  molprobity  1.000  
+146  146  m-40      -99.5    17.9  Favored     ?     6  20.410     8  1.03    11  1.16  molprobity  1.000  
+147  147  mt       -125.4   117.5  Favored     ?    11  18.920     8  1.46    11  1.31  molprobity  1.000  
+148  148  mp       -114.9   142.2  Favored     ?    11  21.830     8  1.02    11  0.55  molprobity  1.000  
+149  149  mt        -67.1   141.0  Favored     ?    11  21.830     8  0.68    11  1.53  molprobity  1.000  
+150  150  m         -69.2   -28.5  Favored     ?     5  22.930     6  1.02     8  1.37  molprobity  1.000  
+151  151  t0       -158.1   130.5  Favored     ?     6  23.760     8  0.83    12  1.03  molprobity  1.000  
+152  152  Cg_endo   -61.3   -19.9  Favored     ?     7  28.400     8  0.90    11  0.34  molprobity  1.000  
+153  153  mttt      -83.8    -9.9  Favored     ?    13  30.210     9  0.78    11  1.22  molprobity  1.000  
+154  154  mmt180   -131.0   173.6  Favored     ?    13  29.200    11  1.09    14  1.13  molprobity  1.000  
+155  155  p        -111.6    12.0  Favored     ?     5  25.540     6  1.52     8  1.00  molprobity  1.000  
+156  156  ?         -71.3   140.3  Favored     ?     5  21.470     5  1.14     7  1.11  molprobity  1.000  
+157  157  pt       -133.0   158.1  Favored     ?    11  23.010     8  1.37    11  1.06  molprobity  1.000  
+158  158  mttt     -136.4   149.1  Favored     ?    13  24.830     9  1.31    11  0.93  molprobity  1.000  
+159  159  mt        -85.6   138.7  Favored     ?    11  20.860     8  1.22    11  0.61  molprobity  1.000  
+160  160  m        -123.8   174.3  Favored     ?     9  20.950     7  0.99    10  1.46  molprobity  1.000  
+161  161  t0         70.9    81.0  Allowed     ?     4  27.180     8  1.08    11  0.68  molprobity  1.000  
+162  162  m-80      -96.0    32.4  Allowed     ?     9  23.800    12  0.58    16  1.54  molprobity  1.000  
+163  163  ?         -72.9   -22.4  Favored     ?     3  30.270     4  1.15     5  2.50  molprobity  1.000  
+164  164  m        -110.2    -9.3  Favored     ?     5  26.730     6  1.15     8  1.84  molprobity  1.000  
+165  165  m         -67.9   154.2  Favored     ?     5  22.140     6  1.14     8  1.33  molprobity  1.000  
+166  166  p        -150.8   152.3  Favored     ?     5  22.590     6  1.47     8  0.79  molprobity  1.000  
+167  167  mt0       -71.8   154.6  Favored     ?     8  26.480     9  0.98    12  1.45  molprobity  1.000  
+168  168  tp        -52.3   129.5  Favored     ?    11  28.760     8  1.01    11  1.33  molprobity  1.000  
+169  169  ?          82.1     3.8  Favored     ?     3  29.170     4  1.69     5  0.86  molprobity  1.000  
+170  170  mm-40    -122.2    32.4  Favored     ?     8  31.870     9  1.17    12  1.48  molprobity  1.000  
+171  171  mtm-85    -61.8   137.5  Favored     ?    13  31.930    11  1.37    14  1.51  molprobity  1.000  
+172  172  mt       -111.0   -56.8  Favored     ?    11  26.180     8  0.85    11  1.73  molprobity  1.000  
+173  173  m-80     -103.9   141.0  Favored     ?     9  28.540    13  0.74    18  0.72  molprobity  1.000  
+174  174  pp30      -76.4   -38.6  Favored     ?     8  44.160     8  0.57     9  1.16  molprobity  1.000  
+175  175  ?             ?       ?  ?           ?     7  27.130    15  1.22    17  1.13  mogul       1.000  
+176  176  pt       -143.1   171.4  Favored     ?    11  23.000     8  0.56    11  1.47  molprobity  1.000  
+177  177  mt0        73.7   155.2  Allowed     ?     8  18.520     9  1.15    12  0.70  molprobity  1.000  
+178  178  m         -74.9   141.1  Favored     ?     5  21.140     6  1.13     8  1.52  molprobity  1.000  
+179  179  ttm110    -56.2   -49.4  Favored     ?    13  23.570    11  1.19    14  1.34  molprobity  1.000  
+180  180  m-10      -56.0   -24.6  Favored     ?     9  22.640    12  1.22    16  1.16  molprobity  1.000  
+181  181  m-80     -113.8    12.1  Favored     ?     9  19.030    13  0.77    18  1.26  molprobity  1.000  
+182  182  ttm170    -81.7   132.0  Favored     ?    13  19.390    11  1.00    14  1.71  molprobity  1.000  
+183  183  p         -72.6   152.9  Favored     ?     5  20.260     6  0.92     9  1.15  molprobity  1.000  
+184  184  Cg_endo   -57.5   -40.0  Favored     ?     7  22.480     8  0.63    11  0.72  molprobity  1.000  
+185  185  pm20      -58.2   -40.5  Favored     ?     6  23.850     9  1.09    12  1.66  molprobity  1.000  
+186  186  t         -70.5   -44.8  Favored     ?     9  22.490     7  1.04    10  1.10  molprobity  1.000  
+187  187  mt        -56.0   -35.7  Favored     ?    11  24.700     8  1.16    11  1.48  molprobity  1.000  
+188  188  mt        -89.2     2.1  Favored     ?    11  29.070     8  1.11    11  0.88  molprobity  1.000  
+189  189  ?          72.8    27.6  Favored     ?     3  34.840     4  0.95     5  1.20  molprobity  1.000  
+190  190  mtp       -95.6   155.8  Favored     ?     9  35.880     8  1.09    11  1.25  molprobity  1.000  
+191  191  Cg_exo    -60.2   130.8  Favored     ?     7  34.770     8  1.20    11  1.36  molprobity  1.000  
+192  192  p90      -112.1   161.5  Favored     ?     9  22.660    13  0.81    18  1.03  molprobity  1.000  
+193  193  p0       -139.3  -165.9  Allowed     ?     4  24.710     8  1.01    11  1.04  molprobity  1.000  
+194  194  mp        -65.4   -19.4  Favored     ?    11  22.560     8  0.66    11  1.23  molprobity  1.000  
+195  195  ?         -60.2   -21.7  Favored     ?     5  20.260     5  1.49     7  0.91  molprobity  1.000  
+196  196  pt        -66.0   -27.3  Favored     ?    11  20.040     8  1.32    11  1.00  molprobity  1.000  
+197  197  m-30      -73.1   -33.7  Favored     ?     4  18.950     8  0.89    11  1.35  molprobity  1.000  
+198  198  tpp       -69.1   -40.0  Favored     ?     9  20.680     8  1.14    10  1.26  molprobity  1.000  
+199  199  t-100     -53.9   -54.3  Favored     ?    10  20.220    16  0.47    23  1.11  molprobity  1.000  
+200  200  m         -53.9   -47.2  Favored     ?     5  17.670     6  0.95     8  1.62  molprobity  1.000  
+201  201  tp        -60.3   -45.9  Favored     ?    11  19.280     8  0.47    11  2.10  molprobity  1.000  
+202  202  ?         -50.7   -51.7  Favored     ?     3  21.000     4  1.32     5  1.84  molprobity  1.000  
+203  203  m         -56.1   -45.5  Favored     ?     5  19.800     6  1.03     8  1.25  molprobity  1.000  
+204  204  mt        -63.1   -45.9  Favored     ?    11  18.760     8  0.93    11  0.46  molprobity  1.000  
+205  205  mt        -67.1   -40.0  Favored     ?    11  20.540     8  1.19    11  1.40  molprobity  1.000  
+206  206  t         -60.2   -48.3  Favored     ?     9  23.040     7  1.31    10  1.69  molprobity  1.000  
+207  207  tt0       -61.4   -39.6  Favored     ?     6  23.370     9  1.10    12  0.68  molprobity  1.000  
+208  208  mmm       -61.4   -33.5  Favored     ?     9  21.710     8  0.72    10  1.47  molprobity  1.000  
+209  209  t70       -89.5   -33.3  Favored     ?     7  23.540    11  1.44    15  0.83  molprobity  1.000  
+210  210  p         -88.0   -26.1  Favored     ?     7  27.300     7  1.26    10  1.16  molprobity  1.000  
+211  211  ?          93.5   -15.4  Favored     ?     3  25.670     4  0.80     5  0.92  molprobity  1.000  
+212  212  mm-30    -124.8   149.8  Favored     ?     6  38.950     9  0.95    13  1.22  molprobity  1.000  
+213  213  Cg_exo    -61.0   141.8  Favored     ?     7  27.090     8  0.66    11  1.65  molprobity  1.000  
+214  214  tp        -70.0   -43.7  Favored     ?    11  24.250     8  0.61    11  1.34  molprobity  1.000  
+215  215  m-80     -132.4    88.1  Favored     ?     9  25.260    12  0.39    16  1.19  molprobity  1.000  
+216  216  p         -97.2    69.3  Favored     ?     5  28.640     6  1.56     8  1.14  molprobity  1.000  
+217  217  ?         -71.2   140.8  Favored     ?     3  26.080     4  1.17     5  2.04  molprobity  1.000  
+218  218  ?         -83.4   -15.0  Favored     ?     5  33.230     5  1.00     7  1.77  molprobity  1.000  
+219  219  p0       -167.5   173.8  Favored     ?     6  30.180     8  0.90    11  1.54  molprobity  1.000  
+220  220  mt-10     -60.9   -40.3  Favored     ?     6  28.820     9  1.19    12  1.18  molprobity  1.000  
+221  221  t         -64.5   -45.8  Favored     ?     9  30.770     7  0.79    10  2.08  molprobity  1.000  
+222  222  t0        -61.3   -37.7  Favored     ?     4  29.730     8  1.19    11  1.30  molprobity  1.000  
+223  223  tp40      -61.4   -53.1  Favored     ?     8  23.840     9  0.98    12  1.27  molprobity  1.000  
+224  224  tpp       -62.0   -36.5  Favored     ?     9  27.260     8  0.72    10  1.45  molprobity  1.000  
+225  225  m-40      -66.7   -39.8  Favored     ?     6  30.910     8  1.28    11  2.05  molprobity  1.000  
+226  226  mttm      -67.2   -35.5  Favored     ?    13  31.590     9  0.80    11  1.16  molprobity  1.000  
+227  227  mt        -68.6   -44.1  Favored     ?    11  24.300     8  0.97    11  1.24  molprobity  1.000  
+228  228  t         -64.1   -37.7  Favored     ?     9  30.630     7  1.14    10  1.01  molprobity  1.000  
+229  229  mt-10     -49.4   -41.0  Favored     ?     6  34.790     9  1.72    12  0.97  molprobity  1.000  
+230  230  t         -91.5   -39.4  Favored     ?     9  28.780     7  0.91    10  1.28  molprobity  1.000  
+231  231  mt       -111.9    -5.1  Favored     ?    11  31.070     8  0.85    11  1.17  molprobity  1.000  
+232  232  ?          83.2  -179.0  Favored     ?     3  34.900     4  1.39     5  1.21  molprobity  1.000  
+233  233  mm        -68.3   134.1  Favored     ?    11  35.980     8  1.13    12  1.68  molprobity  1.000  
+234  234  Cg_exo    -54.6   155.1  Favored     ?     7  35.100     8  0.79    12  0.94  molprobity  1.000  
+235  235  Cg_exo    -63.5   144.6  Favored     ?     7  39.990     8  0.57    11  1.43  molprobity  1.000  
+236  236  ?         -49.9   -46.5  Favored     ?     5  37.180     5  1.13     7  0.76  molprobity  1.000  
+237  237  p-80      -61.6   -27.7  Favored     ?     7  36.920    11  0.76    15  1.17  molprobity  1.000  
+238  238  mm        -77.2   -54.6  Favored     ?    11  36.300     8  0.92    11  1.44  molprobity  1.000  
+239  239  mt        -58.6   -36.6  Favored     ?    11  36.170     8  1.30    11  1.36  molprobity  1.000  
+240  240  m-30      -59.7   -21.7  Favored     ?     4  41.230     8  1.05    11  0.89  molprobity  1.000  
+241  241  mm-40    -112.0     8.2  Favored     1     8  46.210     9  0.92    12  0.98  molprobity  1.000  
+242  242  ?        -103.7   115.7  Favored     ?     5  44.360     5  0.87     8  0.82  molprobity  1.000  
+243  243  Cg_exo    -49.9   -34.7  Favored     ?     7  46.550     8  0.90    11  1.03  molprobity  1.000  
+244  244  mtpt     -110.2    13.7  Favored     ?    13  41.640     9  1.02    11  1.94  molprobity  1.000  
+245  245  ?         -52.6   -40.0  Favored     ?     5  40.330     5  1.29     7  1.85  molprobity  1.000  
+246  246  mtt90     -83.0    -5.5  Favored     ?    13  56.950    11  0.98    14  1.26  molprobity  1.000  
+247  247  tttp      -57.9   -30.8  Favored     ?    13  43.600     9  1.15    11  0.89  molprobity  1.000  
+248  248  m-80     -128.1   -29.5  Favored     ?     9  33.560    12  0.76    16  0.73  molprobity  1.000  
+249  249  m-80     -127.6   163.5  Favored     ?     9  39.100    12  0.85    16  1.07  molprobity  1.000  
+250  250  mt-10    -126.4   138.1  Favored     ?     6  55.190     9  1.12    12  1.46  molprobity  1.000  
+251  251  tttm      -99.7   145.1  Favored     ?    13  58.200     9  0.99    11  1.26  molprobity  1.000  
+252  252  mt       -112.5   173.3  Favored     ?    11  86.040     8  1.32    12  1.31  molprobity  1.000  
+253  253  Cg_endo   -48.1   -41.4  Favored     ?     7  91.350     8  0.84    11  1.40  molprobity  1.000  
+254  254  p0        -89.6    20.2  Favored     ?     4  90.500     8  1.10    11  1.21  molprobity  1.000  
+255  255  ?          72.0    15.6  Favored     ?     3  89.230     4  1.25     5  1.00  molprobity  1.000  
+256  256  p         -91.2   157.8  Favored     ?     7  73.480     7  1.04    10  1.73  molprobity  1.000  
+257  257  m100     -121.0   154.4  Favored     ?    10  39.140    16  0.60    23  0.87  molprobity  1.000  
+258  258  m110     -141.8   161.1  Favored     ?     6  51.650     8  0.96    11  0.61  molprobity  1.000  
+259  259  mt        -62.0   136.7  Favored     ?    11  47.230     8  0.65    11  1.41  molprobity  1.000  
+260  260  OUTLIER   -64.5   127.1  Favored     ?    13  59.600     9  0.53    11  1.31  molprobity  1.000  
+261  261  ?         -95.7   138.6  Favored     ?     2  51.640     5  1.27     7  1.54  molprobity  1.000  
+262  262  OUTLIER  -111.5  -174.5  Favored     ?     7  71.280     7  1.36    10  2.51  molprobity  1.000  
+263  263  mttt      -45.0   133.8  Favored     ?    13  66.420     9  1.09    11  1.94  molprobity  1.000  
+264  264  m-30          ?       ?  ?           ?     4  64.710     7  0.73     8  1.16  molprobity  1.000  
+265  265  m-80          ?       ?  ?           ?     8  42.260    13  0.65    18  0.71  molprobity  1.000  
+266  266  mttm      -60.3   148.7  Favored     ?    13  51.500     9  0.94    12  1.50  molprobity  1.000  
+267  267  Cg_exo    -56.1   149.9  Favored     ?     7  47.940     8  1.14    12  1.53  molprobity  1.000  
+268  268  Cg_exo    -47.9   127.2  Favored     ?     7  41.940     8  0.79    11  0.93  molprobity  1.000  
+269  269  ?          77.8     7.6  Favored     ?     3  36.190     4  0.81     5  1.48  molprobity  1.000  
+270  270  p         -96.7   -14.6  Favored     ?     7  36.840     7  1.24    10  0.89  molprobity  1.000  
+271  271  ttt180    -85.8    88.0  Favored     ?    13  33.540    11  1.27    14  1.23  molprobity  1.000  
+272  272  mmtt      -76.1   130.5  Favored     ?    13  42.340     9  0.95    11  1.14  molprobity  1.000  
+273  273  tp        -56.2   -34.4  Favored     ?    11  29.980     8  0.73    11  1.77  molprobity  1.000  
+274  274  t70       -45.6   -41.0  Favored     ?     7  42.160    11  1.58    15  0.96  molprobity  1.000  
+275  275  m110      -89.6   -32.4  Favored     1     6  38.810     8  0.96    11  1.35  molprobity  1.000  
+276  276  mt        -62.4   -44.9  Favored     ?    11  29.850     8  1.00    11  1.26  molprobity  1.000  
+277  277  mt        -77.6   -21.2  Favored     ?    11  29.290     8  1.04    11  1.14  molprobity  1.000  
+278  278  ?          64.7    44.6  Favored     ?     3  30.950     4  1.42     5  2.46  molprobity  1.000  
+279  279  t         -53.9   -47.3  Favored     ?     9  30.290     7  1.14    10  1.64  molprobity  1.000  
+280  280  mt-10    -101.7    10.7  Favored     ?     6  45.390     9  1.43    12  1.20  molprobity  1.000  
+281  281  p        -137.9    31.2  Favored     ?     7  40.480     7  0.74    10  1.68  molprobity  1.000  
+282  282  ?          76.8    26.9  Favored     ?     3  32.900     4  1.33     5  0.74  molprobity  1.000  
+283  283  ?          78.1  -171.2  Favored     ?     3  34.360     4  1.72     6  1.50  molprobity  1.000  
+284  284  Cg_exo    -58.7   129.6  Favored     ?     7  32.550     8  1.08    11  1.68  molprobity  1.000  
+285  285  ?          52.1    24.7  Favored     ?     3  39.500     4  1.21     5  1.55  molprobity  1.000  
+286  286  ?          61.0    17.8  Favored     ?     3  35.850     4  0.89     5  1.12  molprobity  1.000  
+287  287  mtm-85    -78.2    -7.5  Favored     ?    13  41.440    11  1.04    14  1.03  molprobity  1.000  
+288  288  mmt180   -106.7     3.5  Favored     ?    13  33.770    11  1.16    14  1.10  molprobity  1.000  
+289  289  ?         -41.5   114.8  Allowed     ?     5  43.660     5  1.49     7  0.86  molprobity  1.000  
+290  290  ?          82.5    -4.2  Favored     ?     3  59.250     4  1.02     5  1.36  molprobity  1.000  
+291  291  mt-10     -68.0   141.1  Favored     ?     6  50.580     9  0.92    12  1.39  molprobity  1.000  
+292  292  t         -59.1   142.7  Favored     ?     5  49.470     6  1.51     8  1.25  molprobity  1.000  
+293  293  ?          75.0    14.6  Favored     ?     3  51.580     4  1.12     5  0.69  molprobity  1.000  
+294  294  m90      -129.3    44.0  Favored     ?     7  35.410    11  1.19    15  1.66  molprobity  1.000  
+295  295  p         -76.5   156.7  Favored     ?     7  47.780     7  1.04    10  1.23  molprobity  1.000  
+296  296  t         -46.5   -46.3  Favored     ?     9  39.040     7  1.48    10  2.13  molprobity  1.000  
+297  297  ?         -63.2   -40.9  Favored     ?     5  39.730     5  1.23     7  2.30  molprobity  1.000  
+298  298  m-30      -57.2   -47.7  Favored     ?     4  40.210     8  1.33    11  1.75  molprobity  1.000  
+299  299  m-80      -67.2   -37.4  Favored     ?     9  31.360    13  0.67    18  0.80  molprobity  1.000  
+300  300  mt        -69.3   -38.8  Favored     ?    11  34.670     8  0.68    11  1.56  molprobity  1.000  
+301  301  mttt      -62.0   -45.5  Favored     ?    13  36.120     9  0.90    11  1.28  molprobity  1.000  
+302  302  t80       -60.4   -53.3  Favored     ?     9  26.370    12  0.71    16  1.27  molprobity  1.000  
+303  303  ttpt      -54.4   -45.9  Favored     ?    13  32.430     9  0.84    11  1.19  molprobity  1.000  
+304  304  t70       -59.4   -47.9  Favored     ?     4  34.230     8  1.06    11  1.46  molprobity  1.000  
+305  305  tp        -60.5   -46.4  Favored     ?    11  25.110     8  0.78    11  0.97  molprobity  1.000  
+306  306  mm        -62.2   -45.9  Favored     ?    11  23.940     8  1.51    11  0.90  molprobity  1.000  
+307  307  mt        -62.4   -26.2  Favored     ?    11  28.450     8  0.76    11  1.40  molprobity  1.000  
+308  308  mmm160    -73.5   -35.4  Favored     ?    13  30.630    11  1.03    14  1.03  molprobity  1.000  
+309  309  mtt       -70.0   -30.6  Favored     ?     9  23.630     8  0.89    10  0.88  molprobity  1.000  
+310  310  mt       -100.8    25.0  Favored     ?    11  24.990     8  0.91    11  0.99  molprobity  1.000  
+311  311  t0        -56.7   128.9  Favored     ?     4  26.780     8  1.30    11  1.36  molprobity  1.000  
+312  312  m-80      -59.8   -33.6  Favored     ?     9  27.280    13  0.67    18  0.77  molprobity  1.000  
+313  313  t0        -87.6   109.1  Favored     ?     4  29.260     8  1.42    12  1.14  molprobity  1.000  
+314  314  Cg_endo   -64.3   -16.8  Favored     ?     7  27.330     8  0.48    11  1.33  molprobity  1.000  
+315  315  mptt      -79.0   -33.6  Favored     ?    13  43.420     9  0.74    11  1.29  molprobity  1.000  
+316  316  p        -103.8   -12.5  Favored     ?     7  29.370     7  0.92    10  1.19  molprobity  1.000  
+317  317  ttm170    -52.4   142.0  Favored     ?    13  22.650    11  1.51    14  1.10  molprobity  1.000  
+318  318  tt        -60.5   142.6  Favored     ?    11  25.050     8  1.05    11  0.68  molprobity  1.000  
+319  319  mt0      -102.9   159.1  Favored     ?     8  29.200     9  0.83    13  2.25  molprobity  1.000  
+320  320  Cg_exo    -56.5   -42.2  Favored     ?     7  23.070     8  0.65    11  0.90  molprobity  1.000  
+321  321  t80       -60.3   -46.4  Favored     ?     9  30.620    13  0.94    18  0.89  molprobity  1.000  
+322  322  m-80      -74.1   -27.8  Favored     ?     9  36.020    13  0.73    18  1.06  molprobity  1.000  
+323  323  ?         -68.3   -38.6  Favored     ?     5  23.190     5  1.44     7  1.38  molprobity  1.000  
+324  324  mt        -64.4   -23.2  Favored     ?    11  27.130     8  0.84    11  1.09  molprobity  1.000  
+325  325  mm-40     -91.6     0.7  Favored     ?     8  33.580     9  0.92    12  1.19  molprobity  1.000  
+326  326  t-90      -67.9   151.8  Favored     ?     7  27.470    11  1.24    15  0.87  molprobity  1.000  
+327  327  p         -61.1   -24.6  Favored     ?     5  31.980     6  1.01     8  1.19  molprobity  1.000  
+328  328  t80       -55.4   -31.9  Favored     ?     9  27.300    12  0.73    16  1.13  molprobity  1.000  
+329  329  m-80      -96.3     2.5  Favored     ?     9  26.810    12  0.73    16  0.41  molprobity  1.000  
+330  330  mmtm      -89.3   131.2  Favored     ?    13  52.590     9  1.07    11  1.27  molprobity  1.000  
+331  331  ?             ?       ?  ?           ?     2  64.230     4  1.02     4  0.67  molprobity  1.000  
+332  332  ?             ?       ?  ?           ?     ?  32.020    15  1.05    19  1.29  mogul       1.000  
+333  333  ?             ?       ?  ?           ?     ?  39.810     ?     ?     ?     ?  ?           1.000  
+334  334  ?             ?       ?  ?           ?     ?  50.390     ?     ?     ?     ?  ?           1.000  
+335  335  ?             ?       ?  ?           ?     ?  38.550     ?     ?     ?     ?  ?           1.000  
+336  336  ?             ?       ?  ?           ?     ?  55.280     ?     ?     ?     ?  ?           1.000  
+337  337  ?             ?       ?  ?           ?     ?  53.730     ?     ?     ?     ?  ?           1.000  
+338  338  ?             ?       ?  ?           ?     ?  48.440     ?     ?     ?     ?  ?           1.000  
+339  339  ?             ?       ?  ?           ?     ?  41.000     ?     ?     ?     ?  ?           1.000  
+340  340  ?             ?       ?  ?           ?     ?  55.860     ?     ?     ?     ?  ?           1.000  
+341  341  ?             ?       ?  ?           ?     ?  34.120     ?     ?     ?     ?  ?           1.000  
+342  342  ?             ?       ?  ?           ?     ?  31.840     ?     ?     ?     ?  ?           1.000  
+343  343  ?             ?       ?  ?           ?     ?  39.670     ?     ?     ?     ?  ?           1.000  
+344  344  ?             ?       ?  ?           ?     ?  39.320     ?     ?     ?     ?  ?           1.000  
+345  345  ?             ?       ?  ?           ?     ?  53.860     ?     ?     ?     ?  ?           1.000  
+346  346  ?             ?       ?  ?           ?     ?  48.720     ?     ?     ?     ?  ?           1.000  
+347  347  ?             ?       ?  ?           ?     ?  41.430     ?     ?     ?     ?  ?           1.000  
+348  348  ?             ?       ?  ?           ?     ?  38.740     ?     ?     ?     ?  ?           1.000  
+349  349  ?             ?       ?  ?           ?     ?  45.300     ?     ?     ?     ?  ?           1.000  
+350  350  ?             ?       ?  ?           ?     ?  45.100     ?     ?     ?     ?  ?           1.000  
+351  351  ?             ?       ?  ?           ?     ?  50.920     ?     ?     ?     ?  ?           1.000  
+352  352  ?             ?       ?  ?           ?     ?  35.180     ?     ?     ?     ?  ?           1.000  
+353  353  ?             ?       ?  ?           ?     ?  48.820     ?     ?     ?     ?  ?           1.000  
+354  354  ?             ?       ?  ?           ?     ?  58.310     ?     ?     ?     ?  ?           1.000  
+355  355  ?             ?       ?  ?           ?     ?  43.460     ?     ?     ?     ?  ?           1.000  
+356  356  ?             ?       ?  ?           ?     ?  43.900     ?     ?     ?     ?  ?           1.000  
+357  357  ?             ?       ?  ?           ?     ?  36.540     ?     ?     ?     ?  ?           1.000  
+358  358  ?             ?       ?  ?           ?     ?  41.550     ?     ?     ?     ?  ?           1.000  
+359  359  ?             ?       ?  ?           ?     ?  50.290     ?     ?     ?     ?  ?           1.000  
+360  360  ?             ?       ?  ?           ?     ?  25.740     ?     ?     ?     ?  ?           1.000  
+361  361  ?             ?       ?  ?           ?     ?  43.300     ?     ?     ?     ?  ?           1.000  
+362  362  ?             ?       ?  ?           ?     ?  39.990     ?     ?     ?     ?  ?           1.000  
+363  363  ?             ?       ?  ?           ?     ?  54.190     ?     ?     ?     ?  ?           1.000  
+364  364  ?             ?       ?  ?           ?     ?  52.850     ?     ?     ?     ?  ?           1.000  
+365  365  ?             ?       ?  ?           ?     ?  53.090     ?     ?     ?     ?  ?           1.000  
+366  366  ?             ?       ?  ?           ?     ?  48.320     ?     ?     ?     ?  ?           1.000  
+367  367  ?             ?       ?  ?           ?     ?  36.680     ?     ?     ?     ?  ?           1.000  
+368  368  ?             ?       ?  ?           ?     ?  32.880     ?     ?     ?     ?  ?           1.000  
+369  369  ?             ?       ?  ?           ?     ?  61.990     ?     ?     ?     ?  ?           1.000  
+370  370  ?             ?       ?  ?           ?     ?  46.800     ?     ?     ?     ?  ?           1.000  
+371  371  ?             ?       ?  ?           ?     ?  41.060     ?     ?     ?     ?  ?           1.000  
+372  372  ?             ?       ?  ?           ?     ?  21.990     ?     ?     ?     ?  ?           1.000  
+373  373  ?             ?       ?  ?           ?     ?  51.230     ?     ?     ?     ?  ?           1.000  
+374  374  ?             ?       ?  ?           ?     ?  26.610     ?     ?     ?     ?  ?           1.000  
+375  375  ?             ?       ?  ?           ?     ?  42.580     ?     ?     ?     ?  ?           1.000  
+376  376  ?             ?       ?  ?           ?     ?  29.850     ?     ?     ?     ?  ?           1.000  
+377  377  ?             ?       ?  ?           ?     ?  46.980     ?     ?     ?     ?  ?           1.000  
+378  378  ?             ?       ?  ?           ?     ?  38.280     ?     ?     ?     ?  ?           1.000  
+379  379  ?             ?       ?  ?           ?     ?  38.490     ?     ?     ?     ?  ?           1.000  
+380  380  ?             ?       ?  ?           ?     ?  41.830     ?     ?     ?     ?  ?           1.000  
+381  381  ?             ?       ?  ?           ?     ?  44.030     ?     ?     ?     ?  ?           1.000  
+382  382  ?             ?       ?  ?           ?     ?  21.000     ?     ?     ?     ?  ?           1.000  
+383  383  ?             ?       ?  ?           ?     ?  35.940     ?     ?     ?     ?  ?           1.000  
+384  384  ?             ?       ?  ?           ?     ?  55.740     ?     ?     ?     ?  ?           1.000  
+385  385  ?             ?       ?  ?           ?     ?  35.200     ?     ?     ?     ?  ?           1.000  
+386  386  ?             ?       ?  ?           ?     ?  37.050     ?     ?     ?     ?  ?           1.000  
+387  387  ?             ?       ?  ?           ?     ?  55.080     ?     ?     ?     ?  ?           1.000  
+388  388  ?             ?       ?  ?           ?     ?  45.800     ?     ?     ?     ?  ?           1.000  
+389  389  ?             ?       ?  ?           ?     ?  29.150     ?     ?     ?     ?  ?           1.000  
+390  390  ?             ?       ?  ?           ?     ?  44.770     ?     ?     ?     ?  ?           1.000  
+391  391  ?             ?       ?  ?           ?     ?  34.580     ?     ?     ?     ?  ?           1.000  
+392  392  ?             ?       ?  ?           ?     ?  42.410     ?     ?     ?     ?  ?           1.000  
+393  393  ?             ?       ?  ?           ?     ?  41.060     ?     ?     ?     ?  ?           1.000  
+394  394  ?             ?       ?  ?           ?     ?  24.830     ?     ?     ?     ?  ?           1.000  
+395  395  ?             ?       ?  ?           ?     ?  47.090     ?     ?     ?     ?  ?           1.000  
+396  396  ?             ?       ?  ?           ?     ?  57.030     ?     ?     ?     ?  ?           1.000  
+397  397  ?             ?       ?  ?           ?     ?  30.320     ?     ?     ?     ?  ?           1.000  
+398  398  ?             ?       ?  ?           ?     ?  36.250     ?     ?     ?     ?  ?           1.000  
+399  399  ?             ?       ?  ?           ?     ?  40.250     ?     ?     ?     ?  ?           1.000  
+400  400  ?             ?       ?  ?           ?     ?  36.210     ?     ?     ?     ?  ?           1.000  
+401  401  ?             ?       ?  ?           ?     ?  57.150     ?     ?     ?     ?  ?           1.000  
+402  402  ?             ?       ?  ?           ?     ?  45.340     ?     ?     ?     ?  ?           1.000  
+403  403  ?             ?       ?  ?           ?     ?  35.340     ?     ?     ?     ?  ?           1.000  
+404  404  ?             ?       ?  ?           ?     ?  41.700     ?     ?     ?     ?  ?           1.000  
+405  405  ?             ?       ?  ?           ?     ?  57.360     ?     ?     ?     ?  ?           1.000  
+406  406  ?             ?       ?  ?           ?     ?  31.400     ?     ?     ?     ?  ?           1.000  
+407  407  ?             ?       ?  ?           ?     ?  27.210     ?     ?     ?     ?  ?           1.000  
+408  408  ?             ?       ?  ?           ?     ?  22.300     ?     ?     ?     ?  ?           1.000  
+409  409  ?             ?       ?  ?           ?     ?  39.060     ?     ?     ?     ?  ?           1.000  
+410  410  ?             ?       ?  ?           ?     ?  34.410     ?     ?     ?     ?  ?           1.000  
+411  411  ?             ?       ?  ?           ?     ?  32.240     ?     ?     ?     ?  ?           1.000  
+412  412  ?             ?       ?  ?           ?     ?  19.820     ?     ?     ?     ?  ?           1.000  
+413  413  ?             ?       ?  ?           ?     ?  49.740     ?     ?     ?     ?  ?           1.000  
+414  414  ?             ?       ?  ?           ?     ?  29.660     ?     ?     ?     ?  ?           1.000  
+415  415  ?             ?       ?  ?           ?     ?  39.930     ?     ?     ?     ?  ?           1.000  
+416  416  ?             ?       ?  ?           ?     ?  36.540     ?     ?     ?     ?  ?           1.000  
+417  417  ?             ?       ?  ?           ?     ?  33.400     ?     ?     ?     ?  ?           1.000  
+418  418  ?             ?       ?  ?           ?     ?  50.550     ?     ?     ?     ?  ?           1.000  
+419  419  ?             ?       ?  ?           ?     ?  33.740     ?     ?     ?     ?  ?           1.000  
+420  420  ?             ?       ?  ?           ?     ?  50.140     ?     ?     ?     ?  ?           1.000  
+421  421  ?             ?       ?  ?           ?     ?  37.260     ?     ?     ?     ?  ?           1.000  
+422  422  ?             ?       ?  ?           ?     ?  24.940     ?     ?     ?     ?  ?           1.000  
+423  423  ?             ?       ?  ?           ?     ?  44.830     ?     ?     ?     ?  ?           1.000  
+424  424  ?             ?       ?  ?           ?     ?  21.090     ?     ?     ?     ?  ?           1.000  
+425  425  ?             ?       ?  ?           ?     ?  38.920     ?     ?     ?     ?  ?           1.000  
+426  426  ?             ?       ?  ?           ?     ?  48.130     ?     ?     ?     ?  ?           1.000  
+427  427  ?             ?       ?  ?           ?     ?  30.230     ?     ?     ?     ?  ?           1.000  
+428  428  ?             ?       ?  ?           ?     ?  27.130     ?     ?     ?     ?  ?           1.000  
+429  429  ?             ?       ?  ?           ?     ?  21.060     ?     ?     ?     ?  ?           1.000  
+430  430  ?             ?       ?  ?           ?     ?  46.120     ?     ?     ?     ?  ?           1.000  
+431  431  ?             ?       ?  ?           ?     ?  35.890     ?     ?     ?     ?  ?           1.000  
+432  432  ?             ?       ?  ?           ?     ?  48.780     ?     ?     ?     ?  ?           1.000  
+433  433  ?             ?       ?  ?           ?     ?  49.860     ?     ?     ?     ?  ?           1.000  
+434  434  ?             ?       ?  ?           ?     ?  33.720     ?     ?     ?     ?  ?           1.000  
+435  435  ?             ?       ?  ?           ?     ?  32.360     ?     ?     ?     ?  ?           1.000  
+436  436  ?             ?       ?  ?           ?     ?  30.650     ?     ?     ?     ?  ?           1.000  
+437  437  ?             ?       ?  ?           ?     ?  24.380     ?     ?     ?     ?  ?           1.000  
+438  438  ?             ?       ?  ?           ?     ?  24.820     ?     ?     ?     ?  ?           1.000  
+439  439  ?             ?       ?  ?           ?     ?  25.250     ?     ?     ?     ?  ?           1.000  
+440  440  ?             ?       ?  ?           ?     ?  42.750     ?     ?     ?     ?  ?           1.000  
+441  441  ?             ?       ?  ?           ?     ?  28.100     ?     ?     ?     ?  ?           1.000  
+442  442  ?             ?       ?  ?           ?     ?  41.200     ?     ?     ?     ?  ?           1.000  
+443  443  ?             ?       ?  ?           ?     ?  21.830     ?     ?     ?     ?  ?           1.000  
+444  444  ?             ?       ?  ?           ?     ?  24.590     ?     ?     ?     ?  ?           1.000  
+445  445  ?             ?       ?  ?           ?     ?  22.790     ?     ?     ?     ?  ?           0.500  
+446  446  ?             ?       ?  ?           ?     ?  43.530     ?     ?     ?     ?  ?           1.000  
+447  447  ?             ?       ?  ?           ?     ?  43.730     ?     ?     ?     ?  ?           1.000  
+448  448  ?             ?       ?  ?           ?     ?  36.170     ?     ?     ?     ?  ?           1.000  
+449  449  ?             ?       ?  ?           ?     ?  34.530     ?     ?     ?     ?  ?           1.000  
+450  450  ?             ?       ?  ?           ?     ?  51.270     ?     ?     ?     ?  ?           1.000  
+451  451  ?             ?       ?  ?           ?     ?  45.240     ?     ?     ?     ?  ?           1.000  
+452  452  ?             ?       ?  ?           ?     ?  40.480     ?     ?     ?     ?  ?           1.000  
+453  453  ?             ?       ?  ?           ?     ?  19.100     ?     ?     ?     ?  ?           1.000  
+454  454  ?             ?       ?  ?           ?     ?  29.710     ?     ?     ?     ?  ?           1.000  
+455  455  ?             ?       ?  ?           ?     ?  25.940     ?     ?     ?     ?  ?           1.000  
+456  456  ?             ?       ?  ?           ?     ?  20.020     ?     ?     ?     ?  ?           1.000  
+457  457  ?             ?       ?  ?           ?     ?  49.740     ?     ?     ?     ?  ?           1.000  
+458  458  ?             ?       ?  ?           ?     ?  22.990     ?     ?     ?     ?  ?           1.000  
+459  459  ?             ?       ?  ?           ?     ?  37.210     ?     ?     ?     ?  ?           1.000  
+460  460  ?             ?       ?  ?           ?     ?  47.360     ?     ?     ?     ?  ?           1.000  
+461  461  ?             ?       ?  ?           ?     ?  52.170     ?     ?     ?     ?  ?           1.000  
+462  462  ?             ?       ?  ?           ?     ?  40.180     ?     ?     ?     ?  ?           1.000  
+463  463  ?             ?       ?  ?           ?     ?  22.840     ?     ?     ?     ?  ?           1.000  
+464  464  ?             ?       ?  ?           ?     ?  42.810     ?     ?     ?     ?  ?           1.000  
+465  465  ?             ?       ?  ?           ?     ?  41.770     ?     ?     ?     ?  ?           1.000  
+466  466  ?             ?       ?  ?           ?     ?  37.240     ?     ?     ?     ?  ?           1.000  
+467  467  ?             ?       ?  ?           ?     ?  39.320     ?     ?     ?     ?  ?           1.000  
+468  468  ?             ?       ?  ?           ?     ?  39.520     ?     ?     ?     ?  ?           1.000  
+469  469  ?             ?       ?  ?           ?     ?  61.020     ?     ?     ?     ?  ?           1.000  
+470  470  ?             ?       ?  ?           ?     ?  38.380     ?     ?     ?     ?  ?           1.000  
+471  471  ?             ?       ?  ?           ?     ?  43.110     ?     ?     ?     ?  ?           1.000  
+472  472  ?             ?       ?  ?           ?     ?  34.870     ?     ?     ?     ?  ?           1.000  
+473  473  ?             ?       ?  ?           ?     ?  54.030     ?     ?     ?     ?  ?           1.000  
+474  474  ?             ?       ?  ?           ?     ?  43.710     ?     ?     ?     ?  ?           1.000  
+475  475  ?             ?       ?  ?           ?     ?  41.670     ?     ?     ?     ?  ?           1.000  
+476  476  ?             ?       ?  ?           ?     ?  50.310     ?     ?     ?     ?  ?           1.000  
+477  477  ?             ?       ?  ?           ?     ?  56.870     ?     ?     ?     ?  ?           1.000  
+478  478  ?             ?       ?  ?           ?     ?  53.060     ?     ?     ?     ?  ?           1.000  
+479  479  ?             ?       ?  ?           ?     ?  49.160     ?     ?     ?     ?  ?           1.000  
+480  480  ?             ?       ?  ?           ?     ?  27.130     ?     ?     ?     ?  ?           1.000  
+481  481  ?             ?       ?  ?           ?     ?  41.030     ?     ?     ?     ?  ?           1.000  
+482  482  ?             ?       ?  ?           ?     ?  48.980     ?     ?     ?     ?  ?           1.000  
+483  483  ?             ?       ?  ?           ?     ?  36.690     ?     ?     ?     ?  ?           1.000  
+484  484  ?             ?       ?  ?           ?     ?  38.100     ?     ?     ?     ?  ?           1.000  
+485  485  ?             ?       ?  ?           ?     ?  44.870     ?     ?     ?     ?  ?           1.000  
+486  486  ?             ?       ?  ?           ?     ?  57.980     ?     ?     ?     ?  ?           1.000  
+487  487  ?             ?       ?  ?           ?     ?  48.190     ?     ?     ?     ?  ?           1.000  
+488  488  ?             ?       ?  ?           ?     ?  52.710     ?     ?     ?     ?  ?           1.000  
+489  489  ?             ?       ?  ?           ?     ?  45.860     ?     ?     ?     ?  ?           1.000  
+490  490  ?             ?       ?  ?           ?     ?  47.800     ?     ?     ?     ?  ?           1.000  
+491  491  ?             ?       ?  ?           ?     ?  24.510     ?     ?     ?     ?  ?           1.000  
+492  492  ?             ?       ?  ?           ?     ?  31.090     ?     ?     ?     ?  ?           1.000  
+493  493  ?             ?       ?  ?           ?     ?  24.330     ?     ?     ?     ?  ?           1.000  
+494  494  ?             ?       ?  ?           ?     ?  29.840     ?     ?     ?     ?  ?           1.000  
+495  495  ?             ?       ?  ?           ?     ?  38.570     ?     ?     ?     ?  ?           1.000  
+496  496  ?             ?       ?  ?           ?     ?  53.030     ?     ?     ?     ?  ?           1.000  
+497  497  ?             ?       ?  ?           ?     ?  15.860     ?     ?     ?     ?  ?           1.000  
+498  498  ?             ?       ?  ?           ?     ?  49.510     ?     ?     ?     ?  ?           1.000  
+499  499  ?             ?       ?  ?           ?     ?  48.300     ?     ?     ?     ?  ?           1.000  
+500  500  ?             ?       ?  ?           ?     ?  31.180     ?     ?     ?     ?  ?           1.000  
+501  501  ?             ?       ?  ?           ?     ?  41.830     ?     ?     ?     ?  ?           1.000  
+502  502  ?             ?       ?  ?           ?     ?  47.970     ?     ?     ?     ?  ?           1.000  
+503  503  ?             ?       ?  ?           ?     ?  44.070     ?     ?     ?     ?  ?           1.000  
+504  504  ?             ?       ?  ?           ?     ?  23.940     ?     ?     ?     ?  ?           1.000  
+505  505  ?             ?       ?  ?           ?     ?  47.440     ?     ?     ?     ?  ?           1.000  
+506  506  ?             ?       ?  ?           ?     ?  56.610     ?     ?     ?     ?  ?           1.000  
+507  507  ?             ?       ?  ?           ?     ?  36.640     ?     ?     ?     ?  ?           1.000  
+508  508  ?             ?       ?  ?           ?     ?  42.850     ?     ?     ?     ?  ?           1.000  
+509  509  ?             ?       ?  ?           ?     ?  61.620     ?     ?     ?     ?  ?           1.000  
+510  510  ?             ?       ?  ?           ?     ?  52.790     ?     ?     ?     ?  ?           1.000  
+511  511  ?             ?       ?  ?           ?     ?  40.350     ?     ?     ?     ?  ?           1.000  
+512  512  ?             ?       ?  ?           ?     ?  48.670     ?     ?     ?     ?  ?           1.000  
+513  513  ?             ?       ?  ?           ?     ?  35.800     ?     ?     ?     ?  ?           1.000  
+514  514  ?             ?       ?  ?           ?     ?  36.050     ?     ?     ?     ?  ?           1.000  
+515  515  ?             ?       ?  ?           ?     ?  56.440     ?     ?     ?     ?  ?           1.000  
+516  516  ?             ?       ?  ?           ?     ?  53.450     ?     ?     ?     ?  ?           1.000  
+517  517  ?             ?       ?  ?           ?     ?  48.230     ?     ?     ?     ?  ?           1.000  
+518  518  ?             ?       ?  ?           ?     ?  41.310     ?     ?     ?     ?  ?           1.000  
+519  519  ?             ?       ?  ?           ?     ?  42.300     ?     ?     ?     ?  ?           1.000  
+520  520  ?             ?       ?  ?           ?     ?  43.750     ?     ?     ?     ?  ?           1.000  
+521  521  ?             ?       ?  ?           ?     ?  40.300     ?     ?     ?     ?  ?           1.000  
+522  522  ?             ?       ?  ?           ?     ?  43.890     ?     ?     ?     ?  ?           1.000  
+523  523  ?             ?       ?  ?           ?     ?  34.810     ?     ?     ?     ?  ?           1.000  
+524  524  ?             ?       ?  ?           ?     ?  49.050     ?     ?     ?     ?  ?           1.000  
+525  525  ?             ?       ?  ?           ?     ?  49.480     ?     ?     ?     ?  ?           1.000  
+526  526  ?             ?       ?  ?           ?     ?  67.400     ?     ?     ?     ?  ?           1.000  
+527  527  ?             ?       ?  ?           ?     ?  47.100     ?     ?     ?     ?  ?           1.000  
+528  528  ?             ?       ?  ?           ?     ?  49.520     ?     ?     ?     ?  ?           1.000  
+529  529  ?             ?       ?  ?           ?     ?  54.650     ?     ?     ?     ?  ?           1.000  
+530  530  ?             ?       ?  ?           ?     ?  52.980     ?     ?     ?     ?  ?           1.000  
+531  531  ?             ?       ?  ?           ?     ?  42.260     ?     ?     ?     ?  ?           1.000  
+532  532  ?             ?       ?  ?           ?     ?  28.850     ?     ?     ?     ?  ?           1.000  
+533  533  ?             ?       ?  ?           ?     ?  55.750     ?     ?     ?     ?  ?           1.000  
+534  534  ?             ?       ?  ?           ?     ?  40.740     ?     ?     ?     ?  ?           1.000  
+535  535  ?             ?       ?  ?           ?     ?  42.320     ?     ?     ?     ?  ?           1.000  
+536  536  ?             ?       ?  ?           ?     ?  54.860     ?     ?     ?     ?  ?           1.000  
+537  537  ?             ?       ?  ?           ?     ?  45.920     ?     ?     ?     ?  ?           1.000  
+538  538  ?             ?       ?  ?           ?     ?  53.550     ?     ?     ?     ?  ?           1.000  
+539  539  ?             ?       ?  ?           ?     ?  54.830     ?     ?     ?     ?  ?           1.000  
+540  540  ?             ?       ?  ?           ?     ?  59.970     ?     ?     ?     ?  ?           1.000  
+541  541  ?             ?       ?  ?           ?     ?  62.690     ?     ?     ?     ?  ?           1.000  
+542  542  ?             ?       ?  ?           ?     ?  53.310     ?     ?     ?     ?  ?           1.000  
+543  543  ?             ?       ?  ?           ?     ?  39.420     ?     ?     ?     ?  ?           1.000  
+544  544  ?             ?       ?  ?           ?     ?  53.840     ?     ?     ?     ?  ?           1.000  
+545  545  ?             ?       ?  ?           ?     ?  44.610     ?     ?     ?     ?  ?           1.000  
+546  546  ?             ?       ?  ?           ?     ?  59.580     ?     ?     ?     ?  ?           1.000  
+547  547  ?             ?       ?  ?           ?     ?  31.210     ?     ?     ?     ?  ?           1.000  
+548  548  ?             ?       ?  ?           ?     ?  49.860     ?     ?     ?     ?  ?           1.000  
+549  549  ?             ?       ?  ?           ?     ?  54.630     ?     ?     ?     ?  ?           1.000  
+550  550  ?             ?       ?  ?           ?     ?  59.650     ?     ?     ?     ?  ?           1.000  
+551  551  ?             ?       ?  ?           ?     ?  41.330     ?     ?     ?     ?  ?           1.000  
+552  552  ?             ?       ?  ?           ?     ?  52.590     ?     ?     ?     ?  ?           1.000  
+553  553  ?             ?       ?  ?           ?     ?  57.940     ?     ?     ?     ?  ?           1.000  
+554  554  ?             ?       ?  ?           ?     ?  53.190     ?     ?     ?     ?  ?           1.000  
+555  555  ?             ?       ?  ?           ?     ?  47.100     ?     ?     ?     ?  ?           1.000  
+556  556  ?             ?       ?  ?           ?     ?  39.310     ?     ?     ?     ?  ?           1.000  
+557  557  ?             ?       ?  ?           ?     ?  41.960     ?     ?     ?     ?  ?           1.000  
+558  558  ?             ?       ?  ?           ?     ?  59.670     ?     ?     ?     ?  ?           1.000  
+559  559  ?             ?       ?  ?           ?     ?  46.430     ?     ?     ?     ?  ?           1.000  
+560  560  ?             ?       ?  ?           ?     ?  44.110     ?     ?     ?     ?  ?           1.000  
+561  561  ?             ?       ?  ?           ?     ?  48.590     ?     ?     ?     ?  ?           1.000  
+562  562  ?             ?       ?  ?           ?     ?  42.170     ?     ?     ?     ?  ?           1.000  
+563  563  ?             ?       ?  ?           ?     ?  55.260     ?     ?     ?     ?  ?           1.000  
+564  564  ?             ?       ?  ?           ?     ?  55.120     ?     ?     ?     ?  ?           1.000  
+565  565  ?             ?       ?  ?           ?     ?  45.410     ?     ?     ?     ?  ?           1.000  
+566  566  ?             ?       ?  ?           ?     ?  54.530     ?     ?     ?     ?  ?           1.000  
+#
+loop_
+_pdbx_vrpt_instance_clashes.ordinal
+_pdbx_vrpt_instance_clashes.instance_id
+_pdbx_vrpt_instance_clashes.label_atom_id
+_pdbx_vrpt_instance_clashes.cid
+_pdbx_vrpt_instance_clashes.clashmag
+_pdbx_vrpt_instance_clashes.dist
+ 1   22  HA3    1  0.43  2.54  
+ 2   24  CE2    1  0.43  2.54  
+ 3   29  NZ     2  0.55  2.36  
+ 4   46  HB3    3  0.99  1.60  
+ 5   61  HA     4  0.66  1.77  
+ 6   61  HD23   5  0.42  2.02  
+ 7   62  OE2    6  0.51  1.93  
+ 8   62  OE2    7  0.49  2.65  
+ 9   64  HE3    4  0.66  1.77  
+10   64  HE3    5  0.42  2.02  
+11   71  HG3    8  0.54  2.37  
+12   71  HG3    9  0.45  1.98  
+13   71  HG3   10  0.42  2.01  
+14   71  SD    11  0.47  2.54  
+15   81  HE1    6  0.51  1.93  
+16   81  CE1    7  0.49  2.65  
+17   81  HD2   12  0.47  1.97  
+18  101  OD2   13  0.82  1.96  
+19  102  HD12  14  0.53  2.09  
+20  103  HD23  15  0.42  1.90  
+21  103  HA    15  0.42  1.90  
+22  125  CG2    8  0.54  2.37  
+23  125  HG22   9  0.45  1.98  
+24  125  HG23  10  0.42  2.01  
+25  128  HD23  11  0.47  2.54  
+26  170  OE1   16  0.41  2.22  
+27  171  NE    17  0.44  2.32  
+28  230  HA    18  0.42  2.20  
+29  244  HE2   19  0.42  2.02  
+30  246  O     20  0.41  2.20  
+31  247  NZ    21  0.65  2.28  
+32  247  HD3   19  0.42  2.02  
+33  252  HB3   22  0.84  1.59  
+34  252  CB    23  0.51  2.35  
+35  252  HD11  24  0.42  2.20  
+36  253  HD2   22  0.84  1.59  
+37  253  HD2   23  0.51  2.35  
+38  258  OD1   24  0.42  2.20  
+39  260  HE2   20  0.41  2.20  
+40  262  OG1   25  0.72  2.07  
+41  271  O     18  0.42  2.20  
+42  308  HB3   26  0.40  2.02  
+43  318  HB    26  0.40  2.02  
+44  333  O     13  0.82  1.96  
+45  334  O     25  0.72  2.07  
+46  335  O     16  0.41  2.22  
+47  336  O     21  0.65  2.28  
+48  338  O     17  0.44  2.32  
+49  339  O      2  0.55  2.36  
+50  450  O      3  0.99  1.60  
+51  451  O     14  0.53  2.09  
+52  534  O     12  0.47  1.97  
+#
+loop_
+_pdbx_vrpt_instance_symm_clashes.ordinal
+_pdbx_vrpt_instance_symm_clashes.instance_id
+_pdbx_vrpt_instance_symm_clashes.label_atom_id
+_pdbx_vrpt_instance_symm_clashes.scid
+_pdbx_vrpt_instance_symm_clashes.symop
+_pdbx_vrpt_instance_symm_clashes.clashmag
+_pdbx_vrpt_instance_symm_clashes.dist
+1   35  OE2  0  1_555  0.06  2.14  
+2  322  OH   0  6_555  0.06  2.14  
+#
+loop_
+_pdbx_vrpt_instance_intra_angle_outliers.ordinal
+_pdbx_vrpt_instance_intra_angle_outliers.instance_id
+_pdbx_vrpt_instance_intra_angle_outliers.atom_1
+_pdbx_vrpt_instance_intra_angle_outliers.atom_2
+_pdbx_vrpt_instance_intra_angle_outliers.atom_3
+_pdbx_vrpt_instance_intra_angle_outliers.obs
+_pdbx_vrpt_instance_intra_angle_outliers.mean
+_pdbx_vrpt_instance_intra_angle_outliers.stdev
+_pdbx_vrpt_instance_intra_angle_outliers.Z
+1  296  CA  C   O  115.662  121.270  1.040  -5.39  
+2  319  CB  CA  C  116.712  109.090  1.510   5.05  
+#
+loop_
+_pdbx_vrpt_instance_mogul_bond_outliers.ordinal
+_pdbx_vrpt_instance_mogul_bond_outliers.instance_id
+_pdbx_vrpt_instance_mogul_bond_outliers.atom_1
+_pdbx_vrpt_instance_mogul_bond_outliers.atom_2
+_pdbx_vrpt_instance_mogul_bond_outliers.obsval
+_pdbx_vrpt_instance_mogul_bond_outliers.mean
+_pdbx_vrpt_instance_mogul_bond_outliers.numobs
+_pdbx_vrpt_instance_mogul_bond_outliers.stdev
+_pdbx_vrpt_instance_mogul_bond_outliers.Zscore
+_pdbx_vrpt_instance_mogul_bond_outliers.mindiff
+1  175  P   OH   1.52  1.59  47  0.02  -3.87  0.04  
+2  332  C9  C10  1.44  1.38  42  0.02   3.57  0.03  
+#
+loop_
+_pdbx_vrpt_instance_mogul_angle_outliers.ordinal
+_pdbx_vrpt_instance_mogul_angle_outliers.instance_id
+_pdbx_vrpt_instance_mogul_angle_outliers.atom_1
+_pdbx_vrpt_instance_mogul_angle_outliers.atom_2
+_pdbx_vrpt_instance_mogul_angle_outliers.atom_3
+_pdbx_vrpt_instance_mogul_angle_outliers.obsval
+_pdbx_vrpt_instance_mogul_angle_outliers.mean
+_pdbx_vrpt_instance_mogul_angle_outliers.numobs
+_pdbx_vrpt_instance_mogul_angle_outliers.stdev
+_pdbx_vrpt_instance_mogul_angle_outliers.Zscore
+_pdbx_vrpt_instance_mogul_angle_outliers.mindiff
+1  175  O2P  P    OH  111.38  105.32  94  2.96   2.05  0.23  
+2  332  C9   C10  N3  128.59  131.03  42  0.97  -2.52  0.11  
+3  332  N3   C10  N1  125.00  121.50  40  0.84   4.16  2.19  
+#
+_pdbx_vrpt_instance_mogul_torsion_outliers.ordinal        1
+_pdbx_vrpt_instance_mogul_torsion_outliers.instance_id    175
+_pdbx_vrpt_instance_mogul_torsion_outliers.atom_1         O
+_pdbx_vrpt_instance_mogul_torsion_outliers.atom_2         C
+_pdbx_vrpt_instance_mogul_torsion_outliers.atom_3         CA
+_pdbx_vrpt_instance_mogul_torsion_outliers.atom_4         CB
+_pdbx_vrpt_instance_mogul_torsion_outliers.obsval         40.42
+_pdbx_vrpt_instance_mogul_torsion_outliers.mean           57.13
+_pdbx_vrpt_instance_mogul_torsion_outliers.numobs         17
+_pdbx_vrpt_instance_mogul_torsion_outliers.stdev          26.67
+_pdbx_vrpt_instance_mogul_torsion_outliers.mindiff        17.26
+_pdbx_vrpt_instance_mogul_torsion_outliers.local_density  0.00
+#
+loop_
+_pdbx_vrpt_model_instance_density.ordinal
+_pdbx_vrpt_model_instance_density.instance_id
+_pdbx_vrpt_model_instance_density.natoms_eds
+_pdbx_vrpt_model_instance_density.RSRCC
+_pdbx_vrpt_model_instance_density.RSR
+_pdbx_vrpt_model_instance_density.RSRZ
+_pdbx_vrpt_model_instance_density.EDIAm
+_pdbx_vrpt_model_instance_density.OPIA
+  1    1   8  0.710  0.150   1.887  0.171    0.000  
+  2    2   5  0.458  0.196   3.952  0.087    0.000  
+  3    3   7  0.830  0.129   1.873  0.335   42.860  
+  4    4   9  0.687  0.154   1.360  0.031   11.110  
+  5    5   8  0.842  0.115   0.989  0.392   37.500  
+  6    6   4  0.852  0.133   1.841  0.575   25.000  
+  7    7   9  0.860  0.106   0.235  0.391   55.560  
+  8    8   9  0.875  0.134   0.849  0.068   33.330  
+  9    9  14  0.882  0.090   0.917  0.924   92.860  
+ 10   10   8  0.876  0.141   1.652  0.569   37.500  
+ 11   11   8  0.817  0.160   2.108  0.316   25.000  
+ 12   12  11  0.889  0.116   0.623  0.886   81.820  
+ 13   13  12  0.946  0.071   0.086  0.931   91.670  
+ 14   14   9  0.883  0.129   0.799  0.128   55.560  
+ 15   15   8  0.943  0.071  -0.081  0.741   75.000  
+ 16   16   8  0.929  0.084   0.065  0.895   75.000  
+ 17   17   6  0.939  0.069  -0.193  0.934  100.000  
+ 18   18   8  0.950  0.071  -0.120  0.368   75.000  
+ 19   19   8  0.936  0.101   0.887  0.444   62.500  
+ 20   20   4  0.937  0.083   0.401  0.913  100.000  
+ 21   21   9  0.771  0.152   1.309  0.090   33.330  
+ 22   22   4  0.923  0.110   1.179  0.736   50.000  
+ 23   23   6  0.878  0.151   2.104  0.399   33.330  
+ 24   24  11  0.916  0.100   1.033  0.706   54.550  
+ 25   25   4  0.887  0.099   0.862  0.942   75.000  
+ 26   26   9  0.908  0.107   0.461  0.590   55.560  
+ 27   27   7  0.982  0.049  -0.724  0.839   71.430  
+ 28   28   7  0.966  0.061  -0.334  0.838   71.430  
+ 29   29   9  0.951  0.067  -0.860  0.947   88.890  
+ 30   30   5  0.961  0.050  -0.581  0.999  100.000  
+ 31   31  12  0.965  0.066  -0.080  0.843   66.670  
+ 32   32   8  0.967  0.069  -0.339  0.950  100.000  
+ 33   33  11  0.889  0.142   1.264  0.080   45.450  
+ 34   34   7  0.910  0.093   0.705  0.888   85.710  
+ 35   35   9  0.932  0.089  -0.181  0.870   77.780  
+ 36   36   9  0.893  0.098   0.236  0.783   77.780  
+ 37   37   9  0.940  0.077  -0.475  0.907   88.890  
+ 38   38  14  0.971  0.051  -0.486  0.972  100.000  
+ 39   39   7  0.966  0.058  -0.432  0.925   85.710  
+ 40   40   5  0.971  0.058  -0.332  0.809   80.000  
+ 41   41   8  0.957  0.068  -0.177  0.844   75.000  
+ 42   42   9  0.963  0.054  -1.191  1.008  100.000  
+ 43   43   8  0.949  0.071  -0.081  0.912   87.500  
+ 44   44   8  0.961  0.060  -0.435  0.899   75.000  
+ 45   45   9  0.938  0.095  -0.145  0.543   55.560  
+ 46   46   8  0.841  0.166   2.364  0.128   62.500  
+ 47   47   9  0.935  0.081  -0.503  0.787   66.670  
+ 48   48   9  0.901  0.121   0.518  0.067   44.440  
+ 49   49   5  0.953  0.070   0.040  0.864   80.000  
+ 50   50  11  0.958  0.071   0.082  0.855   72.730  
+ 51   51   8  0.959  0.066  -0.278  0.792   75.000  
+ 52   52   8  0.933  0.079   0.019  0.865   87.500  
+ 53   53   9  0.942  0.078  -0.266  0.905   77.780  
+ 54   54   5  0.963  0.062  -0.208  0.850   80.000  
+ 55   55   9  0.920  0.088  -0.015  0.925   77.780  
+ 56   56   8  0.967  0.057  -0.532  0.856   62.500  
+ 57   57   9  0.957  0.063  -0.819  0.887   77.780  
+ 58   58   7  0.964  0.058  -0.432  0.957   85.710  
+ 59   59  11  0.915  0.105   0.352  0.781   63.640  
+ 60   60   8  0.964  0.069  -0.184  0.755   75.000  
+ 61   61   8  0.937  0.073  -0.057  0.948  100.000  
+ 62   62   9  0.891  0.108   0.284  0.829   88.890  
+ 63   63   8  0.942  0.088   0.418  0.621   62.500  
+ 64   64   8  0.968  0.071  -0.181  0.908   87.500  
+ 65   65   8  0.834  0.159   2.175  0.505   50.000  
+ 66   66   9  0.844  0.149   1.232  0.083   22.220  
+ 67   67  10  0.809  0.153   2.096  0.747   60.000  
+ 68   68   8  0.667  0.196   3.075  0.051    0.000  
+ 69   69   7  0.738  0.174   3.027  0.105   14.290  
+ 70   70   9  0.654  0.182   2.098  0.098   11.110  
+ 71   71   8  0.748  0.210   3.458  0.328   25.000  
+ 72   72   9  0.874  0.148   1.207  0.517   44.440  
+ 73   73  12  0.806  0.142   2.445  0.693   50.000  
+ 74   74  12  0.909  0.081   0.419  0.895   83.330  
+ 75   75   8  0.927  0.096   0.726  0.894   62.500  
+ 76   76   7  0.957  0.063  -0.269  0.934   85.710  
+ 77   77  10  0.941  0.099   0.656  0.787   70.000  
+ 78   78   8  0.952  0.074  -0.025  1.026  100.000  
+ 79   79   9  0.937  0.069  -0.809  0.890   88.890  
+ 80   80  11  0.935  0.093   0.057  0.810   63.640  
+ 81   81  10  0.903  0.089   0.389  1.006  100.000  
+ 82   82  11  0.902  0.099   1.000  0.919   81.820  
+ 83   83   8  0.917  0.121   1.128  0.788   62.500  
+ 84   84  11  0.894  0.129   1.984  0.726   63.640  
+ 85   85  11  0.891  0.132   1.017  0.060   27.270  
+ 86   86   8  0.774  0.129   1.367  0.486   62.500  
+ 87   87  10  0.928  0.076   0.043  0.972  100.000  
+ 88   88   8  0.959  0.075   0.006  0.842   62.500  
+ 89   89   6  0.967  0.069   0.109  0.964   83.330  
+ 90   90   8  0.933  0.075   0.006  0.973   87.500  
+ 91   91   7  0.971  0.046  -0.821  0.900   71.430  
+ 92   92  11  0.964  0.046  -0.738  1.019  100.000  
+ 93   93   9  0.954  0.064  -0.794  1.019  100.000  
+ 94   94   8  0.961  0.082   0.107  0.853   75.000  
+ 95   95   8  0.974  0.045  -0.943  0.935   87.500  
+ 96   96   6  0.977  0.042  -0.950  1.009  100.000  
+ 97   97  12  0.966  0.049  -0.645  1.064  100.000  
+ 98   98   8  0.959  0.055  -0.628  1.026  100.000  
+ 99   99   8  0.938  0.070  -0.152  0.967  100.000  
+100  100  12  0.936  0.100   1.050  0.754   66.670  
+101  101   8  0.942  0.077  -0.124  0.963   87.500  
+102  102   8  0.954  0.079   0.133  0.701   75.000  
+103  103   8  0.961  0.084   0.291  0.827   75.000  
+104  104  11  0.867  0.152   1.510  0.196   54.550  
+105  105   8  0.949  0.066  -0.332  0.946   87.500  
+106  106   7  0.962  0.067  -0.158  0.826   85.710  
+107  107   8  0.901  0.100   0.585  0.747   75.000  
+108  108  11  0.964  0.057  -0.377  0.910   90.910  
+109  109  11  0.917  0.129   0.943  0.057   36.360  
+110  110   4  0.969  0.050  -0.550  0.994  100.000  
+111  111   7  0.957  0.062  -0.302  0.948   85.710  
+112  112   6  0.966  0.056  -0.557  0.959  100.000  
+113  113   8  0.943  0.086   0.354  0.878   75.000  
+114  114   8  0.948  0.068  -0.278  0.861   87.500  
+115  115   8  0.964  0.060  -0.468  0.948   87.500  
+116  116   7  0.962  0.076   0.110  0.966   85.710  
+117  117  11  0.955  0.069  -0.534  0.977  100.000  
+118  118   9  0.947  0.102   0.033  0.124   55.560  
+119  119  11  0.969  0.054  -0.475  1.057  100.000  
+120  120   5  0.952  0.074   0.165  1.041  100.000  
+121  121   9  0.904  0.119   0.762  0.705   77.780  
+122  122   9  0.960  0.056  -0.817  1.032  100.000  
+123  123   8  0.986  0.041  -0.966  1.028  100.000  
+124  124   6  0.979  0.056  -0.308  1.016  100.000  
+125  125   7  0.936  0.092   0.586  1.002  100.000  
+126  126   5  0.981  0.041  -0.860  0.990  100.000  
+127  127   8  0.954  0.063  -0.373  0.928   87.500  
+128  128   8  0.939  0.090   0.481  0.921   87.500  
+129  129  11  0.931  0.074   0.180  0.975  100.000  
+130  130   8  0.945  0.064  -0.342  0.949   87.500  
+131  131   5  0.928  0.092   0.724  1.021  100.000  
+132  132   7  0.934  0.096   0.705  0.642   85.710  
+133  133   7  0.916  0.095   0.629  0.963  100.000  
+134  134   9  0.877  0.166   1.706  0.099   22.220  
+135  135   8  0.936  0.075   0.006  0.921   75.000  
+136  136   6  0.951  0.070  -0.165  0.990  100.000  
+137  137   8  0.950  0.065  -0.274  1.034  100.000  
+138  138   8  0.960  0.059  -0.468  0.944   75.000  
+139  139  10  0.986  0.034  -1.077  1.024  100.000  
+140  140   6  0.972  0.056  -0.308  1.076  100.000  
+141  141   8  0.960  0.060  -0.581  1.041  100.000  
+142  142   8  0.951  0.064  -0.342  1.036  100.000  
+143  143   9  0.953  0.067  -0.860  0.937   88.890  
+144  144   7  0.969  0.046  -0.838  1.037  100.000  
+145  145   9  0.936  0.107   0.260  0.858   77.780  
+146  146   8  0.965  0.052  -0.709  1.014  100.000  
+147  147   8  0.955  0.068  -0.177  1.038  100.000  
+148  148   8  0.966  0.057  -0.563  0.989   87.500  
+149  149   8  0.954  0.065  -0.310  0.998   87.500  
+150  150   6  0.983  0.051  -0.468  0.976  100.000  
+151  151   8  0.956  0.060  -0.493  0.999  100.000  
+152  152   7  0.972  0.053  -0.629  1.015  100.000  
+153  153   9  0.953  0.065  -0.911  0.903   77.780  
+154  154  11  0.956  0.069  -0.534  0.903   72.730  
+155  155   6  0.954  0.064  -0.333  1.055  100.000  
+156  156   5  0.974  0.050  -0.581  0.975   80.000  
+157  157   8  0.957  0.060  -0.435  0.848   75.000  
+158  158   9  0.959  0.067  -0.860  0.943   88.890  
+159  159   8  0.956  0.063  -0.339  1.074  100.000  
+160  160   7  0.971  0.056  -0.497  0.989   85.710  
+161  161   8  0.963  0.068  -0.366  0.983  100.000  
+162  162  11  0.974  0.043  -0.836  0.996   90.910  
+163  163   4  0.976  0.040  -0.839  0.965  100.000  
+164  164   6  0.960  0.058  -0.501  1.012  100.000  
+165  165   6  0.974  0.047  -0.810  1.042  100.000  
+166  166   6  0.979  0.048  -0.564  1.077  100.000  
+167  167   9  0.953  0.060  -0.717  1.043  100.000  
+168  168   8  0.954  0.085   0.323  0.848   75.000  
+169  169   4  0.960  0.063  -0.176  0.939  100.000  
+170  170   9  0.937  0.100   0.286  0.719   66.670  
+171  171  11  0.944  0.089  -0.042  0.749   63.640  
+172  172   8  0.942  0.083   0.306  0.933   87.500  
+173  173  12  0.928  0.086   0.585  0.893   75.000  
+174  174   9  0.922  0.138   1.238  0.335   55.560  
+175  175  16  0.967  0.062       ?  0.971   93.750  
+176  176   8  0.969  0.081   0.242  1.041  100.000  
+177  177   9  0.985  0.041  -1.193  1.043  100.000  
+178  178   6  0.950  0.065  -0.305  0.997  100.000  
+179  179  11  0.956  0.062  -0.707  0.965   90.910  
+180  180  11  0.953  0.062  -0.213  1.043  100.000  
+181  181  12  0.982  0.039  -0.977  1.006  100.000  
+182  182  11  0.973  0.054  -0.904  1.038  100.000  
+183  183   6  0.973  0.051  -0.697  1.015  100.000  
+184  184   7  0.970  0.046  -0.838  1.007  100.000  
+185  185   9  0.963  0.054  -1.039  1.006  100.000  
+186  186   7  0.968  0.053  -0.594  0.916   85.710  
+187  187   8  0.961  0.062  -0.405  0.982   87.500  
+188  188   8  0.959  0.075   0.006  0.879   87.500  
+189  189   4  0.973  0.057  -0.349  0.908   75.000  
+190  190   8  0.946  0.093   0.395  0.672   87.500  
+191  191   7  0.939  0.074   0.000  0.882   85.710  
+192  192  12  0.956  0.057  -0.379  1.081  100.000  
+193  193   8  0.964  0.055  -0.715  1.044  100.000  
+194  194   8  0.952  0.071  -0.120  0.859   75.000  
+195  195   5  0.970  0.055  -0.425  0.930   80.000  
+196  196   8  0.952  0.063  -0.339  0.990  100.000  
+197  197   8  0.974  0.048  -0.903  1.063  100.000  
+198  198   8  0.978  0.057  -0.547  1.014   87.500  
+199  199  14  0.976  0.050  -0.522  0.981  100.000  
+200  200   6  0.948  0.072  -0.109  1.031  100.000  
+201  201   8  0.960  0.057  -0.563  1.014  100.000  
+202  202   4  0.974  0.051  -0.522  0.994  100.000  
+203  203   6  0.986  0.043  -0.724  1.083  100.000  
+204  204   8  0.975  0.053  -0.661  1.036  100.000  
+205  205   8  0.975  0.056  -0.595  0.964   87.500  
+206  206   7  0.956  0.066  -0.172  1.063  100.000  
+207  207   9  0.959  0.066  -0.745  1.023  100.000  
+208  208   8  0.974  0.064  -0.364  1.060  100.000  
+209  209  10  0.959  0.053  -0.571  1.034  100.000  
+210  210   7  0.950  0.059  -0.396  1.045  100.000  
+211  211   4  0.965  0.056  -0.378  0.948  100.000  
+212  212   9  0.922  0.128   0.775  0.191   44.440  
+213  213   7  0.954  0.072  -0.060  1.024  100.000  
+214  214   8  0.957  0.075   0.006  1.035  100.000  
+215  215  11  0.976  0.043  -0.836  1.026  100.000  
+216  216   6  0.940  0.065  -0.305  0.989  100.000  
+217  217   4  0.977  0.046  -0.666  0.924   75.000  
+218  218   5  0.945  0.076   0.227  0.714   80.000  
+219  219   8  0.954  0.066  -0.332  0.897   75.000  
+220  220   9  0.935  0.083  -0.328  0.980  100.000  
+221  221   7  0.890  0.104   1.062  0.914   85.710  
+222  222   8  0.946  0.069  -0.339  0.961  100.000  
+223  223   9  0.961  0.063  -0.642  0.902   66.670  
+224  224   8  0.978  0.061  -0.442  0.986  100.000  
+225  225   8  0.943  0.063  -0.412  1.054  100.000  
+226  226   9  0.949  0.082  -0.477  0.820   66.670  
+227  227   8  0.955  0.060  -0.435  0.930   87.500  
+228  228   7  0.962  0.069  -0.075  0.834   71.430  
+229  229   9  0.921  0.084  -0.304  0.943  100.000  
+230  230   7  0.965  0.059  -0.399  0.941   71.430  
+231  231   8  0.950  0.069  -0.184  0.840   62.500  
+232  232   4  0.964  0.088   0.545  0.948  100.000  
+233  233   8  0.940  0.080   0.210  0.908   75.000  
+234  234   7  0.951  0.080   0.180  1.035  100.000  
+235  235   7  0.955  0.079   0.150  0.922   71.430  
+236  236   5  0.946  0.086   0.537  0.474   80.000  
+237  237  10  0.927  0.094   0.523  0.958  100.000  
+238  238   8  0.914  0.124   1.629  0.730   75.000  
+239  239   8  0.918  0.104   0.924  0.940  100.000  
+240  240   8  0.853  0.145   1.704  0.689   37.500  
+241  241   9  0.844  0.145   1.414  0.600   55.560  
+242  242   5  0.909  0.120   1.593  0.664   60.000  
+243  243   7  0.878  0.113   1.168  0.849   57.140  
+244  244   9  0.907  0.115   0.365  0.847   77.780  
+245  245   5  0.906  0.125   1.748  0.804   60.000  
+246  246  11  0.830  0.136   1.116  0.265   18.180  
+247  247   9  0.900  0.112   0.288  0.733   33.330  
+248  248  11  0.927  0.078   0.311  0.939   90.910  
+249  249  11  0.922  0.080   0.377  0.948  100.000  
+250  250   9  0.797  0.190   2.294  0.152   33.330  
+251  251   9  0.808  0.170   1.768  0.148    0.000  
+252  252   8  0.685  0.260   5.861  0.035    0.000  
+253  253   7  0.496  0.175   3.024  0.231   14.290  
+254  254   8  0.775  0.130   1.301  0.077    0.000  
+255  255   4  0.785  0.139   2.014  0.051    0.000  
+256  256   7  0.797  0.153   2.402  0.352   14.290  
+257  257  14  0.930  0.095   1.097  0.791   57.140  
+258  258   8  0.847  0.124   1.232  0.407   62.500  
+259  259   8  0.889  0.129   1.715  0.641   50.000  
+260  260   9  0.867  0.164   1.615  0.125   33.330  
+261  261   5  0.842  0.095  -0.145  0.874   80.000  
+262  262   7  0.523  0.236   4.872  0.050   14.290  
+263  263   9  0.750  0.177   1.946  0.088   22.220  
+264  264   8  0.731  0.155   1.973  0.247   12.500  
+265  265  12  0.882  0.108   1.316  0.756   66.670  
+266  266   9  0.885  0.132   0.798  0.257   44.440  
+267  267   7  0.904  0.105   0.928  0.642   42.860  
+268  268   7  0.952  0.083   0.269  0.870   85.710  
+269  269   4  0.957  0.065  -0.118  0.895  100.000  
+270  270   7  0.898  0.109   1.092  0.416   85.710  
+271  271  11  0.953  0.062  -0.707  0.947   90.910  
+272  272   9  0.944  0.090  -0.273  0.215   44.440  
+273  273   8  0.931  0.075   0.006  0.955   87.500  
+274  274  10  0.921  0.097   0.603  0.782   60.000  
+275  275   8  0.865  0.131   1.420  0.707   62.500  
+276  276   8  0.933  0.101   0.887  0.957   87.500  
+277  277   8  0.896  0.099   0.766  0.899   75.000  
+278  278   4  0.908  0.114   1.294  0.775   75.000  
+279  279   7  0.922  0.100   0.932  0.726   71.430  
+280  280   9  0.823  0.118   0.529  0.835   66.670  
+281  281   7  0.912  0.114   1.241  0.580   57.140  
+282  282   4  0.904  0.101   0.919  0.936  100.000  
+283  283   4  0.964  0.063  -0.176  0.835   50.000  
+284  284   7  0.933  0.069  -0.150  1.030  100.000  
+285  285   4  0.907  0.087   0.516  0.826   50.000  
+286  286   4  0.897  0.120   1.467  0.813   75.000  
+287  287  11  0.891  0.108   0.426  0.886   81.820  
+288  288  11  0.943  0.067  -0.584  0.923   81.820  
+289  289   5  0.942  0.088   0.599  0.585   60.000  
+290  290   4  0.805  0.134   1.870  0.257   25.000  
+291  291   9  0.868  0.118   0.529  0.426   33.330  
+292  292   6  0.764  0.133   1.599  0.726   66.670  
+293  293   4  0.888  0.127   1.669  0.552   50.000  
+294  294  10  0.947  0.079   0.123  0.896   80.000  
+295  295   7  0.889  0.132   1.777  0.155   42.860  
+296  296   7  0.922  0.094   0.737  0.817   57.140  
+297  297   5  0.904  0.105   1.127  0.783   80.000  
+298  298   8  0.934  0.085   0.091  0.745   62.500  
+299  299  12  0.948  0.079   0.352  0.906   91.670  
+300  300   8  0.927  0.123   1.525  0.288   62.500  
+301  301   9  0.938  0.083  -0.452  0.829   77.780  
+302  302  11  0.954  0.058  -0.344  1.021  100.000  
+303  303   9  0.951  0.070  -0.783  0.951  100.000  
+304  304   8  0.918  0.092   0.280  0.874   75.000  
+305  305   8  0.963  0.071  -0.120  1.022  100.000  
+306  306   8  0.950  0.068  -0.177  0.966  100.000  
+307  307   8  0.954  0.081   0.196  0.892   87.500  
+308  308  11  0.903  0.096   0.131  0.964   90.910  
+309  309   8  0.984  0.050  -0.730  0.977   87.500  
+310  310   8  0.938  0.071  -0.120  0.982  100.000  
+311  311   8  0.972  0.046  -0.957  1.017  100.000  
+312  312  12  0.959  0.064  -0.146  0.978  100.000  
+313  313   8  0.966  0.056  -0.688  1.016  100.000  
+314  314   7  0.976  0.047  -0.808  0.934   85.710  
+315  315   9  0.860  0.174   1.870  0.085   44.440  
+316  316   7  0.965  0.059  -0.396  0.838   71.430  
+317  317  11  0.960  0.065  -0.633  0.929   90.910  
+318  318   8  0.953  0.067  -0.210  0.935   75.000  
+319  319   9  0.947  0.077  -0.291  0.888   77.780  
+320  320   7  0.980  0.041  -0.988  0.988  100.000  
+321  321  12  0.938  0.081   0.419  0.921   91.670  
+322  322  12  0.940  0.107   1.282  0.594   50.000  
+323  323   5  0.937  0.063  -0.177  1.037  100.000  
+324  324   8  0.948  0.083   0.259  0.840   75.000  
+325  325   9  0.931  0.083  -0.140  0.878   88.890  
+326  326  10  0.962  0.059  -0.411  1.011  100.000  
+327  327   6  0.919  0.098   0.619  0.971  100.000  
+328  328  11  0.955  0.058  -0.344  1.004  100.000  
+329  329  11  0.959  0.060  -0.279  0.970  100.000  
+330  330   9  0.870  0.139   0.977  0.100   33.330  
+331  331   5  0.768  0.192   2.329  0.051    0.000  
+332  332  14  0.920  0.078       ?  1.000   92.860  
+333  333   1  0.954  0.096       ?  0.793    0.000  
+334  334   1  0.834  0.138       ?  0.509    0.000  
+335  335   1  0.919  0.165       ?  0.402    0.000  
+336  336   1  0.806  0.140       ?  0.277    0.000  
+337  337   1  0.907  0.138       ?  0.277    0.000  
+338  338   1  0.859  0.098       ?  0.438    0.000  
+339  339   1  0.879  0.083       ?  0.738    0.000  
+340  340   1  0.668  0.180       ?  0.421    0.000  
+341  341   1  0.925  0.106       ?  0.714    0.000  
+342  342   1  0.925  0.115       ?  0.695    0.000  
+343  343   1  0.876  0.144       ?  0.389    0.000  
+344  344   1  0.916  0.137       ?  0.500    0.000  
+345  345   1  0.870  0.116       ?  0.134    0.000  
+346  346   1  0.841  0.154       ?  0.278    0.000  
+347  347   1  0.911  0.081       ?  0.572    0.000  
+348  348   1  0.938  0.094       ?  0.711    0.000  
+349  349   1  0.936  0.068       ?  0.652    0.000  
+350  350   1  0.939  0.144       ?  0.288    0.000  
+351  351   1  0.897  0.248       ?  0.000    0.000  
+352  352   1  0.961  0.088       ?  0.891  100.000  
+353  353   1  0.895  0.114       ?  0.448    0.000  
+354  354   1  0.788  0.335       ?  0.000    0.000  
+355  355   1  0.953  0.077       ?  0.678    0.000  
+356  356   1  0.907  0.165       ?  0.309    0.000  
+357  357   1  0.912  0.083       ?  0.837  100.000  
+358  358   1  0.965  0.052       ?  0.724    0.000  
+359  359   1  0.865  0.178       ?  0.186    0.000  
+360  360   1  0.979  0.136       ?  0.743    0.000  
+361  361   1  0.943  0.135       ?  0.444    0.000  
+362  362   1  0.933  0.090       ?  0.749    0.000  
+363  363   1  0.695  0.127       ?  0.410    0.000  
+364  364   1  0.802  0.163       ?  0.127    0.000  
+365  365   1  0.864  0.108       ?  0.215    0.000  
+366  366   1  0.850  0.164       ?  0.554    0.000  
+367  367   1  0.962  0.069       ?  0.799    0.000  
+368  368   1  0.962  0.074       ?  0.816  100.000  
+369  369   1  0.698  0.172       ?  0.160    0.000  
+370  370   1  0.940  0.074       ?  0.673    0.000  
+371  371   1  0.946  0.103       ?  0.491    0.000  
+372  372   1  0.972  0.049       ?  0.926  100.000  
+373  373   1  0.893  0.089       ?  0.367    0.000  
+374  374   1  0.973  0.046       ?  0.947  100.000  
+375  375   1  0.924  0.078       ?  0.843  100.000  
+376  376   1  0.962  0.065       ?  0.862  100.000  
+377  377   1  0.930  0.094       ?  0.532    0.000  
+378  378   1  0.961  0.060       ?  0.780    0.000  
+379  379   1  0.955  0.092       ?  0.456    0.000  
+380  380   1  0.856  0.196       ?  0.363    0.000  
+381  381   1  0.917  0.198       ?  0.324    0.000  
+382  382   1  0.991  0.042       ?  0.880  100.000  
+383  383   1  0.944  0.095       ?  0.738    0.000  
+384  384   1  0.857  0.133       ?  0.408    0.000  
+385  385   1  0.944  0.103       ?  0.860  100.000  
+386  386   1  0.912  0.164       ?  0.346    0.000  
+387  387   1  0.787  0.152       ?  0.675    0.000  
+388  388   1  0.899  0.120       ?  0.472    0.000  
+389  389   1  0.936  0.083       ?  0.870  100.000  
+390  390   1  0.912  0.120       ?  0.534    0.000  
+391  391   1  0.957  0.049       ?  0.818  100.000  
+392  392   1  0.952  0.094       ?  0.580    0.000  
+393  393   1  0.930  0.105       ?  0.527    0.000  
+394  394   1  0.973  0.049       ?  0.944  100.000  
+395  395   1  0.840  0.119       ?  0.405    0.000  
+396  396   1  0.834  0.128       ?  0.090    0.000  
+397  397   1  0.968  0.064       ?  0.724    0.000  
+398  398   1  0.950  0.110       ?  0.739    0.000  
+399  399   1  0.912  0.093       ?  0.784    0.000  
+400  400   1  0.900  0.146       ?  0.550    0.000  
+401  401   1  0.823  0.140       ?  0.126    0.000  
+402  402   1  0.903  0.100       ?  0.528    0.000  
+403  403   1  0.970  0.101       ?  0.747    0.000  
+404  404   1  0.948  0.100       ?  0.599    0.000  
+405  405   1  0.894  0.154       ?  0.273    0.000  
+406  406   1  0.937  0.094       ?  0.713    0.000  
+407  407   1  0.983  0.043       ?  1.036  100.000  
+408  408   1  0.982  0.105       ?  0.754    0.000  
+409  409   1  0.944  0.091       ?  0.642    0.000  
+410  410   1  0.961  0.060       ?  0.805  100.000  
+411  411   1  0.948  0.134       ?  0.540    0.000  
+412  412   1  0.989  0.049       ?  0.835  100.000  
+413  413   1  0.861  0.090       ?  0.380    0.000  
+414  414   1  0.964  0.098       ?  0.752    0.000  
+415  415   1  0.951  0.114       ?  0.627    0.000  
+416  416   1  0.932  0.062       ?  0.973  100.000  
+417  417   1  0.950  0.063       ?  0.860  100.000  
+418  418   1  0.919  0.284       ?  0.129    0.000  
+419  419   1  0.924  0.095       ?  0.753    0.000  
+420  420   1  0.856  0.131       ?  0.165    0.000  
+421  421   1  0.904  0.103       ?  0.726    0.000  
+422  422   1  0.986  0.095       ?  0.757    0.000  
+423  423   1  0.929  0.120       ?  0.334    0.000  
+424  424   1  0.981  0.041       ?  1.062  100.000  
+425  425   1  0.952  0.082       ?  0.619    0.000  
+426  426   1  0.938  0.073       ?  0.589    0.000  
+427  427   1  0.957  0.189       ?  0.519    0.000  
+428  428   1  0.990  0.032       ?  0.977  100.000  
+429  429   1  0.989  0.036       ?  0.909  100.000  
+430  430   1  0.892  0.126       ?  0.771    0.000  
+431  431   1  0.943  0.049       ?  0.870  100.000  
+432  432   1  0.844  0.260       ?  0.053    0.000  
+433  433   1  0.927  0.134       ?  0.790    0.000  
+434  434   1  0.963  0.058       ?  0.773    0.000  
+435  435   1  0.917  0.122       ?  0.788    0.000  
+436  436   1  0.943  0.100       ?  0.793    0.000  
+437  437   1  0.961  0.070       ?  0.795    0.000  
+438  438   1  0.992  0.052       ?  0.909  100.000  
+439  439   1  0.956  0.067       ?  0.910  100.000  
+440  440   1  0.970  0.066       ?  0.548    0.000  
+441  441   1  0.975  0.046       ?  0.774    0.000  
+442  442   1  0.965  0.061       ?  0.538    0.000  
+443  443   1  0.961  0.073       ?  0.998  100.000  
+444  444   1  0.957  0.074       ?  0.986  100.000  
+445  445   1  0.837  0.355       ?  0.000    0.000  
+446  446   1  0.824  0.141       ?  0.609    0.000  
+447  447   1  0.929  0.065       ?  0.659    0.000  
+448  448   1  0.936  0.097       ?  0.741    0.000  
+449  449   1  0.962  0.057       ?  0.812  100.000  
+450  450   1  0.885  0.141       ?  0.669    0.000  
+451  451   1  0.915  0.513       ?  0.000    0.000  
+452  452   1  0.935  0.081       ?  0.718    0.000  
+453  453   1  0.984  0.042       ?  0.890  100.000  
+454  454   1  0.958  0.061       ?  0.933  100.000  
+455  455   1  0.981  0.034       ?  1.032  100.000  
+456  456   1  0.985  0.094       ?  1.116  100.000  
+457  457   1  0.914  0.238       ?  0.906  100.000  
+458  458   1  0.971  0.057       ?  0.920  100.000  
+459  459   1  0.947  0.079       ?  0.720    0.000  
+460  460   1  0.844  0.127       ?  0.502    0.000  
+461  461   1  0.892  0.142       ?  0.267    0.000  
+462  462   1  0.948  0.089       ?  0.781    0.000  
+463  463   1  0.987  0.051       ?  1.009  100.000  
+464  464   1  0.927  0.089       ?  0.867  100.000  
+465  465   1  0.966  0.190       ?  0.418    0.000  
+466  466   1  0.937  0.084       ?  0.923  100.000  
+467  467   1  0.909  0.079       ?  0.636    0.000  
+468  468   1  0.916  0.075       ?  0.684    0.000  
+469  469   1  0.897  0.117       ?  0.270    0.000  
+470  470   1  0.945  0.064       ?  0.886  100.000  
+471  471   1  0.900  0.097       ?  0.632    0.000  
+472  472   1  0.963  0.106       ?  0.675    0.000  
+473  473   1  0.894  0.113       ?  0.190    0.000  
+474  474   1  0.872  0.138       ?  0.712    0.000  
+475  475   1  0.890  0.179       ?  0.631    0.000  
+476  476   1  0.924  0.098       ?  0.240    0.000  
+477  477   1  0.737  0.201       ?  0.367    0.000  
+478  478   1  0.867  0.148       ?  0.506    0.000  
+479  479   1  0.844  0.093       ?  0.646    0.000  
+480  480   1  0.985  0.048       ?  0.925  100.000  
+481  481   1  0.896  0.212       ?  1.067  100.000  
+482  482   1  0.900  0.091       ?  0.934  100.000  
+483  483   1  0.937  0.075       ?  0.821  100.000  
+484  484   1  0.935  0.097       ?  0.697    0.000  
+485  485   1  0.914  0.121       ?  0.532    0.000  
+486  486   1  0.793  0.211       ?  0.536    0.000  
+487  487   1  0.962  0.066       ?  0.365    0.000  
+488  488   1  0.890  0.096       ?  0.383    0.000  
+489  489   1  0.895  0.097       ?  0.401    0.000  
+490  490   1  0.907  0.103       ?  0.792    0.000  
+491  491   1  0.968  0.064       ?  0.870  100.000  
+492  492   1  0.924  0.072       ?  0.805  100.000  
+493  493   1  0.978  0.044       ?  1.042  100.000  
+494  494   1  0.971  0.077       ?  0.843  100.000  
+495  495   1  0.960  0.202       ?  0.331    0.000  
+496  496   1  0.882  0.089       ?  0.454    0.000  
+497  497   1  0.680  0.208       ?  0.984  100.000  
+498  498   1  0.913  0.170       ?  0.255    0.000  
+499  499   1  0.885  0.137       ?  0.318    0.000  
+500  500   1  0.932  0.087       ?  0.792    0.000  
+501  501   1  0.903  0.122       ?  0.534    0.000  
+502  502   1  0.912  0.108       ?  0.472    0.000  
+503  503   1  0.910  0.099       ?  0.717    0.000  
+504  504   1  0.974  0.082       ?  1.019  100.000  
+505  505   1  0.912  0.118       ?  0.661    0.000  
+506  506   1  0.913  0.087       ?  0.373    0.000  
+507  507   1  0.972  0.122       ?  0.930  100.000  
+508  508   1  0.922  0.093       ?  0.598    0.000  
+509  509   1  0.778  0.168       ?  0.203    0.000  
+510  510   1  0.764  0.224       ?  0.735    0.000  
+511  511   1  0.932  0.096       ?  0.828  100.000  
+512  512   1  0.925  0.081       ?  0.856  100.000  
+513  513   1  0.967  0.073       ?  0.905  100.000  
+514  514   1  0.894  0.124       ?  0.914  100.000  
+515  515   1  0.809  0.155       ?  0.442    0.000  
+516  516   1  0.875  0.136       ?  0.637    0.000  
+517  517   1  0.828  0.140       ?  0.895  100.000  
+518  518   1  0.924  0.237       ?  0.145    0.000  
+519  519   1  0.963  0.162       ?  0.615    0.000  
+520  520   1  0.918  0.106       ?  0.636    0.000  
+521  521   1  0.974  0.088       ?  0.800    0.000  
+522  522   1  0.949  0.100       ?  0.497    0.000  
+523  523   1  0.973  0.072       ?  1.099  100.000  
+524  524   1  0.907  0.080       ?  0.534    0.000  
+525  525   1  0.965  0.070       ?  0.402    0.000  
+526  526   1  0.654  0.290       ?  0.189    0.000  
+527  527   1  0.781  0.148       ?  0.522    0.000  
+528  528   1  0.933  0.092       ?  0.309    0.000  
+529  529   1  0.793  0.158       ?  0.652    0.000  
+530  530   1  0.890  0.200       ?  0.157    0.000  
+531  531   1  0.935  0.176       ?  0.305    0.000  
+532  532   1  0.651  0.178       ?  0.999  100.000  
+533  533   1  0.798  0.125       ?  0.253    0.000  
+534  534   1  0.808  0.160       ?  0.395    0.000  
+535  535   1  0.889  0.113       ?  0.680    0.000  
+536  536   1  0.919  0.214       ?  1.038  100.000  
+537  537   1  0.894  0.123       ?  0.308    0.000  
+538  538   1  0.897  0.194       ?  0.414    0.000  
+539  539   1  0.852  0.097       ?  0.727    0.000  
+540  540   1  0.745  0.151       ?  0.138    0.000  
+541  541   1  0.946  0.093       ?  0.342    0.000  
+542  542   1  0.914  0.114       ?  0.056    0.000  
+543  543   1  0.955  0.055       ?  0.819  100.000  
+544  544   1  0.908  0.061       ?  0.742    0.000  
+545  545   1  0.924  0.076       ?  0.824  100.000  
+546  546   1  0.880  0.120       ?  0.839  100.000  
+547  547   1  0.949  0.078       ?  0.808  100.000  
+548  548   1  0.777  0.135       ?  0.756    0.000  
+549  549   1  0.845  0.099       ?  0.535    0.000  
+550  550   1  0.925  0.070       ?  0.723    0.000  
+551  551   1  0.974  0.051       ?  0.608    0.000  
+552  552   1  0.822  0.105       ?  0.627    0.000  
+553  553   1  0.827  0.150       ?  0.698    0.000  
+554  554   1  0.757  0.193       ?  0.077    0.000  
+555  555   1  0.914  0.088       ?  0.479    0.000  
+556  556   1  0.941  0.067       ?  0.730    0.000  
+557  557   1  0.959  0.078       ?  0.612    0.000  
+558  558   1  0.757  0.142       ?  0.191    0.000  
+559  559   1  0.889  0.099       ?  0.673    0.000  
+560  560   1  0.924  0.081       ?  0.745    0.000  
+561  561   1  0.904  0.087       ?  0.629    0.000  
+562  562   1  0.921  0.107       ?  0.729    0.000  
+563  563   1  0.785  0.190       ?  0.000    0.000  
+564  564   1  0.924  0.141       ?  0.471    0.000  
+565  565   1  0.848  0.122       ?  0.663    0.000  
+566  566   1  0.671  0.117       ?  0.592    0.000  
+#
+loop_
+_pdbx_vrpt_software.ordinal
+_pdbx_vrpt_software.name
+_pdbx_vrpt_software.version
+_pdbx_vrpt_software.success_y_or_n
+1  molprobity           "4-5-2 with Phenix2.0"                                              Y  
+2  mogul                "2022.3.0, CSD as543be (2022)"                                      Y  
+3  buster-report        "wwPDB partial adaption of 1.1.7 (2018)"                            Y  
+4  eds                  3.0                                                                 Y  
+5  dcc                  '"2.31  (2025-03-10))"'                                             Y  
+6  xtriage              2.0                                                                 Y  
+7  percentiles          "20250101.v01 (using entries in the PDB archive January 1st 2025)"  Y  
+8  validation-pipeline  2.49                                                                Y  
+##

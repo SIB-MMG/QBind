@@ -1,0 +1,567 @@
+set molnum [mol new ./pss/superp/pdb/8C3QB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 0
+set molnum [mol new ./pss/superp/pdb/4AZEC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 1
+set molnum [mol new ./pss/superp/pdb/4YLJB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 2
+set molnum [mol new ./pss/superp/pdb/2VX3B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 3
+set molnum [mol new ./pss/superp/pdb/6YF8C.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 4
+set molnum [mol new ./pss/superp/pdb/6S1IA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 5
+set molnum [mol new ./pss/superp/pdb/7A4RA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 6
+set molnum [mol new ./pss/superp/pdb/4YLJC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 7
+set molnum [mol new ./pss/superp/pdb/7A55B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 8
+set molnum [mol new ./pss/superp/pdb/5A54D.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 9
+set molnum [mol new ./pss/superp/pdb/6EIRD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 10
+set molnum [mol new ./pss/superp/pdb/4MQ2B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 11
+set molnum [mol new ./pss/superp/pdb/7AKBB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 12
+set molnum [mol new ./pss/superp/pdb/6QU2C.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 13
+set molnum [mol new ./pss/superp/pdb/5A4TC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 14
+set molnum [mol new ./pss/superp/pdb/5AIKC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 15
+set molnum [mol new ./pss/superp/pdb/6EIVD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 16
+set molnum [mol new ./pss/superp/pdb/7A4WA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 17
+set molnum [mol new ./pss/superp/pdb/4YU2A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 18
+set molnum [mol new ./pss/superp/pdb/7FHTB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 19
+set molnum [mol new ./pss/superp/pdb/6EILB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 20
+set molnum [mol new ./pss/superp/pdb/8C3RB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 21
+set molnum [mol new ./pss/superp/pdb/7Z5NE.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 22
+set molnum [mol new ./pss/superp/pdb/7A4SA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 23
+set molnum [mol new ./pss/superp/pdb/6T6AC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 24
+set molnum [mol new ./pss/superp/pdb/7FHTC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 25
+set molnum [mol new ./pss/superp/pdb/3ANQB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 26
+set molnum [mol new ./pss/superp/pdb/8C3GC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 27
+set molnum [mol new ./pss/superp/pdb/7A5LA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 28
+set molnum [mol new ./pss/superp/pdb/6EIVA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 29
+set molnum [mol new ./pss/superp/pdb/4YU2B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 30
+set molnum [mol new ./pss/superp/pdb/7AKEB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 31
+set molnum [mol new ./pss/superp/pdb/7Z5NB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 0
+set molnum [mol new ./pss/superp/pdb/6LN1A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 1
+set molnum [mol new ./pss/superp/pdb/4YLKA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 2
+set molnum [mol new ./pss/superp/pdb/7AJSB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 3
+set molnum [mol new ./pss/superp/pdb/6T6AA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 4
+set molnum [mol new ./pss/superp/pdb/5A4TD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 5
+set molnum [mol new ./pss/superp/pdb/6EILC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 6
+set molnum [mol new ./pss/superp/pdb/6S1IC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 7
+set molnum [mol new ./pss/superp/pdb/8R8EA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 8
+set molnum [mol new ./pss/superp/pdb/6EIRC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 9
+set molnum [mol new ./pss/superp/pdb/4NCTA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 10
+set molnum [mol new ./pss/superp/pdb/7AJSA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 11
+set molnum [mol new ./pss/superp/pdb/7O7KB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 12
+set molnum [mol new ./pss/superp/pdb/7AKEA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 13
+set molnum [mol new ./pss/superp/pdb/6EIQD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 14
+set molnum [mol new ./pss/superp/pdb/4YU2D.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 15
+set molnum [mol new ./pss/superp/pdb/7A4OB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 16
+set molnum [mol new ./pss/superp/pdb/7Z5NF.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 17
+set molnum [mol new ./pss/superp/pdb/6EIRB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 18
+set molnum [mol new ./pss/superp/pdb/7Z5NA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 19
+set molnum [mol new ./pss/superp/pdb/7AKBA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 20
+set molnum [mol new ./pss/superp/pdb/5A4LD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 21
+set molnum [mol new ./pss/superp/pdb/7AKAA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 22
+set molnum [mol new ./pss/superp/pdb/5A3XA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 23
+set molnum [mol new ./pss/superp/pdb/9FPXA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 24
+set molnum [mol new ./pss/superp/pdb/5A4EC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 25
+set molnum [mol new ./pss/superp/pdb/5A54C.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 26
+set molnum [mol new ./pss/superp/pdb/3ANRC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 27
+set molnum [mol new ./pss/superp/pdb/6EIJA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 28
+set molnum [mol new ./pss/superp/pdb/6EIPD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 29
+set molnum [mol new ./pss/superp/pdb/7AJVA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 30
+set molnum [mol new ./pss/superp/pdb/4YU2C.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 31
+set molnum [mol new ./pss/superp/pdb/4MQ2A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 0
+set molnum [mol new ./pss/superp/pdb/7A52B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 1
+set molnum [mol new ./pss/superp/pdb/5A3XD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 2
+set molnum [mol new ./pss/superp/pdb/5A4QA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 3
+set molnum [mol new ./pss/superp/pdb/8C3RA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 4
+set molnum [mol new ./pss/superp/pdb/6EIFB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 5
+set molnum [mol new ./pss/superp/pdb/7Z5NG.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 6
+set molnum [mol new ./pss/superp/pdb/7A4OA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 7
+set molnum [mol new ./pss/superp/pdb/7Z5ND.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 8
+set molnum [mol new ./pss/superp/pdb/7O7KA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 9
+set molnum [mol new ./pss/superp/pdb/4NCTC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 10
+set molnum [mol new ./pss/superp/pdb/7AJ7A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 11
+set molnum [mol new ./pss/superp/pdb/7ZH8B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 12
+set molnum [mol new ./pss/superp/pdb/6S1IB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 13
+set molnum [mol new ./pss/superp/pdb/6UIPA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 14
+set molnum [mol new ./pss/superp/pdb/6YF8A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 15
+set molnum [mol new ./pss/superp/pdb/7A53A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 16
+set molnum [mol new ./pss/superp/pdb/7AJ5A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 17
+set molnum [mol new ./pss/superp/pdb/5AIKD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 18
+set molnum [mol new ./pss/superp/pdb/3ANRD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 19
+set molnum [mol new ./pss/superp/pdb/8R8ED.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 20
+set molnum [mol new ./pss/superp/pdb/6EILA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 21
+set molnum [mol new ./pss/superp/pdb/6EIRA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 22
+set molnum [mol new ./pss/superp/pdb/3ANRA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 23
+set molnum [mol new ./pss/superp/pdb/6T6AB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 24
+set molnum [mol new ./pss/superp/pdb/7AJMA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 25
+set molnum [mol new ./pss/superp/pdb/6S1BA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 26
+set molnum [mol new ./pss/superp/pdb/6S11B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 27
+set molnum [mol new ./pss/superp/pdb/5A4QB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 28
+set molnum [mol new ./pss/superp/pdb/4NCTB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 29
+set molnum [mol new ./pss/superp/pdb/7A5NA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 30
+set molnum [mol new ./pss/superp/pdb/6S11A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 31
+set molnum [mol new ./pss/superp/pdb/7A4RB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 0
+set molnum [mol new ./pss/superp/pdb/7FHSA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 1
+set molnum [mol new ./pss/superp/pdb/7ZH8C.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 2
+set molnum [mol new ./pss/superp/pdb/2WO6A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 3
+set molnum [mol new ./pss/superp/pdb/8C3GD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 4
+set molnum [mol new ./pss/superp/pdb/7A55A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 5
+set molnum [mol new ./pss/superp/pdb/6EIFA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 6
+set molnum [mol new ./pss/superp/pdb/6EJ4B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 7
+set molnum [mol new ./pss/superp/pdb/7A5BB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 8
+set molnum [mol new ./pss/superp/pdb/6UIPC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 9
+set molnum [mol new ./pss/superp/pdb/5A4QC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 10
+set molnum [mol new ./pss/superp/pdb/5AIKA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 11
+set molnum [mol new ./pss/superp/pdb/4YLJD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 12
+set molnum [mol new ./pss/superp/pdb/4MQ1D.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 13
+set molnum [mol new ./pss/superp/pdb/6EIQB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 14
+set molnum [mol new ./pss/superp/pdb/8R8EB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 15
+set molnum [mol new ./pss/superp/pdb/7A53B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 16
+set molnum [mol new ./pss/superp/pdb/5AIKB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 17
+set molnum [mol new ./pss/superp/pdb/4AZEB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 18
+set molnum [mol new ./pss/superp/pdb/7AKAB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 19
+set molnum [mol new ./pss/superp/pdb/6A1GB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 20
+set molnum [mol new ./pss/superp/pdb/5A4TA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 21
+set molnum [mol new ./pss/superp/pdb/3ANQC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 22
+set molnum [mol new ./pss/superp/pdb/6EIFC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 23
+set molnum [mol new ./pss/superp/pdb/5A4ED.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 24
+set molnum [mol new ./pss/superp/pdb/6S1ID.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 25
+set molnum [mol new ./pss/superp/pdb/2VX3A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 26
+set molnum [mol new ./pss/superp/pdb/7Z5NC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 27
+set molnum [mol new ./pss/superp/pdb/7AJAA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 28
+set molnum [mol new ./pss/superp/pdb/4AZEA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 29
+set molnum [mol new ./pss/superp/pdb/2VX3C.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 30
+set molnum [mol new ./pss/superp/pdb/7A4WB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 31
+set molnum [mol new ./pss/superp/pdb/8T2HB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 0
+set molnum [mol new ./pss/superp/pdb/8YEVB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 1
+set molnum [mol new ./pss/superp/pdb/7AJYA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 2
+set molnum [mol new ./pss/superp/pdb/5A4LB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 3
+set molnum [mol new ./pss/superp/pdb/5A4LA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 4
+set molnum [mol new ./pss/superp/pdb/3ANQA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 5
+set molnum [mol new ./pss/superp/pdb/3ANRB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 6
+set molnum [mol new ./pss/superp/pdb/7ZH8A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 7
+set molnum [mol new ./pss/superp/pdb/6EIPC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 8
+set molnum [mol new ./pss/superp/pdb/5A54A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 9
+set molnum [mol new ./pss/superp/pdb/7FHSD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 10
+set molnum [mol new ./pss/superp/pdb/8C3QA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 11
+set molnum [mol new ./pss/superp/pdb/4MQ2C.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 12
+set molnum [mol new ./pss/superp/pdb/6EIJB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 13
+set molnum [mol new ./pss/superp/pdb/7AK2B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 14
+set molnum [mol new ./pss/superp/pdb/7AK2A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 15
+set molnum [mol new ./pss/superp/pdb/6EIPB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 16
+set molnum [mol new ./pss/superp/pdb/7A51A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 17
+set molnum [mol new ./pss/superp/pdb/6UIPB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 18
+set molnum [mol new ./pss/superp/pdb/5A54B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 19
+set molnum [mol new ./pss/superp/pdb/7FHTA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 20
+set molnum [mol new ./pss/superp/pdb/5A3XC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 21
+set molnum [mol new ./pss/superp/pdb/8C3GB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 22
+set molnum [mol new ./pss/superp/pdb/8YEVA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 23
+set molnum [mol new ./pss/superp/pdb/7FHTD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 24
+set molnum [mol new ./pss/superp/pdb/7AJ8A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 25
+set molnum [mol new ./pss/superp/pdb/6EIQA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 26
+set molnum [mol new ./pss/superp/pdb/7ZH8D.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 27
+set molnum [mol new ./pss/superp/pdb/7FHSC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 28
+set molnum [mol new ./pss/superp/pdb/2WO6B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 29
+set molnum [mol new ./pss/superp/pdb/8T2HA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 30
+set molnum [mol new ./pss/superp/pdb/6UWYD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 31
+set molnum [mol new ./pss/superp/pdb/6A1GA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 0
+set molnum [mol new ./pss/superp/pdb/6EIJD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 1
+set molnum [mol new ./pss/superp/pdb/7AJVB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 2
+set molnum [mol new ./pss/superp/pdb/6UWYB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 3
+set molnum [mol new ./pss/superp/pdb/6QU2B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 4
+set molnum [mol new ./pss/superp/pdb/7A5NB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 5
+set molnum [mol new ./pss/superp/pdb/7A5DA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 6
+set molnum [mol new ./pss/superp/pdb/6EISA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 7
+set molnum [mol new ./pss/superp/pdb/7OY6C.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 8
+set molnum [mol new ./pss/superp/pdb/7AJWA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 9
+set molnum [mol new ./pss/superp/pdb/6A1FA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 10
+set molnum [mol new ./pss/superp/pdb/6T6AD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 11
+set molnum [mol new ./pss/superp/pdb/7AJ4A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 12
+set molnum [mol new ./pss/superp/pdb/6EJ4A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 13
+set molnum [mol new ./pss/superp/pdb/6YF8D.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 14
+set molnum [mol new ./pss/superp/pdb/6EISB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 15
+set molnum [mol new ./pss/superp/pdb/4MQ1A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 16
+set molnum [mol new ./pss/superp/pdb/6EIVB.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 17
+set molnum [mol new ./pss/superp/pdb/4MQ1B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 18
+set molnum [mol new ./pss/superp/pdb/6EIPA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 19
+set molnum [mol new ./pss/superp/pdb/4NCTD.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 20
+set molnum [mol new ./pss/superp/pdb/6EIQC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 21
+set molnum [mol new ./pss/superp/pdb/6LN1B.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 22
+set molnum [mol new ./pss/superp/pdb/8C3GA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 23
+set molnum [mol new ./pss/superp/pdb/7AKLA.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 24
+set molnum [mol new ./pss/superp/pdb/6S17A.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 25
+set molnum [mol new ./pss/superp/pdb/7Z5NH.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 26
+set molnum [mol new ./pss/superp/pdb/5A4LC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 27
+set molnum [mol new ./pss/superp/pdb/6EISC.pdb]
+mol modstyle 0 $molnum newcartoon
+mol modcolor 0 $molnum colorid 28

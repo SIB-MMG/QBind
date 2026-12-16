@@ -1,0 +1,98 @@
+Autoselecting the best method.
+Method: SQE+qp
+Best parameters found: Schindler 2021 (CCD_gen)
+Parameters: Schindler 2021 (CCD_gen)
+Atom parameters
+Br hbo    1   :  1.050  0.098  1.232 -2.399 
+C  hbo    1   :  1.224  0.820  0.738 -2.420 
+C  hbo    2   :  1.854  1.033  0.523 -2.367 
+C  hbo    3   :  1.036  1.116  0.576 -2.406 
+Cl hbo    1   : -1.174 94.894 -7.516 -2.360 
+F  hbo    1   :  5.290  6.491 -0.021 -2.309 
+H  hbo    1   :  0.938  4.608  0.758 -2.298 
+N  hbo    1   :  2.214  1.271  0.339 -2.353 
+N  hbo    2   :  2.159  0.872 -0.605 -2.381 
+N  hbo    3   :  1.367  1.787 -0.011 -2.367 
+O  hbo    1   :  2.493  1.321  0.023 -2.340 
+O  hbo    2   :  2.457 -0.417  0.792 -2.329 
+P  hbo    2   : -0.486  1.153  0.647 -2.422 
+S  hbo    1   :  1.132  0.673  0.963 -2.323 
+S  hbo    2   :  0.207  0.963  0.937 -2.573 
+Bond parameters
+Br hbo    1    C  hbo    1    bo 1 :  2.528 
+Br hbo    1    C  hbo    2    bo 1 :  4.681 
+C  hbo    1    C  hbo    1    bo 1 :  2.880 
+C  hbo    1    C  hbo    2    bo 1 : 628.235 
+C  hbo    1    C  hbo    3    bo 1 :  2.257 
+C  hbo    1    Cl hbo    1    bo 1 : 102.187 
+C  hbo    1    F  hbo    1    bo 1 :  4.598 
+C  hbo    1    H  hbo    1    bo 1 : -2.030 
+C  hbo    1    N  hbo    1    bo 1 :  3.725 
+C  hbo    1    N  hbo    2    bo 1 :  5.625 
+C  hbo    1    O  hbo    1    bo 1 :  2.805 
+C  hbo    1    P  hbo    2    bo 1 :  3.113 
+C  hbo    1    S  hbo    1    bo 1 :  1.151 
+C  hbo    1    S  hbo    2    bo 1 :  0.792 
+C  hbo    2    C  hbo    2    bo 1 :  1.835 
+C  hbo    2    C  hbo    2    bo 2 :  0.417 
+C  hbo    2    C  hbo    3    bo 1 : 10.901 
+C  hbo    2    Cl hbo    1    bo 1 : -3.457 
+C  hbo    2    F  hbo    1    bo 1 :  3.261 
+C  hbo    2    H  hbo    1    bo 1 :  1.246 
+C  hbo    2    N  hbo    1    bo 1 :  1.939 
+C  hbo    2    N  hbo    2    bo 1 :  1.668 
+C  hbo    2    N  hbo    2    bo 2 :  0.800 
+C  hbo    2    O  hbo    1    bo 1 :  1.404 
+C  hbo    2    O  hbo    2    bo 2 :  1.851 
+C  hbo    2    P  hbo    2    bo 1 :  5.580 
+C  hbo    2    S  hbo    1    bo 1 :  3.655 
+C  hbo    2    S  hbo    2    bo 1 :  3.400 
+C  hbo    2    S  hbo    2    bo 2 : 437.375 
+C  hbo    3    C  hbo    3    bo 1 : 15.985 
+C  hbo    3    C  hbo    3    bo 3 : -0.031 
+C  hbo    3    H  hbo    1    bo 1 : -3.398 
+C  hbo    3    N  hbo    2    bo 1 :  8.009 
+C  hbo    3    N  hbo    3    bo 3 : -0.064 
+C  hbo    3    O  hbo    1    bo 1 :  4.077 
+C  hbo    3    S  hbo    1    bo 1 : -0.773 
+F  hbo    1    P  hbo    2    bo 1 :  2.636 
+F  hbo    1    S  hbo    2    bo 1 :  2.491 
+H  hbo    1    N  hbo    1    bo 1 : -0.578 
+H  hbo    1    N  hbo    2    bo 1 :  0.078 
+H  hbo    1    O  hbo    1    bo 1 : -0.727 
+H  hbo    1    P  hbo    2    bo 1 :  6.996 
+H  hbo    1    S  hbo    1    bo 1 : -2.847 
+H  hbo    1    S  hbo    2    bo 1 : 33.371 
+N  hbo    1    N  hbo    1    bo 1 : 33.699 
+N  hbo    1    N  hbo    2    bo 1 :  1.217 
+N  hbo    1    O  hbo    1    bo 1 :  0.520 
+N  hbo    1    P  hbo    2    bo 1 :  3.477 
+N  hbo    1    S  hbo    2    bo 1 :  2.082 
+N  hbo    2    N  hbo    2    bo 1 : 33.179 
+N  hbo    2    N  hbo    2    bo 2 :  0.808 
+N  hbo    2    O  hbo    1    bo 1 :  0.552 
+N  hbo    2    O  hbo    2    bo 2 :  1.705 
+N  hbo    2    P  hbo    2    bo 1 :  4.233 
+N  hbo    2    S  hbo    1    bo 1 :  2.196 
+N  hbo    2    S  hbo    2    bo 1 :  2.963 
+N  hbo    2    S  hbo    2    bo 2 :  1.408 
+O  hbo    1    O  hbo    1    bo 1 :  2.418 
+O  hbo    1    P  hbo    2    bo 1 :  3.526 
+O  hbo    1    S  hbo    1    bo 1 :  2.890 
+O  hbo    1    S  hbo    2    bo 1 :  2.416 
+O  hbo    2    P  hbo    2    bo 2 :  2.911 
+O  hbo    2    S  hbo    2    bo 2 :  2.417 
+P  hbo    2    S  hbo    1    bo 1 :  8.243 
+P  hbo    2    S  hbo    2    bo 2 : -0.381 
+S  hbo    1    S  hbo    1    bo 1 : 39.601 
+
+Number of unclassified molecules: 0
+
+Number of molecules: 1
+Number of atoms: 25
+C  hbo    1   : 1
+C  hbo    2   : 9
+H  hbo    1   : 11
+N  hbo    1   : 2
+N  hbo    2   : 1
+O  hbo    1   : 1

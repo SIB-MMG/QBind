@@ -1,0 +1,105 @@
+3 D B I O I N F O   P I P E L I N E
+===================================
+PDB : 3czv
+
+-----------------------------------
+
+PDB file found. mmCIF file found.
+
+-----------------------------------
+
+Structure check:
+                                    found
+    Nb protein(s)                       1
+    Nb strand(s)                        2
+    DNA/RNA                            No
+    Transmembrane                      No
+    Organism                 Homo sapiens
+    Expression system    Escherichia coli
+    Date                       2008-07-29
+    Method              x-ray diffraction
+
+Structure content check is OK.
+
+-----------------------------------
+
+First quality check:
+                          found | allowed
+    Nb ligand(s)              1 | 2
+    Resolution            2.000 | 2.500
+    Rfree                 0.217 | 0.25
+    R-factor              0.178 | 0.2
+    RSRCC mean            0.917 | >=0.8
+    RSR mean              0.080 | <=0.3
+
+     Ramachandran outliers(%)    Rotamer outliers(%)    Clashscore    Bonds RMSZ    Angles RMSZ
+    --------------------------  ---------------------  ------------  ------------  -------------
+               0.39                     1.32               9.29          0.36          0.91
+
+First quality check is OK
+
+-----------------------------------
+
+Get ligand files and reactions:
+
+    AZM CIF file found.
+
+-----------------------------------
+
+Ligand quality check:
+
+    Occupancy of AZM B 263 is 100.0%.
+    Quality of ligand AZM B 263 looks good.
+    Occupancy of AZM A 263 is 100.0%.
+    Quality of ligand AZM A 263 looks good.
+
+Ligand quality check is OK.
+Consider using AZM B 263 or AZM A 263
+
+-----------------------------------
+
+Second quality check:
+
+    Found 0 crystal contacts for AZM B 263
+    Found 0 crystal contacts for AZM A 263
+
+Second quality check is OK.
+Consider using AZM B 263 or AZM A 263
+
+-----------------------------------
+
+Third quality check:
+
+    Density map file retrieved.
+    EDIA looks good for AZM A 263.
+
+Third quality check is OK.
+
+Best ligands: AZM A 263
+
+-----------------------------------
+
+Get files and binding affinity:
+
+    Affinity found.
+    ProToss files retrieved.
+    SIENA ensemble retrieved for AZM_B_263.
+    SIENA ensemble retrieved for AZM_A_263.
+    PoseEdit diagram retrieved for AZM_B_263.
+    PoseEdit diagram retrieved for AZM_A_263.
+    PDB-redo file found. mmCIF-redo file found.
+    Warning: missing residue HIS B 261 close to AZM B 263
+    PLIP found 8 typed interactions for AZM_B_263, AZM_A_263.
+
+-----------------------------------
+
+Mutations and Post Translational Modifications (PTM):
+
+                        found
+    Mutations               4
+    PTM                     0
+
+===================================
+
+Completed at   : 2026-09-07 15:02:17
+

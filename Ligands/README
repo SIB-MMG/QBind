@@ -1,0 +1,57 @@
+# #####################################
+# Ligand Pipeline
+# 02 November 2026
+# @ Marine Mathieu-Bugnon
+# #####################################
+
+# Folders and files
+
+- ligands_pipeline.nf: nextflow pipeline
+- nextflow.config: config file for the nextflow pipeline
+
+# How to
+
+nextflow run pipeline.nf --list {batchlistfile}
+
+batchlistfile should contain one CCD ID per row.
+
+# Workflow
+
+| Process                       | Language  | Using                       | Docker |
+|-------------------------------|-----------|-----------------------------|--------|
+| download original coordinates | python    | pdbechem database           | yes    |
+| druglikeness check            | python    |                             | yes    |
+| partial charges               | bash      | Atomic Charge Calculator II | yes    |
+| get conformers                | python    | MolScrub, RDKit             | yes    |
+| get list of complexes         | bash      | PDBe API                    | yes    |
+| report log                    | bash      |                             | no     |
+
+## Processes
+
+1. Download original coordinates
+
+   Downloads the mmCIF and SDF files from PDBeChem (http://ftp.ebi.ac.uk/pub/databases/msd/pdbechem_v2/ccd/).
+   The pipeline stops if the files cannot be downloaded.
+
+2. Druglikeness check
+
+   Reads the mmCIF file and finds the molecular weight, the number of rotatable bonds, heavy atoms, H acceptors, H donors, rings, aromatic rings, and the ClogP.
+   Checks if the molecular weight is lower than 500, has less than 11 rotatable bonds, a number of heavy atoms between 20 and 70, maximum 5 H acceptors, maximum 5 H donors, and a ClogP lower than 6.
+   Gets the ligand ID in other databases (PDB, ChEMBL, PubChem, Drugbank, ChEBI, Drugcentral, ZINC).
+   Gets the QED, SA score, and the OiiSTER score.
+
+3. Get partial charges
+
+   Calculates the partial atomic charges using ChargeFW2 (https://github.com/sb-ncbr/ChargeFW2/tree/master).
+
+4. Get conformers
+
+   Gets the protonation state at physiological pH using MolScrub and creates possible 3D conformers using RDKit and stores them in an SDF file.
+
+5. Get list of complexes
+
+   Using the PDBe API (https://www.ebi.ac.uk/pdbe/graph-api/pdbe_doc/), gets the list of PDB complexes in which the ligand is found.
+
+6. Report log
+
+   Compute all the results in a log file and remove empty files.

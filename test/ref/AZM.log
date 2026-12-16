@@ -1,0 +1,51 @@
+3 D B I O I N F O   P I P E L I N E
+===================================
+Ligand : AZM
+
+-----------------------------------
+
+Downloading files
+
+    CIF file found.
+    SDF file found.
+
+-----------------------------------
+
+Molecule properties:
+
+    Molecular weight        221.988
+    Atoms                      19.0
+    Heavy atoms                13.0
+    TPSA                    115.040
+    Clog P                   -1.345
+    Molecular refractivity   45.332
+    H donors                    2.0
+    H acceptors                 6.0
+    Rotatable bonds             3.0
+    Rings                       1.0
+    Aromatic rings              1.0
+    Heterocycles                1.0
+    Heteroatoms                 9.0
+    QED                       0.632
+    SA                        2.461
+    Oiister                      MB
+
+Drug-likeness rules check:
+
+	Lipinski   : Yes
+	Ghose      : No
+	Veber      : Yes
+	RO3        : No
+	Muegge     : Yes
+
+-----------------------------------
+
+    Ligand found in other databases.
+    Partial charges calculated.
+    Conformers generated.
+    PDB complexes containing ligand found.
+
+===================================
+
+Completed at   : 2026-09-07 14:09:23
+

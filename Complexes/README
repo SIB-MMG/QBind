@@ -1,0 +1,158 @@
+# #####################################
+# Complex Pipeline
+# 02 November 2026
+# @ Marine Mathieu-Bugnon
+# #####################################
+
+# Folders and files
+
+- complexes_pipeline.nf: nextflow pipeline
+- nextflow.config: config file for the nextflow pipeline
+
+# How to
+
+nextflow run pipeline.nf --list {batchlistfile}
+
+batchlistfile should contain one PDB ID per row.
+
+# Options
+
+Options are specified in the nextflow.config file, but can be specified in the command when lauching the pipeline.
+
+Maximum RFree value           --maxRFree float
+Maximum R value               --maxR float
+Maximum resolution value      --maxRes float
+Maximum number of ligands     --maxLigands int
+Maximum number of proteins    --maxProteins int
+
+# Workflow
+
+| Process                       | Language  | Using                            | Docker |
+|-------------------------------|-----------|----------------------------------|--------|
+| Cleanup rejected              | bash      |                                  | no     |
+| Download original coordinates | bash      | PDBe database                    | yes    |
+| Analyse structure content     | python    |                                  | yes    |
+| Identify ligand               | python    | PDBe API                         | yes    |
+| First quality check           | python    | PDBe database                    | yes    |
+| Create ligand file            | bash      | PDBeChem database                | yes    |
+| Identify reaction             | bash/perl | identify_reaction.prl script     | yes    |
+| Ligand quality check          | python    |                                  | yes    |
+| Second quality check          | python    | gemmi                            | yes    |
+| Calculate EDIA                | bash      | PDBe database, gemmi             | yes    |
+| Third quality check           | python    |                                  | yes    |
+| Get mutations and ptm         | python    | PDBe API                         | yes    |
+| Get binding affinity          | python    | bioactivity_report_full.tsv file | yes    |
+| Retrieve PROTOSS files        | python    | proteins plus API                | yes    |
+| Compute SIENA                 | python    | proteins plus API                | yes    |
+| Compute PoseEdit              | python    | proteins plus API                | yes    |
+| Retrieve PDB-redo files       | bash      | PDB-redo API                     | yes    |
+| Get ligand similarity         | python    |                                  | yes    |
+| Get missing residues          | python    |                                  | yes    |
+| Calculate PLIP                | python    |                                  | yes    |
+| Report log                    | bash      |                                  | no     |
+
+## Processes
+
+0. Cleanup rejected
+
+   Clean structure folder if rejected before the end of the pipeline to avoid memory problem.
+
+1. Download original coordinates
+
+   The structure mmCIF file is downloaded from PDBe (https://www.ebi.ac.uk/pdbe/entry-files/download). If not found the pipeline stops.
+   The structure PDB file, if exists, is also downloaded from PDBe.
+
+2. Analyse structure content
+
+   The release date, the experimental method, the number of strands, the number of proteins, and the list of UniProt IDs are extracted from the mmCIF file.
+   The pipeline stops if the experimental method is not x-ray diffraction.
+
+3. Identify ligands and bound molecules
+
+   Bound molecules are retrieved using the PDBe API (https://www.ebi.ac.uk/pdbe/graph-api/pdbe_doc/) (https://www.ebi.ac.uk/pdbe/graph-api/pdb/bound_molecules/).
+   A check is done on the mmCIF to see if bound molecules were not retrieved with the api (biological assembly).
+   Molecules are kept as ligands if not in the excluded-molecules.list. The process also checks if there are potential covalent links, and get the CCD code, the chain, and the residue number of the molecule.
+   Using also the PDBe API (https://www.ebi.ac.uk/pdbe/graph-api/pdbe_pages/binding_sites/), the process retrieves, for each ligand, its entity ID, and residues in the binding site.
+
+4. First quality check
+
+   The number of ligands is checked.
+   The validation report in mmCIF format is downloaded from RCSB (https://files.rcsb.org/pub/pdb/validation_reports/). 
+   The resolution and RFree values are extracted from the complex mmCIF file if the validation report does not exist.
+   The ramachandran report and the validation report of each ligands are extracted from the validation report.
+   The pipeline stops if the number of ligands is higher than the specified parameter or if the resolution and R values are too high.
+
+5. Create ligand file
+
+   If the complex PDB file exists, create a PDB file for each ligand from the PDB complex file.
+   Downloads the mmCIF file for each ligand from PDBeChem (https://ftp.ebi.ac.uk/pub/databases/msd/pdbechem_v2/ccd).
+   The pipeline stops if the ligand mmCIF file cannot be found.
+
+6. Identify reaction
+
+   Send potiental covalent links to the identify_reaction.prl script to identify covalent reactions.
+   Iterates over the ligand atoms to determine the reaction doing the covalent link.
+
+7. Ligand quality check
+
+   Check if ligands are missing atoms and the occupancy of each atom.
+   The pipeline stops if missing atoms are found. Check if the ligand is doing a covalent reaction before discarding it.
+   Ligands with more than 80% occupancy are kept.
+
+8. Second quality check
+
+   Run gemmi to calculate crystal contacts within 4.5 Å and print all the pairs of atoms.
+   Print the number of bound molecules, mutations, post translational modifications, and crystal contacts.
+   The pipeline stops if crystal contacts are found.
+
+9. Calculate EDIA
+   
+   Retrieves the density map files from PDB (https://files.wwpdb.org/pub/pdb/validation_reports).
+   Converts the map files with gemmi.
+   Calculate the EDIA of the complex using density-fitness (https://github.com/PDB-REDO/density-fitness).
+
+10. Third quality check
+
+   Looking at the EDIA values, checks the resolution of the ligand, and of protein residues at 5Å and 7.5Å of the ligand.
+   The pipeline stops if the resolution is less than 0.8 for at least one residue at 5Å or the ligand itself, or if at least one residue at 7.5Å has a resolution less than 0.4.
+
+11. Get mutations and ptm
+
+   Retrieves the mutated residues using the PDBe API (https://www.ebi.ac.uk/pdbe/graph-api/pdb/mutated_AA_or_NA/). For each mutations, gets the chain, the residue number, and the details of the mutation.
+   Retrieves the post translational modifications using the PDBe API (https://www.ebi.ac.uk/pdbe/graph-api/pdb/modified_AA_or_NA/). For each post translational modification, gets the chain, the residue number, and the modified residue.
+
+12. Get the binding affinity
+
+   Grep the activity of the structure in bioactivity_report_full.tsv downloaded from PDBeChem (https://ftp.ebi.ac.uk/pub/databases/msd/pdbechem_v2/additional_data/bioactivity_reports).
+
+13. Retrieve PROTOSS files
+
+   Downloads tautomers and protonation states of the protein, in PDB file format, and the ligand, in SDF file format, through ProToss (https://proteins.plus/api/protoss_rest).
+
+14. Run SIENA
+
+   Compute alternative conformations of the same or sequentially closely related binding sites for each ligand using SIENA through the Proteins plus server (https://proteins.plus/api/siena_rest).
+
+15. Run PoseEdit
+
+   Get the ligand interaction diagram for each ligand using PoseEdit through the Proteins plus server (https://proteins.plus/help/poseview2_rest).
+
+16. Retrieve PDB-redo files
+   
+   Downloads the PDB and mmCIF files from PDB-REDO (https://pdb-redo.eu/db/).
+
+17. Get ligand similarity
+
+   Get the residues at 5Å retrieved in the third quality check. Compare the ligand poses and compute their similarity.
+
+18. Get missing residues
+
+   Missing residues are retrieved from the mmCIF structure file. A warning is printed if missing residues are close to residues at 5Å.
+
+19. Calculate PLIP
+
+   Run PLIP in the ProToss complex file for each ligand.
+
+20. Report log
+
+   Compute all the results in a log file and remove empty files.

@@ -1,0 +1,65 @@
+# #####################################
+# Protein Pipeline
+# 02 November 2026
+# @ Marine Mathieu-Bugnon
+# #####################################
+
+# Folders and files
+
+- nextflow.config: config file for the nextflow pipeline
+- proteins_pipeline.nf: nextflow pipeline
+
+# How to
+
+nextflow run pipeline.nf --list {batchlistfile}
+
+batchlistfile should contain one UniProt ID per row.
+
+# Workflow
+
+| Process               | Language | Using             | Docker |
+|-----------------------|----------|-------------------|--------|
+| get basic info        | python   | UniProtKB         | yes    |
+| get list of complexes | python   | PDBe API          | yes    |
+| calculate pss         | python   | PDBe API + PSS    | yes    |
+| get activity          | python   | ChEMBL API        | yes    |
+| get binding sites     | python   | PDBe API + PSS    | yes    |
+| run DogSite3          | python   | Proteins plus API | yes    |
+| report log            | bash     |                   | no     |
+
+## Processes
+
+1. Get basic information
+
+   Using the UniProt API (https://rest.uniprot.org/uniprotkb/) gets, the UniProtKB ID, the organism scientific name, the protein description, genes involved, isoforms, class, and comments on the protein.
+
+2. Get list of PDB complexes
+
+   Using the PDBe API (https://www.ebi.ac.uk/pdbe/graph-api/pdbe_doc/), gets the list of PDB structures mapping to a UniProt accession sorted by coverage of the protein and, if the coverage is the same, gets the resolution.
+   Gets also the ligands binding residues for a UniProt accession
+
+3. Calculate PSS
+
+   Gets the list of PDB structures with the correct chain of the protein from PDBe API to create the structure list needed by PSS (http://thomasgaillard.fr/pss/#presentation).
+   Downloads the PDB files from PDBe (https://www.ebi.ac.uk/pdbe/entry-files/download/).
+   Then perform PSS using the structure list, and write an html report.
+
+4. Get the activity
+
+   Get the ChEMBL ID of the protein from the ChEMBL API (https://www.ebi.ac.uk/chembl/api/data/target). Get the activity for each ChEMBL ID in chembl_35_bioactives_homosapiens.csv (binding assays with nM as standard unit, '=' for the standard relation, positive standard values, and no data validity comment or manually validated. Standard type must be IC50, Ki, or Kd).
+   Best values are kept for each molecule. Molecules are considered as actives if their standard values is lower than 10000 nm (< 1 µM), they are considered as inactives if their standard value is higher than 100000 nM (> 100 µM).
+
+   To compute a list of alleged inactives, descriptors of actives were calculated. Then, we take 300 random non tested molecules for each active. We compute the similarity between descriptors and keep the 100 most similar molecules par active as alleged inactives.
+
+5. Get binding sites
+
+   Binding site are retrieved from BioLip (https://zhanggroup.org/BioLiP/).
+
+6. Run DoGSite3
+
+   Picks the complex with highest coverage from the list produced by get_list_of_complexes and runs pocket/druggability prediction on it using DoGSite3 through the Proteins plus server (https://proteins.plus/api/dogsite3_rest).
+
+7. Report log
+
+   Compute all the results in a log file and remove empty files.
+   

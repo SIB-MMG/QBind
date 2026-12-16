@@ -1,0 +1,13 @@
+site,type,reschain,resnr,restype,distance
+6SD:A:501,hbond,A,241,LEU,3.08
+6SD:A:501,hbond,A,188,LYS,3.63
+6SD:A:501,hbond,A,307,ASP,3.38
+6SD:A:501,hbond,A,203,GLU,2.84
+6SD:A:501,hydrophobic,A,222,VAL,3.78
+6SD:A:501,hydrophobic,A,222,VAL,3.9
+6SD:A:501,hydrophobic,A,238,PHE,3.77
+6SD:A:501,hydrophobic,A,238,PHE,3.48
+6SD:A:501,hydrophobic,A,294,LEU,3.6
+6SD:A:501,hydrophobic,A,306,VAL,3.81
+6SD:A:501,hydrophobic,A,186,ALA,3.4
+6SD:A:501,water-bridge,A,307,ASP,3.94

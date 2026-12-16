@@ -1,0 +1,32 @@
+CCDID                          6SD
+InChI                          InChI=1S/C10H11N3O/c1-14-8-4-2-7(3-5-8)9-6-10(11)13-12-9/h2-6H,1H3,(H3,11,12,13)
+InChIKey                       UPAGEJODHNVJNM-UHFFFAOYSA-N
+SMILES_CANONICAL               COc1ccc(cc1)c2cc([nH]n2)N
+SYSTEMATIC NAME                3-(4-methoxyphenyl)-1~{H}-pyrazol-5-amine
+Synonyms                       
+formula                        C10 H11 N3 O
+formal_charge                  0
+fragments                      phenyl ; pyrazole
+exactmw                        189.090211972
+NumAtoms                       25.0
+NumHeavyAtoms                  14.0
+tpsa                           63.93000000000001
+CrippenClogP                   0.44446
+CrippenMR                      52.23210000000002
+NumHBD                         2.0
+NumHBA                         3.0
+NumRotatableBonds              3.0
+NumRings                       2.0
+NumAromaticRings               2.0
+NumHeterocycles                1.0
+NumHeteroatoms                 4.0
+NumAtomStereoCenters           0.0
+QED                            0.755
+SA                             2.113
+Oiister                        MT
+Lipinski                       Yes
+Ghose                          Yes
+Veber                          Yes
+RO3                            Yes
+NumC                           10
+Muegge                         No

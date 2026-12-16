@@ -1,0 +1,632 @@
+***                 PSS - Protein Structural Statistics                  ***
+***                                                                      ***
+***                               v1.2                                   ***
+***                                                                      ***
+*** Copyright (c) 2006-2016                                              ***
+*** Thomas Gaillard, Benjamin Schwarz, Roland H. Stote, Annick Dejaegere ***
+***                                                                      ***
+*** written by Thomas Gaillard <thomas.gaillard@polytechnique.edu>       ***
+*** with contributions from                                              ***
+*** Benjamin Schwarz, Roland H. Stote, and Annick Dejaegere              ***
+***                                                                      ***
+*** This program is free software; you can redistribute it and/or modify ***
+*** it under the terms of the GNU General Public License as published by ***
+*** the Free Software Foundation; either version 2 of the License, or    ***
+*** (at your option) any later version.                                  ***
+
+run by  on Mon Sep  7 12:48:18 UTC 2026
+
+Project name:				pss
+Project path:				.
+PDB path:				.
+Structure list file:			structlist.dat
+Alignment method:			clustalo
+First alignment position:		1
+Structure superposition method:		theseus
+Cartesian statistics requested
+Dihedral statistics requested
+HTML report requested
+HTML path:				.
+
+command line:
+pss --structlist structlist.dat --project pss --superp --report --cartstat --dihestat
+
+[Read structure list]
+structure list file: structlist.dat
+8C3Q B 
+4AZE C 
+4YLJ B 
+2VX3 B 
+6YF8 C 
+6S1I A 
+7A4R A 
+4YLJ C 
+7A55 B 
+5A54 D 
+6EIR D 
+4MQ2 B 
+7AKB B 
+6QU2 C 
+5A4T C 
+5AIK C 
+6EIV D 
+7A4W A 
+4YU2 A 
+7FHT B 
+6EIL B 
+8C3R B 
+7Z5N E 
+7A4S A 
+6T6A C 
+7FHT C 
+3ANQ B 
+8C3G C 
+7A5L A 
+6EIV A 
+4YU2 B 
+7AKE B 
+7Z5N B 
+6LN1 A 
+4YLK A 
+7AJS B 
+6T6A A 
+5A4T D 
+6EIL C 
+6S1I C 
+8R8E A 
+6EIR C 
+4NCT A 
+7AJS A 
+7O7K B 
+7AKE A 
+6EIQ D 
+4YU2 D 
+7A4O B 
+7Z5N F 
+6EIR B 
+7Z5N A 
+7AKB A 
+5A4L D 
+7AKA A 
+5A3X A 
+9FPX A 
+5A4E C 
+5A54 C 
+3ANR C 
+6EIJ A 
+6EIP D 
+7AJV A 
+4YU2 C 
+4MQ2 A 
+7A52 B 
+5A3X D 
+5A4Q A 
+8C3R A 
+6EIF B 
+7Z5N G 
+7A4O A 
+7Z5N D 
+7O7K A 
+4NCT C 
+7AJ7 A 
+7ZH8 B 
+6S1I B 
+6UIP A 
+6YF8 A 
+7A53 A 
+7AJ5 A 
+5AIK D 
+3ANR D 
+8R8E D 
+6EIL A 
+6EIR A 
+3ANR A 
+6T6A B 
+7AJM A 
+6S1B A 
+6S11 B 
+5A4Q B 
+4NCT B 
+7A5N A 
+6S11 A 
+7A4R B 
+7FHS A 
+7ZH8 C 
+2WO6 A 
+8C3G D 
+7A55 A 
+6EIF A 
+6EJ4 B 
+7A5B B 
+6UIP C 
+5A4Q C 
+5AIK A 
+4YLJ D 
+4MQ1 D 
+6EIQ B 
+8R8E B 
+7A53 B 
+5AIK B 
+4AZE B 
+7AKA B 
+6A1G B 
+5A4T A 
+3ANQ C 
+6EIF C 
+5A4E D 
+6S1I D 
+2VX3 A 
+7Z5N C 
+7AJA A 
+4AZE A 
+2VX3 C 
+7A4W B 
+8T2H B 
+8YEV B 
+7AJY A 
+5A4L B 
+5A4L A 
+3ANQ A 
+3ANR B 
+7ZH8 A 
+6EIP C 
+5A54 A 
+7FHS D 
+8C3Q A 
+4MQ2 C 
+6EIJ B 
+7AK2 B 
+7AK2 A 
+6EIP B 
+7A51 A 
+6UIP B 
+5A54 B 
+7FHT A 
+5A3X C 
+8C3G B 
+8YEV A 
+7FHT D 
+7AJ8 A 
+6EIQ A 
+7ZH8 D 
+7FHS C 
+2WO6 B 
+8T2H A 
+6UWY D 
+6A1G A 
+6EIJ D 
+7AJV B 
+6UWY B 
+6QU2 B 
+7A5N B 
+7A5D A 
+6EIS A 
+7OY6 C 
+7AJW A 
+6A1F A 
+6T6A D 
+7AJ4 A 
+6EJ4 A 
+6YF8 D 
+6EIS B 
+4MQ1 A 
+6EIV B 
+4MQ1 B 
+6EIP A 
+4NCT D 
+6EIQ C 
+6LN1 B 
+8C3G A 
+7AKL A 
+6S17 A 
+7Z5N H 
+5A4L C 
+6EIS C 
+number of PDB files: 189
+number of families: 1
+
+[Get structures]
+8C3Q is present
+4AZE is present
+4YLJ is present
+2VX3 is present
+6YF8 is present
+6S1I is present
+7A4R is present
+4YLJ is present
+7A55 is present
+5A54 is present
+6EIR is present
+4MQ2 is present
+7AKB is present
+6QU2 is present
+5A4T is present
+5AIK is present
+6EIV is present
+7A4W is present
+4YU2 is present
+7FHT is present
+6EIL is present
+8C3R is present
+7Z5N is present
+7A4S is present
+6T6A is present
+7FHT is present
+3ANQ is present
+8C3G is present
+7A5L is present
+6EIV is present
+4YU2 is present
+7AKE is present
+7Z5N is present
+6LN1 is present
+4YLK is present
+7AJS is present
+6T6A is present
+5A4T is present
+6EIL is present
+6S1I is present
+8R8E is present
+6EIR is present
+4NCT is present
+7AJS is present
+7O7K is present
+7AKE is present
+6EIQ is present
+4YU2 is present
+7A4O is present
+7Z5N is present
+6EIR is present
+7Z5N is present
+7AKB is present
+5A4L is present
+7AKA is present
+5A3X is present
+9FPX is present
+5A4E is present
+5A54 is present
+3ANR is present
+6EIJ is present
+6EIP is present
+7AJV is present
+4YU2 is present
+4MQ2 is present
+7A52 is present
+5A3X is present
+5A4Q is present
+8C3R is present
+6EIF is present
+7Z5N is present
+7A4O is present
+7Z5N is present
+7O7K is present
+4NCT is present
+7AJ7 is present
+7ZH8 is present
+6S1I is present
+6UIP is present
+6YF8 is present
+7A53 is present
+7AJ5 is present
+5AIK is present
+3ANR is present
+8R8E is present
+6EIL is present
+6EIR is present
+3ANR is present
+6T6A is present
+7AJM is present
+6S1B is present
+6S11 is present
+5A4Q is present
+4NCT is present
+7A5N is present
+6S11 is present
+7A4R is present
+7FHS is present
+7ZH8 is present
+2WO6 is present
+8C3G is present
+7A55 is present
+6EIF is present
+6EJ4 is present
+7A5B is present
+6UIP is present
+5A4Q is present
+5AIK is present
+4YLJ is present
+4MQ1 is present
+6EIQ is present
+8R8E is present
+7A53 is present
+5AIK is present
+4AZE is present
+7AKA is present
+6A1G is present
+5A4T is present
+3ANQ is present
+6EIF is present
+5A4E is present
+6S1I is present
+2VX3 is present
+7Z5N is present
+7AJA is present
+4AZE is present
+2VX3 is present
+7A4W is present
+8T2H is present
+8YEV is present
+7AJY is present
+5A4L is present
+5A4L is present
+3ANQ is present
+3ANR is present
+7ZH8 is present
+6EIP is present
+5A54 is present
+7FHS is present
+8C3Q is present
+4MQ2 is present
+6EIJ is present
+7AK2 is present
+7AK2 is present
+6EIP is present
+7A51 is present
+6UIP is present
+5A54 is present
+7FHT is present
+5A3X is present
+8C3G is present
+8YEV is present
+7FHT is present
+7AJ8 is present
+6EIQ is present
+7ZH8 is present
+7FHS is present
+2WO6 is present
+8T2H is present
+6UWY is present
+6A1G is present
+6EIJ is present
+7AJV is present
+6UWY is present
+6QU2 is present
+7A5N is present
+7A5D is present
+6EIS is present
+7OY6 is present
+7AJW is present
+6A1F is present
+6T6A is present
+7AJ4 is present
+6EJ4 is present
+6YF8 is present
+6EIS is present
+4MQ1 is present
+6EIV is present
+4MQ1 is present
+6EIP is present
+4NCT is present
+6EIQ is present
+6LN1 is present
+8C3G is present
+7AKL is present
+6S17 is present
+7Z5N is present
+5A4L is present
+6EIS is present
+
+[Read structures]
+8C3QB : TYR  136 - LYS  480 : 343 residues : 2697 atoms
+4AZEC : GLU  132 - LYS  481 : 348 residues : 2786 atoms
+4YLJB : LYS  134 - LYS  481 : 347 residues : 2818 atoms
+2VX3B : VAL  135 - LYS  480 : 340 residues : 2736 atoms
+6YF8C : VAL  135 - PHE  479 : 332 residues : 2662 atoms
+6S1IA : VAL  135 - LYS  481 : 346 residues : 2807 atoms
+7A4RA : VAL  141 - ALA  480 : 335 residues : 2722 atoms
+4YLJC : VAL  135 - LYS  481 : 346 residues : 2817 atoms
+7A55B : LYS  134 - LYS  481 : 340 residues : 2765 atoms
+5A54D : LYS  134 - PHE  479 : 334 residues : 2710 atoms
+6EIRD : LYS  134 - PHE  479 : 332 residues : 2695 atoms
+4MQ2B : VAL  135 - LYS  480 : 338 residues : 2736 atoms
+7AKBB : PRO  142 - LYS  481 : 333 residues : 2684 atoms
+6QU2C : LYS  134 - THR  482 : 348 residues : 2835 atoms
+5A4TC : VAL  135 - PHE  479 : 332 residues : 2662 atoms
+5AIKC : LYS  134 - LYS  481 : 342 residues : 2761 atoms
+6EIVD : LYS  134 - PHE  479 : 332 residues : 2695 atoms
+7A4WA : TYR  136 - LYS  481 : 339 residues : 2754 atoms
+4YU2A : LYS  134 - THR  482 : 348 residues : 2817 atoms
+7FHTB : LYS  134 - LYS  480 : 340 residues : 2775 atoms
+6EILB : ARG  133 - LYS  480 : 339 residues : 5469 atoms
+8C3RB : TYR  136 - LYS  480 : 344 residues : 2744 atoms
+7Z5NE : VAL  135 - LYS  480 : 339 residues : 2698 atoms
+7A4SA : VAL  149 - LYS  481 : 330 residues : 2625 atoms
+6T6AC : VAL  135 - LYS  481 : 346 residues : 2821 atoms
+7FHTC : LYS  134 - LYS  480 : 340 residues : 2749 atoms
+3ANQB : ARG  133 - LYS  481 : 343 residues : 2786 atoms
+8C3GC : LYS  134 - LYS  480 : 340 residues : 2708 atoms
+7A5LA : MET  147 - LYS  481 : 330 residues : 2666 atoms
+6EIVA : LYS  134 - LYS  480 : 341 residues : 2778 atoms
+4YU2B : LYS  134 - LYS  481 : 347 residues : 2792 atoms
+7AKEB : PRO  142 - LYS  481 : 333 residues : 2690 atoms
+7Z5NB : VAL  135 - LYS  480 : 342 residues : 2708 atoms
+6LN1A : VAL  135 - LYS  480 : 341 residues : 2792 atoms
+4YLKA : LYS  134 - LYS  481 : 341 residues : 2770 atoms
+7AJSB : PRO  142 - ALA  480 : 331 residues : 2668 atoms
+6T6AA : VAL  135 - LYS  481 : 346 residues : 2821 atoms
+5A4TD : LYS  134 - PHE  479 : 332 residues : 2695 atoms
+6EILC : VAL  135 - PHE  479 : 332 residues : 5257 atoms
+6S1IC : VAL  135 - LYS  481 : 344 residues : 2767 atoms
+8R8EA : VAL  135 - LYS  481 : 346 residues : 2792 atoms
+6EIRC : VAL  135 - PHE  479 : 332 residues : 2668 atoms
+4NCTA : LYS  134 - LYS  480 : 341 residues : 2782 atoms
+7AJSA : VAL  141 - ALA  480 : 335 residues : 2722 atoms
+7O7KB : ARG  133 - LYS  480 : 344 residues : 2960 atoms
+7AKEA : VAL  141 - LYS  481 : 331 residues : 2676 atoms
+6EIQD : LYS  134 - PHE  479 : 332 residues : 2695 atoms
+4YU2D : VAL  135 - LYS  481 : 346 residues : 2789 atoms
+7A4OB : LYS  134 - LYS  481 : 340 residues : 2761 atoms
+7Z5NF : VAL  135 - LYS  480 : 345 residues : 2659 atoms
+6EIRB : ARG  133 - LYS  480 : 334 residues : 2705 atoms
+7Z5NA : VAL  135 - LYS  480 : 345 residues : 2750 atoms
+7AKBA : PRO  142 - LYS  481 : 331 residues : 2664 atoms
+5A4LD : LYS  134 - PHE  479 : 334 residues : 2716 atoms
+7AKAA : PRO  142 - LYS  481 : 331 residues : 2677 atoms
+5A3XA : LYS  134 - LYS  481 : 342 residues : 2791 atoms
+9FPXA : TYR  136 - PHE  479 : 336 residues : 2644 atoms
+5A4EC : LYS  134 - ALA  473 : 262 residues : 2145 atoms
+5A54C : VAL  135 - PHE  479 : 332 residues : 2662 atoms
+3ANRC : LYS  134 - LYS  481 : 337 residues : 2757 atoms
+6EIJA : LYS  134 - LYS  480 : 341 residues : 2778 atoms
+6EIPD : LYS  134 - PHE  479 : 332 residues : 2695 atoms
+7AJVA : ARG  143 - LYS  481 : 333 residues : 2693 atoms
+4YU2C : VAL  135 - LYS  481 : 346 residues : 2791 atoms
+4MQ2A : TYR  136 - LYS  481 : 343 residues : 2784 atoms
+7A52B : PRO  142 - ALA  480 : 331 residues : 2669 atoms
+5A3XD : LYS  134 - LYS  480 : 331 residues : 2706 atoms
+5A4QA : LYS  134 - LYS  480 : 341 residues : 2774 atoms
+8C3RA : VAL  135 - LYS  480 : 345 residues : 2745 atoms
+6EIFB : ARG  133 - LYS  480 : 337 residues : 2723 atoms
+7Z5NG : ASN  137 - LYS  480 : 332 residues : 2571 atoms
+7A4OA : TYR  136 - LYS  481 : 340 residues : 2741 atoms
+7Z5ND : VAL  135 - LYS  480 : 337 residues : 2642 atoms
+7O7KA : LYS  134 - LYS  480 : 344 residues : 2814 atoms
+4NCTC : LYS  134 - PHE  479 : 339 residues : 2765 atoms
+7AJ7A : VAL  149 - LYS  481 : 328 residues : 2624 atoms
+7ZH8B : VAL  135 - LYS  481 : 346 residues : 2794 atoms
+6S1IB : VAL  135 - LYS  481 : 345 residues : 2778 atoms
+6UIPA : LYS  131 - PHE  479 : 344 residues : 2817 atoms
+6YF8A : LYS  134 - LYS  480 : 341 residues : 2778 atoms
+7A53A : PRO  142 - LYS  481 : 333 residues : 2703 atoms
+7AJ5A : VAL  149 - LYS  481 : 329 residues : 2667 atoms
+5AIKD : LYS  134 - LYS  480 : 342 residues : 2754 atoms
+3ANRD : LYS  134 - PHE  479 : 340 residues : 2777 atoms
+8R8ED : VAL  135 - LYS  480 : 346 residues : 2768 atoms
+6EILA : LYS  134 - LYS  480 : 341 residues : 5558 atoms
+6EIRA : LYS  134 - LYS  480 : 341 residues : 2778 atoms
+3ANRA : LYS  134 - LYS  481 : 342 residues : 2785 atoms
+6T6AB : VAL  135 - LYS  481 : 346 residues : 2807 atoms
+7AJMA : VAL  141 - ALA  480 : 335 residues : 2722 atoms
+6S1BA : VAL  135 - LYS  481 : 337 residues : 5380 atoms
+6S11B : TYR  136 - LYS  480 : 329 residues : 2530 atoms
+5A4QB : ARG  133 - LYS  480 : 335 residues : 2711 atoms
+4NCTB : ARG  133 - LYS  480 : 333 residues : 2715 atoms
+7A5NA : ARG  143 - LYS  481 : 334 residues : 2671 atoms
+6S11A : LYS  134 - LYS  480 : 343 residues : 2773 atoms
+7A4RB : PRO  142 - ALA  480 : 331 residues : 2668 atoms
+7FHSA : LYS  134 - LYS  481 : 342 residues : 2782 atoms
+7ZH8C : TYR  136 - LYS  481 : 345 residues : 2737 atoms
+2WO6A : ARG  133 - LYS  481 : 344 residues : 2799 atoms
+8C3GD : LYS  134 - LYS  480 : 336 residues : 2640 atoms
+7A55A : TYR  136 - LYS  481 : 339 residues : 2748 atoms
+6EIFA : LYS  134 - LYS  480 : 343 residues : 2784 atoms
+6EJ4B : ARG  133 - LYS  480 : 337 residues : 2723 atoms
+7A5BB : LYS  134 - LYS  481 : 340 residues : 2762 atoms
+6UIPC : LYS  131 - SER  477 : 305 residues : 2492 atoms
+5A4QC : VAL  135 - PHE  479 : 332 residues : 2652 atoms
+5AIKA : LYS  134 - LYS  481 : 344 residues : 2778 atoms
+4YLJD : LYS  134 - LYS  481 : 347 residues : 2822 atoms
+4MQ1D : VAL  135 - PHE  479 : 336 residues : 2686 atoms
+6EIQB : ARG  133 - LYS  480 : 339 residues : 2749 atoms
+8R8EB : VAL  135 - LYS  481 : 346 residues : 2795 atoms
+7A53B : PRO  142 - LYS  481 : 332 residues : 2632 atoms
+5AIKB : LYS  134 - LYS  481 : 342 residues : 2754 atoms
+4AZEB : VAL  135 - LYS  481 : 345 residues : 2791 atoms
+7AKAB : PRO  142 - LYS  481 : 334 residues : 2687 atoms
+6A1GB : VAL  135 - LYS  480 : 337 residues : 2752 atoms
+5A4TA : LYS  134 - LYS  480 : 341 residues : 2778 atoms
+3ANQC : LYS  134 - LYS  481 : 340 residues : 2765 atoms
+6EIFC : VAL  135 - PHE  479 : 316 residues : 2523 atoms
+5A4ED : LYS  134 - LYS  480 : 331 residues : 2690 atoms
+6S1ID : VAL  135 - LYS  481 : 345 residues : 2759 atoms
+2VX3A : VAL  135 - LYS  481 : 346 residues : 2800 atoms
+7Z5NC : LYS  134 - LYS  480 : 343 residues : 2725 atoms
+7AJAA : ILE  148 - LYS  481 : 329 residues : 2668 atoms
+4AZEA : GLU  132 - LYS  481 : 348 residues : 2818 atoms
+2VX3C : VAL  135 - LYS  480 : 338 residues : 2710 atoms
+7A4WB : LYS  134 - LYS  481 : 340 residues : 2765 atoms
+8T2HB : VAL  135 - LYS  481 : 341 residues : 2786 atoms
+8YEVB : VAL  135 - LYS  480 : 340 residues : 2777 atoms
+7AJYA : ARG  143 - LYS  481 : 333 residues : 2663 atoms
+5A4LB : ARG  133 - LYS  480 : 339 residues : 2745 atoms
+5A4LA : LYS  134 - LYS  480 : 341 residues : 2774 atoms
+3ANQA : LYS  134 - LYS  481 : 342 residues : 2785 atoms
+3ANRB : ARG  133 - LYS  481 : 342 residues : 2787 atoms
+7ZH8A : VAL  135 - THR  482 : 347 residues : 2811 atoms
+6EIPC : VAL  135 - PHE  479 : 338 residues : 2699 atoms
+5A54A : LYS  134 - LYS  480 : 341 residues : 2774 atoms
+7FHSD : LYS  134 - LYS  480 : 341 residues : 2779 atoms
+8C3QA : LYS  134 - LYS  480 : 343 residues : 2736 atoms
+4MQ2C : VAL  135 - LYS  480 : 339 residues : 2696 atoms
+6EIJB : ARG  133 - LYS  480 : 339 residues : 2741 atoms
+7AK2B : PRO  142 - LYS  481 : 331 residues : 2663 atoms
+7AK2A : ARG  143 - LYS  481 : 334 residues : 2690 atoms
+6EIPB : ARG  133 - LYS  480 : 339 residues : 2745 atoms
+7A51A : MET  147 - LYS  481 : 330 residues : 2676 atoms
+6UIPB : TYR  136 - PHE  478 : 337 residues : 2750 atoms
+5A54B : ARG  133 - LYS  480 : 339 residues : 2745 atoms
+7FHTA : LYS  134 - LYS  481 : 342 residues : 2781 atoms
+5A3XC : LYS  134 - LYS  481 : 333 residues : 2714 atoms
+8C3GB : LYS  134 - LYS  480 : 332 residues : 2637 atoms
+8YEVA : VAL  135 - LYS  480 : 345 residues : 2818 atoms
+7FHTD : LYS  134 - LYS  480 : 341 residues : 2751 atoms
+7AJ8A : ILE  148 - LYS  481 : 329 residues : 2664 atoms
+6EIQA : LYS  134 - LYS  480 : 341 residues : 2778 atoms
+7ZH8D : VAL  135 - LYS  480 : 345 residues : 2769 atoms
+7FHSC : LYS  134 - LYS  480 : 340 residues : 2765 atoms
+2WO6B : TYR  136 - LYS  480 : 339 residues : 2750 atoms
+8T2HA : TYR  136 - LYS  480 : 338 residues : 2763 atoms
+6UWYD : LYS  134 - LYS  481 : 347 residues : 2822 atoms
+6A1GA : LYS  134 - LYS  480 : 337 residues : 2750 atoms
+6EIJD : LYS  134 - PHE  479 : 338 residues : 2741 atoms
+7AJVB : PRO  142 - LYS  481 : 331 residues : 2664 atoms
+6UWYB : LYS  134 - LYS  481 : 347 residues : 2818 atoms
+6QU2B : LYS  134 - THR  482 : 348 residues : 2824 atoms
+7A5NB : ARG  143 - LYS  481 : 328 residues : 2627 atoms
+7A5DA : MET  147 - LYS  481 : 330 residues : 2679 atoms
+6EISA : LYS  134 - LYS  480 : 344 residues : 2779 atoms
+7OY6C : VAL  135 - LYS  481 : 342 residues : 2727 atoms
+7AJWA : VAL  149 - LYS  481 : 329 residues : 2640 atoms
+6A1FA : LYS  134 - ALA  483 : 345 residues : 2801 atoms
+6T6AD : VAL  135 - LYS  481 : 346 residues : 2815 atoms
+7AJ4A : VAL  149 - LYS  481 : 328 residues : 2652 atoms
+6EJ4A : LYS  134 - LYS  480 : 343 residues : 2784 atoms
+6YF8D : LYS  134 - PHE  479 : 330 residues : 2681 atoms
+6EISB : ARG  133 - LYS  480 : 339 residues : 2737 atoms
+4MQ1A : VAL  135 - LYS  480 : 345 residues : 2797 atoms
+6EIVB : ARG  133 - LYS  480 : 339 residues : 2741 atoms
+4MQ1B : VAL  135 - LYS  480 : 340 residues : 2755 atoms
+6EIPA : LYS  134 - LYS  480 : 341 residues : 2778 atoms
+4NCTD : LYS  134 - LYS  480 : 331 residues : 2706 atoms
+6EIQC : VAL  135 - PHE  479 : 332 residues : 2662 atoms
+6LN1B : TYR  140 - PHE  479 : 330 residues : 2704 atoms
+8C3GA : LYS  134 - LYS  480 : 343 residues : 2763 atoms
+7AKLA : ILE  148 - LYS  481 : 329 residues : 2657 atoms
+6S17A : LYS  134 - THR  482 : 342 residues : 5430 atoms
+7Z5NH : VAL  135 - LYS  480 : 306 residues : 2325 atoms
+5A4LC : VAL  135 - PHE  479 : 332 residues : 2662 atoms
+6EISC : VAL  135 - PHE  479 : 340 residues : 2720 atoms
+number of structures: 189
+
+[Multiple sequence alignment]
+clustalo method (multiple sequence alignment with Clustal-Omega)
+
+[Read multiple sequence alignment]
+number of sequences: 189
+length: 353
+
+[Consensus sequence determination]
+determine consensus sequence from alignment
+
+[Structure superposition]
+reference structure is: 8C3QB
+theseus method (structure superposition with Theseus)
+
+[Structural statistics in dihedral coordinates]
+
+[Structural statistics in Cartesian coordinates]
+superposed structures will be used
+
+[Generate figures]
+
+[Generate HTML report]

@@ -1,0 +1,2 @@
+bm_id,chem_comp_id,chain_id,author_residue_number,molecule_type,label_asym_id,label_entity_id,assembly_id
+bm1,6SD,A,501,Ligand,B,2,1

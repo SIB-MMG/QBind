@@ -1,0 +1,435 @@
+pdb_id	chain_id	coverage	experimental_method	resolution	start	end	unp_start	unp_end	uniprot_id	lig_name	contact_residues	contact_residues_index
+2vx3	A	0.471	X-ray diffraction	2.4	24	382	127	485	CL	CHLORIDE ION	LYS,PHE	188,238
+2vx3	A	0.471	X-ray diffraction	2.4	24	382	127	485	D15	N-(5-{[(2S)-4-amino-2-(3-chlorophenyl)butanoyl]amino}-1H-indazol-3-yl)benzamide	LYS,PHE,GLU,MET,LEU,SER,TYR,ASP	188,238,239,240,241,242,243,307
+2vx3	A	0.471	X-ray diffraction	2.4	24	382	127	485	P6G	HEXAETHYLENE GLYCOL	MET	240
+2vx3	A	0.471	X-ray diffraction	2.4	24	382	127	485	SO4	SULFATE ION	LYS	289
+2vx3	B	0.471	X-ray diffraction	2.4	24	382	127	485	D15	N-(5-{[(2S)-4-amino-2-(3-chlorophenyl)butanoyl]amino}-1H-indazol-3-yl)benzamide	ILE,GLY,PHE,GLY,VAL,ALA,VAL,ASN,LEU	165,166,170,171,173,186,222,292,294
+2vx3	B	0.471	X-ray diffraction	2.4	24	382	127	485	P6G	HEXAETHYLENE GLYCOL	ASP,ILE,LYS,TRP,GLN,MET	162,165,175,184,201,229
+2vx3	B	0.471	X-ray diffraction	2.4	24	382	127	485	SO4	SULFATE ION	SER	169
+2vx3	C	0.471	X-ray diffraction	2.4	24	382	127	485	CL	CHLORIDE ION	VAL,ASP	306,307
+2vx3	C	0.471	X-ray diffraction	2.4	24	382	127	485	D15	N-(5-{[(2S)-4-amino-2-(3-chlorophenyl)butanoyl]amino}-1H-indazol-3-yl)benzamide	VAL	306
+2vx3	C	0.471	X-ray diffraction	2.4	24	382	127	485	P6G	HEXAETHYLENE GLYCOL	PHE,SER,TYR	196,310,319
+2vx3	D	0.471	X-ray diffraction	2.4	24	382	127	485				
+2wo6	A	0.471	X-ray diffraction	2.5	24	382	127	485	D15	N-(5-{[(2S)-4-amino-2-(3-chlorophenyl)butanoyl]amino}-1H-indazol-3-yl)benzamide	GLY,ASN,LEU	168,292,294
+2wo6	B	0.471	X-ray diffraction	2.5	24	382	127	485	CL	CHLORIDE ION	LYS	188
+2wo6	B	0.471	X-ray diffraction	2.5	24	382	127	485	D15	N-(5-{[(2S)-4-amino-2-(3-chlorophenyl)butanoyl]amino}-1H-indazol-3-yl)benzamide	LYS,LYS,PHE,GLU,MET,LEU,SER,ASP	167,188,238,239,240,241,242,307
+3anq	A	0.478	X-ray diffraction	2.6	4	368	126	490	EHB	(1Z)-1-(3-ethyl-5-hydroxy-1,3-benzothiazol-2(3H)-ylidene)propan-2-one	GLU,LEU,VAL,ASP	239,241,306,307
+3anq	B	0.478	X-ray diffraction	2.6	4	368	126	490	EHB	(1Z)-1-(3-ethyl-5-hydroxy-1,3-benzothiazol-2(3H)-ylidene)propan-2-one	LEU	294
+3anq	C	0.478	X-ray diffraction	2.6	4	368	126	490				
+3anq	D	0.478	X-ray diffraction	2.6	4	368	126	490	EHB	(1Z)-1-(3-ethyl-5-hydroxy-1,3-benzothiazol-2(3H)-ylidene)propan-2-one	ILE,PHE,VAL,ALA,LYS,VAL,PHE	165,170,173,186,188,222,238
+3anr	A	0.478	X-ray diffraction	2.6	4	368	126	490				
+3anr	B	0.478	X-ray diffraction	2.6	4	368	126	490				
+3anr	C	0.478	X-ray diffraction	2.6	4	368	126	490				
+3anr	D	0.478	X-ray diffraction	2.6	4	368	126	490	HRM	7-METHOXY-1-METHYL-9H-BETA-CARBOLINE	PHE,VAL,ALA,LYS,VAL,PHE,GLU,LEU,LEU,VAL,ASP	170,173,186,188,222,238,239,241,294,306,307
+4aze	A	0.469	X-ray diffraction	3.15	25	382	128	485	3RA	5-(1,3-benzodioxol-5-ylmethyl)-2-(phenylamino)-4H-imidazol-4-one	PHE,GLU,LEU	238,239,241
+4aze	B	0.469	X-ray diffraction	3.15	25	382	128	485	3RA	5-(1,3-benzodioxol-5-ylmethyl)-2-(phenylamino)-4H-imidazol-4-one	ILE,VAL,ALA,LYS,GLU,LEU	165,173,186,188,291,294
+4aze	C	0.469	X-ray diffraction	3.15	25	382	128	485	3RA	5-(1,3-benzodioxol-5-ylmethyl)-2-(phenylamino)-4H-imidazol-4-one	VAL,VAL,ASP	222,306,307
+4mq1	A	0.471	X-ray diffraction	2.35	3	361	127	485	1PE	PENTAETHYLENE GLYCOL	LYS	175
+4mq1	A	0.471	X-ray diffraction	2.35	3	361	127	485	2C3	N-(5-{[(1R)-3-amino-1-(3-chlorophenyl)propyl]carbamoyl}-2-chlorophenyl)-2-methoxy-7-oxo-7,8-dihydropyrido[2,3-d]pyrimidine-6-carboxamide	ILE,LYS,VAL,ALA,LYS,PHE,GLU,MET,LEU,ASN,LEU	165,167,173,186,188,238,239,240,241,292,294
+4mq1	A	0.471	X-ray diffraction	2.35	3	361	127	485	SO4	SULFATE ION	GLY,ASN	168,365
+4mq1	B	0.471	X-ray diffraction	2.35	3	361	127	485	1PE	PENTAETHYLENE GLYCOL	ASP	162
+4mq1	B	0.471	X-ray diffraction	2.35	3	361	127	485	2C3	N-(5-{[(1R)-3-amino-1-(3-chlorophenyl)propyl]carbamoyl}-2-chlorophenyl)-2-methoxy-7-oxo-7,8-dihydropyrido[2,3-d]pyrimidine-6-carboxamide	PHE,VAL	170,222
+4mq1	B	0.471	X-ray diffraction	2.35	3	361	127	485	SO4	SULFATE ION	LYS	393
+4mq1	C	0.471	X-ray diffraction	2.35	3	361	127	485	1PE	PENTAETHYLENE GLYCOL	TRP	184
+4mq1	C	0.471	X-ray diffraction	2.35	3	361	127	485	2C3	N-(5-{[(1R)-3-amino-1-(3-chlorophenyl)propyl]carbamoyl}-2-chlorophenyl)-2-methoxy-7-oxo-7,8-dihydropyrido[2,3-d]pyrimidine-6-carboxamide	GLY,VAL	171,306
+4mq1	C	0.471	X-ray diffraction	2.35	3	361	127	485	SO4	SULFATE ION	GLU	366
+4mq1	D	0.471	X-ray diffraction	2.35	3	361	127	485	2C3	N-(5-{[(1R)-3-amino-1-(3-chlorophenyl)propyl]carbamoyl}-2-chlorophenyl)-2-methoxy-7-oxo-7,8-dihydropyrido[2,3-d]pyrimidine-6-carboxamide	SER,TYR,ASP	242,243,307
+4mq1	D	0.471	X-ray diffraction	2.35	3	361	127	485	SO4	SULFATE ION	SER	169
+4mq2	A	0.471	X-ray diffraction	2.8	3	361	127	485	1PE	PENTAETHYLENE GLYCOL	TRP	184
+4mq2	B	0.471	X-ray diffraction	2.8	3	361	127	485	2C4	methyl 4-chloro-3-{[(2-methoxy-7-oxo-7,8-dihydropyrido[2,3-d]pyrimidin-6-yl)carbonyl]amino}benzoate	VAL,ASP	306,307
+4mq2	C	0.471	X-ray diffraction	2.8	3	361	127	485	1PE	PENTAETHYLENE GLYCOL	MET	229
+4mq2	C	0.471	X-ray diffraction	2.8	3	361	127	485	2C4	methyl 4-chloro-3-{[(2-methoxy-7-oxo-7,8-dihydropyrido[2,3-d]pyrimidin-6-yl)carbonyl]amino}benzoate	VAL,GLU,MET,LEU,SER,TYR,LEU	222,239,240,241,242,243,294
+4mq2	C	0.471	X-ray diffraction	2.8	3	361	127	485	SO4	SULFATE ION	PRO,SER,GLN	279,282,469
+4mq2	D	0.471	X-ray diffraction	2.8	3	361	127	485	1PE	PENTAETHYLENE GLYCOL	LYS,GLN	175,201
+4mq2	D	0.471	X-ray diffraction	2.8	3	361	127	485	2C4	methyl 4-chloro-3-{[(2-methoxy-7-oxo-7,8-dihydropyrido[2,3-d]pyrimidin-6-yl)carbonyl]amino}benzoate	ILE,PHE,VAL,ALA,LYS,PHE	165,170,173,186,188,238
+4mq2	D	0.471	X-ray diffraction	2.8	3	361	127	485	SO4	SULFATE ION	TYR	472
+4nct	A	0.478	X-ray diffraction	2.597	4	368	126	490	2K2	PKC412	VAL,GLU,MET,LEU,SER,TYR,ASN,LEU,ASP	173,239,240,241,242,246,292,294,307
+4nct	A	0.478	X-ray diffraction	2.597	4	368	126	490	2K2	PKC412	PHE,GLU	238,291
+4nct	B	0.478	X-ray diffraction	2.597	4	368	126	490	2K2	PKC412	ILE,GLY,PHE,ALA,LYS	165,166,170,186,188
+4nct	B	0.478	X-ray diffraction	2.597	4	368	126	490	2K2	PKC412	VAL,GLU,LEU,VAL	173,239,241,306
+4nct	C	0.478	X-ray diffraction	2.597	4	368	126	490	2K2	PKC412	PHE,ALA,MET,ASN	170,186,240,292
+4nct	D	0.478	X-ray diffraction	2.597	4	368	126	490	2K2	PKC412	PHE,GLU,VAL	238,291,306
+4nct	D	0.478	X-ray diffraction	2.597	4	368	126	490	2K2	PKC412	ILE,GLY,LYS,LEU,ASP	165,166,188,294,307
+4ylj	A	0.471	X-ray diffraction	2.58	3	361	127	485	4E1	10-iodo-11H-indolo[3,2-c]quinoline-6-carboxylic acid	LYS,PHE,VAL,ALA,LYS,ASP	167,170,173,186,188,307
+4ylj	A	0.471	X-ray diffraction	2.58	3	361	127	485	SO4	SULFATE ION	ARG	300
+4ylj	B	0.471	X-ray diffraction	2.58	3	361	127	485	4E1	10-iodo-11H-indolo[3,2-c]quinoline-6-carboxylic acid	ILE,PHE,MET,LEU,LEU,VAL	165,238,240,241,294,306
+4ylj	B	0.471	X-ray diffraction	2.58	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	GLN,MET	201,229
+4ylj	C	0.471	X-ray diffraction	2.58	3	361	127	485	4E1	10-iodo-11H-indolo[3,2-c]quinoline-6-carboxylic acid	VAL	222
+4ylj	D	0.471	X-ray diffraction	2.58	3	361	127	485	SO4	SULFATE ION	SER	301
+4ylk	A	0.471	X-ray diffraction	1.4	3	361	127	485	4E2	10-chloro-2-iodo-11H-indolo[3,2-c]quinoline-6-carboxylic acid	ILE,GLY,LYS,PHE,VAL,ALA,LYS,VAL,PHE,GLU,LEU,LEU,VAL,ASP	165,166,167,170,173,186,188,222,238,239,241,294,306,307
+4ylk	A	0.471	X-ray diffraction	1.4	3	361	127	485	EDO	1,2-ETHANEDIOL	LYS,GLU,GLN,ILE,ARG,LEU,SER,ASN,LEU,PRO,GLN,GLY,TYR,TYR,ASP,ALA,HIS,ASP,LEU,ARG,ILE,GLN,TYR	175,183,199,202,231,241,258,260,281,298,313,315,319,338,339,382,383,454,457,458,468,469,472
+4ylk	A	0.471	X-ray diffraction	1.4	3	361	127	485	IOD	IODIDE ION	GLY	166
+4ylk	A	0.471	X-ray diffraction	1.4	3	361	127	485	SO4	SULFATE ION	TYR,LYS,LYS,LYS,TYR,ARG,ARG,ASN	145,193,194,218,219,325,328,365
+4yll	A	0.471	X-ray diffraction	1.4	3	361	127	485	4E3	10-bromo-2-iodo-11H-indolo[3,2-c]quinoline-6-carboxylic acid	ILE,GLY,LYS,PHE,VAL,ALA,LYS,VAL,PHE,GLU,LEU,LEU,VAL,ASP	165,166,167,170,173,186,188,222,238,239,241,294,306,307
+4yll	A	0.471	X-ray diffraction	1.4	3	361	127	485	EDO	1,2-ETHANEDIOL	LYS,HIS,LYS,ARG,ARG,ASN,THR,SER,ASN,ASP,LEU,ARG,LYS,ARG,ILE,TYR	175,223,225,226,231,251,252,258,260,454,457,458,465,467,468,472
+4yll	A	0.471	X-ray diffraction	1.4	3	361	127	485	SO4	SULFATE ION	ASN,SER,LYS,ARG,SER,ARG,ARG	144,169,191,250,301,325,328
+4yu2	A	0.471	X-ray diffraction	2.9	3	361	127	485	4H5	(1-chloro-7-methoxy-9H-beta-carbolin-9-yl)acetonitrile	VAL	222
+4yu2	B	0.471	X-ray diffraction	2.9	3	361	127	485	4H5	(1-chloro-7-methoxy-9H-beta-carbolin-9-yl)acetonitrile	PHE,VAL,ALA,LYS,PHE,GLU,MET,LEU,LEU,VAL,ASP	170,173,186,188,238,239,240,241,294,306,307
+4yu2	B	0.471	X-ray diffraction	2.9	3	361	127	485	SO4	SULFATE ION	ARG	300
+4yu2	C	0.471	X-ray diffraction	2.9	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	TYR,TYR	471,472
+4yu2	C	0.471	X-ray diffraction	2.9	3	361	127	485	SO4	SULFATE ION	SER	301
+4yu2	D	0.471	X-ray diffraction	2.9	3	361	127	485	SO4	SULFATE ION	LYS	264
+5a3x	A	0.478	X-ray diffraction	2.26	4	368	126	490	QIV	N-(5-oxidanyl-1,3-benzothiazol-2-yl)ethanamide	PHE,VAL,ALA,LYS,PHE,GLU,LEU	170,173,186,188,238,239,241
+5a3x	B	0.478	X-ray diffraction	2.26	4	368	126	490	QIV	N-(5-oxidanyl-1,3-benzothiazol-2-yl)ethanamide	VAL,ASP	306,307
+5a3x	C	0.478	X-ray diffraction	2.26	4	368	126	490	QIV	N-(5-oxidanyl-1,3-benzothiazol-2-yl)ethanamide	LEU	294
+5a3x	D	0.478	X-ray diffraction	2.26	4	368	126	490	QIV	N-(5-oxidanyl-1,3-benzothiazol-2-yl)ethanamide	VAL	222
+5a4e	A	0.478	X-ray diffraction	2.68	4	368	126	490	7QQ	N-(5-methoxy-1,3-benzothiazol-2-yl)ethanamide	VAL,LEU,VAL,ASP	173,294,306,307
+5a4e	B	0.478	X-ray diffraction	2.68	4	368	126	490	7QQ	N-(5-methoxy-1,3-benzothiazol-2-yl)ethanamide	VAL,PHE,GLU,LEU	222,238,239,241
+5a4e	C	0.478	X-ray diffraction	2.68	4	368	126	490				
+5a4e	D	0.478	X-ray diffraction	2.68	4	368	126	490	7QQ	N-(5-methoxy-1,3-benzothiazol-2-yl)ethanamide	ALA	186
+5a4l	A	0.478	X-ray diffraction	2.73	4	368	126	490	ZC3	N-(5-FLUORANYL-1,3-BENZOTHIAZOL-2-YL)ETHANAMIDE	VAL	306
+5a4l	B	0.478	X-ray diffraction	2.73	4	368	126	490				
+5a4l	C	0.478	X-ray diffraction	2.73	4	368	126	490	ZC3	N-(5-FLUORANYL-1,3-BENZOTHIAZOL-2-YL)ETHANAMIDE	ILE,VAL,ALA,LYS,LEU	165,173,186,188,294
+5a4l	D	0.478	X-ray diffraction	2.73	4	368	126	490	ZC3	N-(5-FLUORANYL-1,3-BENZOTHIAZOL-2-YL)ETHANAMIDE	PHE,GLU,LEU,ASP	238,239,241,307
+5a4q	A	0.478	X-ray diffraction	2.37	4	368	126	490	Y3L	N-(5-CHLORANYL-1,3-BENZOTHIAZOL-2-YL)ETHANAMIDE	VAL,PHE,GLU,MET,LEU,VAL	222,238,239,240,241,306
+5a4q	B	0.478	X-ray diffraction	2.37	4	368	126	490				
+5a4q	C	0.478	X-ray diffraction	2.37	4	368	126	490	Y3L	N-(5-CHLORANYL-1,3-BENZOTHIAZOL-2-YL)ETHANAMIDE	LEU	294
+5a4q	D	0.478	X-ray diffraction	2.37	4	368	126	490	Y3L	N-(5-CHLORANYL-1,3-BENZOTHIAZOL-2-YL)ETHANAMIDE	ILE,VAL,ALA	165,173,186
+5a4t	A	0.478	X-ray diffraction	2.15	4	368	126	490	AJG	N-(6-CYANO-3H-1,3-BENZOTHIAZOL-2-YLIDENE)ETHANAMIDE	ILE,VAL,ALA,LYS	165,173,186,188
+5a4t	B	0.478	X-ray diffraction	2.15	4	368	126	490				
+5a4t	C	0.478	X-ray diffraction	2.15	4	368	126	490	AJG	N-(6-CYANO-3H-1,3-BENZOTHIAZOL-2-YLIDENE)ETHANAMIDE	PHE,GLU,MET,LEU,LEU,VAL	238,239,240,241,294,306
+5a4t	D	0.478	X-ray diffraction	2.15	4	368	126	490	AJG	N-(6-CYANO-3H-1,3-BENZOTHIAZOL-2-YLIDENE)ETHANAMIDE	VAL	222
+5a54	A	0.478	X-ray diffraction	2.63	4	368	126	490	5PW	N-(6-nitro-1,3-benzothiazol-2-yl)ethanamide	ILE,VAL,ALA,PHE,GLU,MET,LEU,SER,VAL	165,173,186,238,239,240,241,242,306
+5a54	B	0.478	X-ray diffraction	2.63	4	368	126	490				
+5a54	C	0.478	X-ray diffraction	2.63	4	368	126	490	5PW	N-(6-nitro-1,3-benzothiazol-2-yl)ethanamide	LEU	294
+5a54	D	0.478	X-ray diffraction	2.63	4	368	126	490	5PW	N-(6-nitro-1,3-benzothiazol-2-yl)ethanamide	VAL	222
+5aik	A	0.469	X-ray diffraction	2.7	25	382	128	485	AWR	4-(7-METHOXY-1-(TRIFLUOROMETHYL)-9H-PYRIDO[3,4-B]INDOL-9-yl)butan-1-amine	VAL,LYS	173,188
+5aik	A	0.469	X-ray diffraction	2.7	25	382	128	485	PO4	PHOSPHATE ION	GLY,SER,LYS,ARG	168,169,264,300
+5aik	B	0.469	X-ray diffraction	2.7	25	382	128	485	AWR	4-(7-METHOXY-1-(TRIFLUOROMETHYL)-9H-PYRIDO[3,4-B]INDOL-9-yl)butan-1-amine	PHE,ALA,GLU,VAL	170,186,203,306
+5aik	C	0.469	X-ray diffraction	2.7	25	382	128	485	AWR	4-(7-METHOXY-1-(TRIFLUOROMETHYL)-9H-PYRIDO[3,4-B]INDOL-9-yl)butan-1-amine	VAL,LEU	222,294
+5aik	D	0.469	X-ray diffraction	2.7	25	382	128	485	AWR	4-(7-METHOXY-1-(TRIFLUOROMETHYL)-9H-PYRIDO[3,4-B]INDOL-9-yl)butan-1-amine	PHE,GLU,LEU	238,239,241
+5aik	D	0.469	X-ray diffraction	2.7	25	382	128	485	PO4	PHOSPHATE ION	SER	301
+6a1f	A	0.468	X-ray diffraction	1.5	4	360	127	483	9OF	8-methoxy-5,5-dimethyl-5,6-dihydrobenzo[h]quinazolin-4-amine	LYS,PHE,VAL,ALA,LYS,VAL,PHE,GLU,MET,LEU,LEU,VAL	167,170,173,186,188,222,238,239,240,241,294,306
+6a1f	A	0.468	X-ray diffraction	1.5	4	360	127	483	PGE	TRIETHYLENE GLYCOL	LYS,GLU,PHE,ASN,GLU,ASN,ASP	188,203,238,244,291,292,307
+6a1f	A	0.468	X-ray diffraction	1.5	4	360	127	483	SO4	SULFATE ION	LYS,LYS,LYS,ARG,ARG,ARG,ASN,LYS,LYS	193,194,264,300,325,328,365,480,481
+6a1g	A	0.468	X-ray diffraction	2.15	4	360	127	483	9OL	5,5-dimethyl-8-[1-(piperidin-4-yl)ethenyl]-5,6-dihydrobenzo[h]quinazolin-4-amine	ILE,GLY,PHE,VAL,ALA,VAL,PHE,GLU,MET,LEU,GLU,LEU,VAL	165,166,170,173,186,222,238,239,240,241,291,294,306
+6a1g	B	0.468	X-ray diffraction	2.15	4	360	127	483				
+6eif	A	0.478	X-ray diffraction	2.22	4	368	126	490				
+6eif	B	0.478	X-ray diffraction	2.22	4	368	126	490				
+6eif	C	0.478	X-ray diffraction	2.22	4	368	126	490				
+6eif	D	0.478	X-ray diffraction	2.22	4	368	126	490	B5T	4-(3-pyridin-3-yl-1~{H}-pyrrolo[2,3-b]pyridin-5-yl)benzenesulfonamide	ILE,ALA,PHE,LEU,SER,ASP,LEU,VAL,ASP	165,186,238,241,242,247,294,306,307
+6eij	A	0.478	X-ray diffraction	2.42	4	368	126	490				
+6eij	B	0.478	X-ray diffraction	2.42	4	368	126	490	B5Z	~{N}-[5-[3-(2-morpholin-4-ylethylcarbamoylamino)phenyl]-[1,3]thiazolo[5,4-b]pyridin-2-yl]cyclopropanecarboxamide	PHE,GLU,MET,LEU,TYR	238,239,240,241,243
+6eij	C	0.478	X-ray diffraction	2.42	4	368	126	490	B5Z	~{N}-[5-[3-(2-morpholin-4-ylethylcarbamoylamino)phenyl]-[1,3]thiazolo[5,4-b]pyridin-2-yl]cyclopropanecarboxamide	VAL,VAL,ASP	222,306,307
+6eij	D	0.478	X-ray diffraction	2.42	4	368	126	490	B5Z	~{N}-[5-[3-(2-morpholin-4-ylethylcarbamoylamino)phenyl]-[1,3]thiazolo[5,4-b]pyridin-2-yl]cyclopropanecarboxamide	ILE,PHE,ALA,LYS,LEU	165,170,186,188,294
+6eil	A	0.478	X-ray diffraction	2.465	4	368	126	490				
+6eil	B	0.478	X-ray diffraction	2.465	4	368	126	490	B6B	[3-azanyl-6-(5-azanyl-2-methoxy-phenyl)pyrazin-2-yl]-pyridin-3-yl-methanone	VAL,PHE,GLU,MET,LEU	173,238,239,240,241
+6eil	C	0.478	X-ray diffraction	2.465	4	368	126	490	B6B	[3-azanyl-6-(5-azanyl-2-methoxy-phenyl)pyrazin-2-yl]-pyridin-3-yl-methanone	LYS	188
+6eil	D	0.478	X-ray diffraction	2.465	4	368	126	490	B6B	[3-azanyl-6-(5-azanyl-2-methoxy-phenyl)pyrazin-2-yl]-pyridin-3-yl-methanone	ILE,GLY,LEU,VAL,ASP	165,166,294,306,307
+6eip	A	0.478	X-ray diffraction	2.56	4	368	126	490	B7B	4-[[(3~{R},7~{S})-2-cyclopentyl-9-methyl-8-oxidanylidene-2,9,12,14-tetrazatricyclo[8.4.0.0^{3,7}]tetradeca-1(14),10,12-trien-13-yl]amino]benzamide	VAL,ALA,LEU,ASP	173,186,294,307
+6eip	B	0.478	X-ray diffraction	2.56	4	368	126	490				
+6eip	C	0.478	X-ray diffraction	2.56	4	368	126	490	B7B	4-[[(3~{R},7~{S})-2-cyclopentyl-9-methyl-8-oxidanylidene-2,9,12,14-tetrazatricyclo[8.4.0.0^{3,7}]tetradeca-1(14),10,12-trien-13-yl]amino]benzamide	VAL,PHE,GLU,MET,LEU,SER,ASN	222,238,239,240,241,242,244
+6eip	D	0.478	X-ray diffraction	2.56	4	368	126	490	B7B	4-[[(3~{R},7~{S})-2-cyclopentyl-9-methyl-8-oxidanylidene-2,9,12,14-tetrazatricyclo[8.4.0.0^{3,7}]tetradeca-1(14),10,12-trien-13-yl]amino]benzamide	ILE,VAL	165,306
+6eiq	A	0.478	X-ray diffraction	2.3	4	368	126	490				
+6eiq	B	0.478	X-ray diffraction	2.3	4	368	126	490				
+6eiq	C	0.478	X-ray diffraction	2.3	4	368	126	490	B6Z	[4-azanyl-2-[[2-methoxy-4-(4-methylpiperazin-1-yl)phenyl]amino]-1,3-thiazol-5-yl]-phenyl-methanone	ILE,PHE,VAL,ALA,LYS,LEU	165,170,173,186,188,241
+6eiq	D	0.478	X-ray diffraction	2.3	4	368	126	490	B6Z	[4-azanyl-2-[[2-methoxy-4-(4-methylpiperazin-1-yl)phenyl]amino]-1,3-thiazol-5-yl]-phenyl-methanone	GLU,SER,TYR,ASN,ASP,LEU,VAL,ASP	239,242,243,244,247,294,306,307
+6eir	A	0.478	X-ray diffraction	2.4	4	368	126	490	B6H	~{N}-[4-[[4-azanyl-2-[[2-methoxy-4-(4-methylpiperazin-1-yl)phenyl]amino]-1,3-thiazol-5-yl]carbonyl]phenyl]propanamide	ILE,ALA,GLU,MET,LEU,SER,ASP,LEU,VAL,ASP	165,186,239,240,241,242,247,294,306,307
+6eir	B	0.478	X-ray diffraction	2.4	4	368	126	490				
+6eir	C	0.478	X-ray diffraction	2.4	4	368	126	490				
+6eir	D	0.478	X-ray diffraction	2.4	4	368	126	490	B6H	~{N}-[4-[[4-azanyl-2-[[2-methoxy-4-(4-methylpiperazin-1-yl)phenyl]amino]-1,3-thiazol-5-yl]carbonyl]phenyl]propanamide	PHE,VAL	170,173
+6eis	A	0.478	X-ray diffraction	2.36	4	368	126	490	B6N	1-[4-fluoranyl-2-(trifluoromethyl)phenyl]-9-(1~{H}-pyrazol-4-yl)benzo[h][1,6]naphthyridin-2-one	ILE,GLY	165,166
+6eis	B	0.478	X-ray diffraction	2.36	4	368	126	490				
+6eis	C	0.478	X-ray diffraction	2.36	4	368	126	490	B6N	1-[4-fluoranyl-2-(trifluoromethyl)phenyl]-9-(1~{H}-pyrazol-4-yl)benzo[h][1,6]naphthyridin-2-one	PHE,VAL,LYS,PHE,LEU,ASN,GLU,ASN,LEU,VAL,ASP	170,173,188,238,241,244,291,292,294,306,307
+6eis	D	0.478	X-ray diffraction	2.36	4	368	126	490	B6N	1-[4-fluoranyl-2-(trifluoromethyl)phenyl]-9-(1~{H}-pyrazol-4-yl)benzo[h][1,6]naphthyridin-2-one	ALA	186
+6eiv	A	0.478	X-ray diffraction	2.68	4	368	126	490	B6Q	~{N}-[3-[[4-azanyl-2-[[4-(4-methylpiperazin-1-yl)phenyl]amino]-1,3-thiazol-5-yl]carbonyl]phenyl]propanamide	VAL,ALA	173,186
+6eiv	B	0.478	X-ray diffraction	2.68	4	368	126	490	B6Q	~{N}-[3-[[4-azanyl-2-[[4-(4-methylpiperazin-1-yl)phenyl]amino]-1,3-thiazol-5-yl]carbonyl]phenyl]propanamide	LEU,VAL,ASP	294,306,307
+6eiv	C	0.478	X-ray diffraction	2.68	4	368	126	490	B6Q	~{N}-[3-[[4-azanyl-2-[[4-(4-methylpiperazin-1-yl)phenyl]amino]-1,3-thiazol-5-yl]carbonyl]phenyl]propanamide	ILE,PHE,VAL,ASP	165,170,222,247
+6eiv	D	0.478	X-ray diffraction	2.68	4	368	126	490	B6Q	~{N}-[3-[[4-azanyl-2-[[4-(4-methylpiperazin-1-yl)phenyl]amino]-1,3-thiazol-5-yl]carbonyl]phenyl]propanamide	PHE,GLU,MET,LEU,SER	238,239,240,241,242
+6ej4	A	0.478	X-ray diffraction	2.88	4	368	126	490	B7W	3-(3-pyridin-3-yl-1~{H}-pyrrolo[2,3-b]pyridin-5-yl)aniline	ILE,PHE,VAL,ALA,PHE,LEU	165,170,173,186,238,241
+6ej4	B	0.478	X-ray diffraction	2.88	4	368	126	490	B7W	3-(3-pyridin-3-yl-1~{H}-pyrrolo[2,3-b]pyridin-5-yl)aniline	LEU,VAL	294,306
+6ej4	C	0.478	X-ray diffraction	2.88	4	368	126	490				
+6ej4	D	0.478	X-ray diffraction	2.88	4	368	126	490				
+6ln1	A	0.453	X-ray diffraction	2.699	1	347	135	480	EKU	1,3,5,8-tetrakis(oxidanyl)xanthen-9-one	VAL,ASP	306,307
+6ln1	B	0.453	X-ray diffraction	2.699	1	347	135	480	EKU	1,3,5,8-tetrakis(oxidanyl)xanthen-9-one	ILE,PHE,VAL,ALA,LYS,VAL,PHE,GLU,LEU,LEU	165,170,173,186,188,222,238,239,241,294
+6qu2	A	0.471	X-ray diffraction	2.9	3	361	127	485	DMS	DIMETHYL SULFOXIDE	HIS,GLN	424,469
+6qu2	A	0.471	X-ray diffraction	2.9	3	361	127	485	EPE	4-(2-HYDROXYETHYL)-1-PIPERAZINE ETHANESULFONIC ACID	SER	301
+6qu2	A	0.471	X-ray diffraction	2.9	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	LYS	175
+6qu2	A	0.471	X-ray diffraction	2.9	3	361	127	485	SO4	SULFATE ION	LYS,ARG,LYS,ARG,GLN	264,438,453,467,469
+6qu2	B	0.471	X-ray diffraction	2.9	3	361	127	485	DMS	DIMETHYL SULFOXIDE	ARG	300
+6qu2	B	0.471	X-ray diffraction	2.9	3	361	127	485	JHW	8-cyclopropyl-2-pyridin-3-yl-[1,3]thiazolo[5,4-f]quinazolin-9-one	ILE,PHE,VAL,ALA,LYS,VAL	165,170,173,186,188,222
+6qu2	B	0.471	X-ray diffraction	2.9	3	361	127	485	SO4	SULFATE ION	LYS,LEU	422,423
+6qu2	C	0.471	X-ray diffraction	2.9	3	361	127	485	JHW	8-cyclopropyl-2-pyridin-3-yl-[1,3]thiazolo[5,4-f]quinazolin-9-one	PHE,GLU,MET,LEU	238,239,240,241
+6qu2	C	0.471	X-ray diffraction	2.9	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	TRP,GLN	184,201
+6qu2	C	0.471	X-ray diffraction	2.9	3	361	127	485	SO4	SULFATE ION	ILE,TYR	468,472
+6qu2	D	0.471	X-ray diffraction	2.9	3	361	127	485	DMS	DIMETHYL SULFOXIDE	LEU,LEU,LYS,LYS,LYS,LEU,ARG,ILE,TYR	261,295,299,422,453,457,467,468,472
+6qu2	D	0.471	X-ray diffraction	2.9	3	361	127	485	EPE	4-(2-HYDROXYETHYL)-1-PIPERAZINE ETHANESULFONIC ACID	LEU,LYS,ARG	261,299,300
+6qu2	D	0.471	X-ray diffraction	2.9	3	361	127	485	JHW	8-cyclopropyl-2-pyridin-3-yl-[1,3]thiazolo[5,4-f]quinazolin-9-one	SER,LEU,VAL,ASP	242,294,306,307
+6qu2	D	0.471	X-ray diffraction	2.9	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	MET	240
+6qu2	D	0.471	X-ray diffraction	2.9	3	361	127	485	SO4	SULFATE ION	ARG,SER,ASN,ARG,ARG	255,258,260,300,458
+6s11	A	0.471	X-ray diffraction	2.445	3	361	127	485	CL	CHLORIDE ION	LYS,HIS	422,424
+6s11	A	0.471	X-ray diffraction	2.445	3	361	127	485	KQE	6-pyridin-4-yl-3-[3-(trifluoromethyloxy)phenyl]imidazo[1,2-b]pyridazine	ILE,GLY,LYS,PHE,VAL,ALA,LYS,GLU,VAL,PHE,MET,LEU,SER,LEU,VAL	165,166,167,170,173,186,188,203,222,238,240,241,242,294,306
+6s11	B	0.471	X-ray diffraction	2.445	3	361	127	485	CL	CHLORIDE ION	LYS	453
+6s11	B	0.471	X-ray diffraction	2.445	3	361	127	485	KQE	6-pyridin-4-yl-3-[3-(trifluoromethyloxy)phenyl]imidazo[1,2-b]pyridazine	GLU	239
+6s14	A	0.471	X-ray diffraction	1.05	3	361	127	485	KQW	~{N}-cyclopropyl-~{N}-methyl-4-pyrazolo[1,5-b]pyridazin-3-yl-pyrimidin-2-amine	ILE,PHE,VAL,ALA,LYS,VAL,PHE,GLU,LEU,VAL	165,170,173,186,188,222,238,239,241,306
+6s14	A	0.471	X-ray diffraction	1.05	3	361	127	485	SO4	SULFATE ION	ASN,LYS,LYS,LYS,ARG,ARG,ARG,ARG,ASN	144,191,193,194,226,300,325,328,365
+6s17	A	0.471	X-ray diffraction	1.1	3	361	127	485	EDO	1,2-ETHANEDIOL	MET,LEU,CYS,VAL,HIS,LEU,LYS,ARG,GLN,TYR	240,241,296,376,383,423,465,467,469,472
+6s17	A	0.471	X-ray diffraction	1.1	3	361	127	485	KQK	~{N},~{N}-dimethyl-4-pyrazolo[1,5-b]pyridazin-3-yl-pyrimidin-2-amine	PHE,VAL,ALA,LYS,VAL,PHE,GLU,LEU,LEU,VAL	170,173,186,188,222,238,239,241,294,306
+6s17	A	0.471	X-ray diffraction	1.1	3	361	127	485	SO4	SULFATE ION	ASN,SER,LYS,LYS,LYS,LYS,ARG	144,169,191,193,194,264,300
+6s1b	A	0.471	X-ray diffraction	1.3	3	361	127	485	EDO	1,2-ETHANEDIOL	ILE	468
+6s1b	A	0.471	X-ray diffraction	1.3	3	361	127	485	KRQ	~{N}-methyl-4-pyrazolo[1,5-b]pyridazin-3-yl-pyrimidin-2-amine	PHE,VAL,ALA,LYS,VAL,PHE,GLU,LEU,LEU,VAL	170,173,186,188,222,238,239,241,294,306
+6s1b	A	0.471	X-ray diffraction	1.3	3	361	127	485	SO4	SULFATE ION	LYS,LYS,ARG,ARG,ARG,ASN,GLU,LYS	193,194,226,325,328,365,366,393
+6s1h	A	0.471	X-ray diffraction	1.05	3	361	127	485	EDO	1,2-ETHANEDIOL	ASN,LEU,TYR	244,274,319
+6s1h	A	0.471	X-ray diffraction	1.05	3	361	127	485	KQZ	~{N},~{N}-dimethyl-4-(1~{H}-pyrrolo[2,3-b]pyridin-3-yl)pyrimidin-2-amine	ILE,VAL,ALA,LYS,PHE,GLU,MET,LEU,LEU,VAL	165,173,186,188,238,239,240,241,294,306
+6s1h	A	0.471	X-ray diffraction	1.05	3	361	127	485	SO4	SULFATE ION	LYS,LYS,ARG,ARG,ARG	193,194,300,325,328
+6s1i	A	0.471	X-ray diffraction	2.38	3	361	127	485	KR8	~{N}-methyl-~{N}-phenyl-4-pyrazolo[1,5-b]pyridazin-3-yl-pyrimidin-2-amine	VAL,ASP	306,307
+6s1i	B	0.471	X-ray diffraction	2.38	3	361	127	485	KR8	~{N}-methyl-~{N}-phenyl-4-pyrazolo[1,5-b]pyridazin-3-yl-pyrimidin-2-amine	VAL,PHE,MET,LEU,SER	222,238,240,241,242
+6s1i	B	0.471	X-ray diffraction	2.38	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	MET	240
+6s1i	B	0.471	X-ray diffraction	2.38	3	361	127	485	SO4	SULFATE ION	ASN,VAL	365,367
+6s1i	C	0.471	X-ray diffraction	2.38	3	361	127	485	KR8	~{N}-methyl-~{N}-phenyl-4-pyrazolo[1,5-b]pyridazin-3-yl-pyrimidin-2-amine	LEU	294
+6s1i	C	0.471	X-ray diffraction	2.38	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	ASP	162
+6s1i	C	0.471	X-ray diffraction	2.38	3	361	127	485	SO4	SULFATE ION	LYS	393
+6s1i	D	0.471	X-ray diffraction	2.38	3	361	127	485	KR8	~{N}-methyl-~{N}-phenyl-4-pyrazolo[1,5-b]pyridazin-3-yl-pyrimidin-2-amine	ILE,PHE,VAL,ALA,LYS,GLU	165,170,173,186,188,239
+6s1i	D	0.471	X-ray diffraction	2.38	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	TRP	184
+6s1j	A	0.471	X-ray diffraction	1.408	3	361	127	485	DMS	DIMETHYL SULFOXIDE	ASN,GLU,VAL,LYS	365,366,367,393
+6s1j	A	0.471	X-ray diffraction	1.408	3	361	127	485	EDO	1,2-ETHANEDIOL	ILE,TYR,TYR,MET,VAL,ALA,HIS,LEU,ASP,THR,ARG,GLN,TYR	202,243,319,336,376,382,383,423,463,466,467,469,472
+6s1j	A	0.471	X-ray diffraction	1.408	3	361	127	485	KRK	3-[2-[(3~{S})-3-fluoranylpyrrolidin-1-yl]pyrimidin-4-yl]pyrazolo[1,5-b]pyridazine	ILE,GLY,PHE,VAL,ALA,LYS,VAL,PHE,GLU,MET,LEU,VAL	165,166,170,173,186,188,222,238,239,240,241,306
+6s1j	A	0.471	X-ray diffraction	1.408	3	361	127	485	SO4	SULFATE ION	ASN,SER,LYS,LYS,ARG,ARG	144,169,191,264,325,328
+6t6a	A	0.471	X-ray diffraction	2.8	3	361	127	485	MLW	4-chloranyl-5~{H}-cyclohepta[b]indol-10-one	PHE	170
+6t6a	A	0.471	X-ray diffraction	2.8	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	GLN	201
+6t6a	A	0.471	X-ray diffraction	2.8	3	361	127	485	SO4	SULFATE ION	SER,SER,ILE,TYR	258,301,468,472
+6t6a	B	0.471	X-ray diffraction	2.8	3	361	127	485	MLW	4-chloranyl-5~{H}-cyclohepta[b]indol-10-one	ILE,VAL,ALA,LYS,LEU	165,173,186,188,294
+6t6a	B	0.471	X-ray diffraction	2.8	3	361	127	485	SO4	SULFATE ION	ARG,ASN	226,260
+6t6a	C	0.471	X-ray diffraction	2.8	3	361	127	485	MLW	4-chloranyl-5~{H}-cyclohepta[b]indol-10-one	VAL,ASP	306,307
+6t6a	D	0.471	X-ray diffraction	2.8	3	361	127	485	MLW	4-chloranyl-5~{H}-cyclohepta[b]indol-10-one	VAL,PHE,MET,LEU	222,238,240,241
+6t6a	D	0.471	X-ray diffraction	2.8	3	361	127	485	SO4	SULFATE ION	ARG,GLN	300,469
+6uip	A	0.471	X-ray diffraction	3.7	3	361	127	485	Q8J	4-ethyl-N-{4-[1-(oxan-4-yl)-1H-pyrrolo[2,3-c]pyridin-3-yl]pyridin-2-yl}piperazine-1-carboxamide	LEU,TYR,ASN,LEU,VAL,ASP	241,243,292,294,306,307
+6uip	B	0.471	X-ray diffraction	3.7	3	361	127	485	Q8J	4-ethyl-N-{4-[1-(oxan-4-yl)-1H-pyrrolo[2,3-c]pyridin-3-yl]pyridin-2-yl}piperazine-1-carboxamide	ILE,LYS,PHE,VAL,LYS,PHE,GLU	165,167,170,173,188,238,239
+6uip	C	0.471	X-ray diffraction	3.7	3	361	127	485	Q8J	4-ethyl-N-{4-[1-(oxan-4-yl)-1H-pyrrolo[2,3-c]pyridin-3-yl]pyridin-2-yl}piperazine-1-carboxamide	ALA	186
+6uwy	A	0.471	X-ray diffraction	2.95	3	361	127	485				
+6uwy	B	0.471	X-ray diffraction	2.95	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	TYR	319
+6uwy	C	0.471	X-ray diffraction	2.95	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	PHE,GLN,TYR	196,201,321
+6uwy	C	0.471	X-ray diffraction	2.95	3	361	127	485	QKG	4-(7-methoxy-1-methyl-9H-beta-carbolin-9-yl)butanamide	ILE,PHE,VAL,ALA,LYS,LEU,VAL,ASP	165,170,173,186,188,241,306,307
+6uwy	D	0.471	X-ray diffraction	2.95	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	GLY,LYS	419,422
+6uwy	D	0.471	X-ray diffraction	2.95	3	361	127	485	QKG	4-(7-methoxy-1-methyl-9H-beta-carbolin-9-yl)butanamide	VAL,PHE,GLU,SER,ASN,LEU	222,238,239,242,244,294
+6yf8	A	0.478	X-ray diffraction	3.198	4	368	126	490				
+6yf8	B	0.478	X-ray diffraction	3.198	4	368	126	490	OPW	~{N}-[5-(5-methoxy-1,3-benzothiazol-2-yl)pyridin-3-yl]ethanamide	VAL,LEU	222,294
+6yf8	C	0.478	X-ray diffraction	3.198	4	368	126	490	OPW	~{N}-[5-(5-methoxy-1,3-benzothiazol-2-yl)pyridin-3-yl]ethanamide	GLU,MET,LEU,VAL,ASP	239,240,241,306,307
+6yf8	D	0.478	X-ray diffraction	3.198	4	368	126	490	OPW	~{N}-[5-(5-methoxy-1,3-benzothiazol-2-yl)pyridin-3-yl]ethanamide	ILE,PHE,VAL,ALA,LYS,PHE	165,170,173,186,188,238
+7a4o	A	0.471	X-ray diffraction	1.9	24	382	127	485	ANP	PHOSPHOAMINOPHOSPHONIC ACID-ADENYLATE ESTER	VAL	173
+7a4o	B	0.471	X-ray diffraction	1.9	24	382	127	485	ANP	PHOSPHOAMINOPHOSPHONIC ACID-ADENYLATE ESTER	GLU,LEU	239,241
+7a4r	A	0.435	X-ray diffraction	1.8	22	353	148	479				
+7a4r	B	0.435	X-ray diffraction	1.8	22	353	148	479	DMS	DIMETHYL SULFOXIDE	ALA,GLN,PRO,TYR	277,469,470,471
+7a4r	B	0.435	X-ray diffraction	1.8	22	353	148	479	QY8	2-amino-3H,4H,7H-pyrrolo[2,3-d]pyrimidin-4-one	ILE,VAL,ALA,PHE,GLU,MET,LEU,LEU,VAL	165,173,186,238,239,240,241,294,306
+7a4s	A	0.443	X-ray diffraction	3.1	22	359	148	485	QYE	7-chlorothieno[3,2-c]pyridin-4-amine	ILE,VAL,ALA,VAL,PHE,GLU,MET,LEU,LEU,VAL	165,173,186,222,238,239,240,241,294,306
+7a4w	A	0.471	X-ray diffraction	2.7	24	382	127	485	QYH	6-(4-methoxyphenyl)pyrimidine-2,4-diamine	VAL,ASP	306,307
+7a4w	B	0.471	X-ray diffraction	2.7	24	382	127	485	QYH	6-(4-methoxyphenyl)pyrimidine-2,4-diamine	ILE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,LEU,LEU	165,173,186,188,203,222,238,239,241,294
+7a4z	A	0.443	X-ray diffraction	1.9	22	359	148	485	6SD	3-(4-methoxyphenyl)-1~{H}-pyrazol-5-amine	VAL,ALA,LYS,GLU,VAL,PHE,GLU,LEU,LEU,VAL,ASP	173,186,188,203,222,238,239,241,294,306,307
+7a51	A	0.443	X-ray diffraction	1.9	22	359	148	485	QYK	4-azanyl-6-bromanyl-7-methyl-pyrrolo[2,3-d]pyrimidine-5-carbonitrile	ILE,VAL,ALA,GLU,MET,LEU,LEU,VAL	165,173,186,239,240,241,294,306
+7a52	A	0.435	X-ray diffraction	2.1	22	353	148	479	DMS	DIMETHYL SULFOXIDE	SER,ARG,PHE,TYR	324,325,326,327
+7a52	A	0.435	X-ray diffraction	2.1	22	353	148	479	PO4	PHOSPHATE ION	ASN,LYS,ARG	192,193,328
+7a52	A	0.435	X-ray diffraction	2.1	22	353	148	479	QYB	3-phenyl-1H,4H,5H-pyrazolo[3,4-d]pyrimidin-4-one	VAL,ALA,LYS,VAL,PHE,GLU,MET,LEU	173,186,188,222,238,239,240,241
+7a52	B	0.435	X-ray diffraction	2.1	22	353	148	479	PO4	PHOSPHATE ION	LYS,LYS,ARG,ARG	194,264,300,325
+7a52	B	0.435	X-ray diffraction	2.1	22	353	148	479	QYB	3-phenyl-1H,4H,5H-pyrazolo[3,4-d]pyrimidin-4-one	LEU,VAL,ASP	294,306,307
+7a53	A	0.443	X-ray diffraction	2.2	22	359	148	485	QYZ	(3~{E})-3-[(5-methylfuran-2-yl)methylidene]-1~{H}-indol-2-one	LYS	188
+7a53	B	0.443	X-ray diffraction	2.2	22	359	148	485	QYZ	(3~{E})-3-[(5-methylfuran-2-yl)methylidene]-1~{H}-indol-2-one	ILE,PHE,VAL,ALA,VAL,PHE,LEU,LEU,VAL,ASP	165,170,173,186,222,238,241,294,306,307
+7a55	A	0.471	X-ray diffraction	2.2	24	382	127	485	QZ2	3-(1-methylpyrazol-4-yl)-1~{H}-pyrazole-5-carboxylic acid	PHE,MET,LEU,LEU	238,240,241,294
+7a55	B	0.471	X-ray diffraction	2.2	24	382	127	485	QZ2	3-(1-methylpyrazol-4-yl)-1~{H}-pyrazole-5-carboxylic acid	ALA,LYS,VAL,ASP	186,188,306,307
+7a5b	A	0.471	X-ray diffraction	2.6	24	382	127	485	MFR	4-(4-methoxy-1H-pyrrolo[2,3-b]pyridin-3-yl)pyrimidin-2-amine	GLU	203
+7a5b	B	0.471	X-ray diffraction	2.6	24	382	127	485	MFR	4-(4-methoxy-1H-pyrrolo[2,3-b]pyridin-3-yl)pyrimidin-2-amine	ILE,VAL,ALA,LYS,PHE,GLU,MET,LEU,LEU,VAL	165,173,186,188,238,239,240,241,294,306
+7a5d	A	0.443	X-ray diffraction	1.8	22	359	148	485	CL	CHLORIDE ION	TYR,ASP,PRO,GLU,SER,ILE,GLN,TYR	246,287,290,291,310,322,323,327
+7a5d	A	0.443	X-ray diffraction	1.8	22	359	148	485	QYW	4-azanyl-2-methyl-6-pyridin-3-yl-7~{H}-pyrrolo[2,3-d]pyrimidine-5-carbonitrile	ILE,PHE,VAL,ALA,LYS,VAL,PHE,GLU,MET,LEU,LEU,VAL,ASP	165,170,173,186,188,222,238,239,240,241,294,306,307
+7a5l	A	0.443	X-ray diffraction	2.1	22	359	148	485	CL	CHLORIDE ION	ILE,GLN	322,323
+7a5l	A	0.443	X-ray diffraction	2.1	22	359	148	485	QZW	4-[2-methyl-4-(thiophen-3-ylmethoxy)-7~{H}-pyrrolo[2,3-d]pyrimidin-5-yl]pyridin-2-amine	ILE,PHE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,MET,LEU,SER,LEU,VAL,ASP	165,170,173,186,188,203,222,238,239,240,241,242,294,306,307
+7a5n	A	0.443	X-ray diffraction	2.3	22	359	148	485	CL	CHLORIDE ION	ASN,VAL,LYS	365,367,393
+7a5n	A	0.443	X-ray diffraction	2.3	22	359	148	485	R05	5-(2-azanylpyridin-4-yl)-~{N}-[[2,6-bis(fluoranyl)phenyl]methyl]-2-methyl-7~{H}-pyrrolo[2,3-d]pyrimidin-4-amine	VAL,PHE,GLU,MET,LEU,SER,LEU,VAL,ASP	222,238,239,240,241,242,294,306,307
+7a5n	B	0.443	X-ray diffraction	2.3	22	359	148	485	CL	CHLORIDE ION	GLU	366
+7a5n	B	0.443	X-ray diffraction	2.3	22	359	148	485	R05	5-(2-azanylpyridin-4-yl)-~{N}-[[2,6-bis(fluoranyl)phenyl]methyl]-2-methyl-7~{H}-pyrrolo[2,3-d]pyrimidin-4-amine	ILE,GLY,PHE,VAL,ALA,LYS,GLU	165,166,170,173,186,188,203
+7aj2	A	0.443	X-ray diffraction	2.1	22	359	148	485	CL	CHLORIDE ION	TYR,ASP,PRO,GLU,SER,ILE,GLN,TYR	246,287,290,291,310,322,323,327
+7aj2	A	0.443	X-ray diffraction	2.1	22	359	148	485	RJ5	4-(4-methoxyphenyl)pyridin-2-amine	ILE,PHE,VAL,ALA,LYS,VAL,PHE,GLU,LEU,LEU,VAL,ASP	165,170,173,186,188,222,238,239,241,294,306,307
+7aj4	A	0.443	X-ray diffraction	2.0	22	359	148	485	CL	CHLORIDE ION	TYR,ASP,GLU,SER,ILE,GLN,TYR	246,287,291,310,322,323,327
+7aj4	A	0.443	X-ray diffraction	2.0	22	359	148	485	RHZ	4-(4-chloranyl-3-methoxy-phenyl)pyridin-2-amine	ILE,PHE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,MET,LEU,LEU,VAL,ASP	165,170,173,186,188,203,222,238,239,240,241,294,306,307
+7aj5	A	0.443	X-ray diffraction	2.0	22	359	148	485	CL	CHLORIDE ION	TYR,ASP,SER,ILE,GLN,TYR	246,287,310,322,323,327
+7aj5	A	0.443	X-ray diffraction	2.0	22	359	148	485	RHW	4-(1-benzofuran-5-yl)pyridine-2,6-diamine	ILE,PHE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,MET,LEU,LEU,VAL,ASP	165,170,173,186,188,203,222,238,239,240,241,294,306,307
+7aj7	A	0.443	X-ray diffraction	2.9	22	359	148	485	CL	CHLORIDE ION	TYR,ASP,PRO,GLU,SER,ILE,GLN,TYR	246,287,290,291,310,322,323,327
+7aj7	A	0.443	X-ray diffraction	2.9	22	359	148	485	RHT	4-(3-methylbenzimidazol-5-yl)pyridine-2,6-diamine	ILE,PHE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,MET,LEU,LEU,VAL,ASP	165,170,173,186,188,203,222,238,239,240,241,294,306,307
+7aj8	A	0.443	X-ray diffraction	2.0	22	359	148	485	CL	CHLORIDE ION	TYR,SER,ILE,GLN,TYR	246,310,322,323,327
+7aj8	A	0.443	X-ray diffraction	2.0	22	359	148	485	RJ8	4-(1-benzofuran-5-yl)pyridin-2-amine	ILE,PHE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,MET,LEU,LEU,VAL,ASP	165,170,173,186,188,203,222,238,239,240,241,294,306,307
+7aja	A	0.443	X-ray diffraction	2.2	22	359	148	485	CL	CHLORIDE ION	TYR,ASP,SER,ILE,GLN,TYR	246,287,310,322,323,327
+7aja	A	0.443	X-ray diffraction	2.2	22	359	148	485	RJ2	1-[4-(1-benzofuran-5-yl)pyridin-2-yl]piperazine	ILE,PHE,VAL,ALA,LYS,VAL,PHE,GLU,MET,LEU,LEU,VAL,ASP	165,170,173,186,188,222,238,239,240,241,294,306,307
+7ajm	A	0.435	X-ray diffraction	2.4	22	353	148	479	DMS	DIMETHYL SULFOXIDE	PHE	326
+7ajm	A	0.435	X-ray diffraction	2.4	22	353	148	479	RKW	~{N}-[6-azanyl-4-(1-benzofuran-5-yl)pyridin-2-yl]-2-(methylamino)ethanamide	ILE,PHE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,MET,LEU,LEU,VAL,ASP	165,170,173,186,188,203,222,238,239,240,241,294,306,307
+7ajm	B	0.435	X-ray diffraction	2.4	22	353	148	479	DMS	DIMETHYL SULFOXIDE	SER,ARG	324,325
+7ajs	A	0.435	X-ray diffraction	2.15	22	353	148	479	GOL	GLYCEROL	LYS,TYR,SER,ARG	193,321,324,328
+7ajs	A	0.435	X-ray diffraction	2.15	22	353	148	479	RKH	4-(2-methyl-1-benzofuran-5-yl)pyridine-2,6-diamine	ILE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,MET,LEU,SER,LEU	165,173,186,188,203,222,238,239,240,241,242,294
+7ajs	B	0.435	X-ray diffraction	2.15	22	353	148	479	DMS	DIMETHYL SULFOXIDE	SER,ARG,PHE,TYR	324,325,326,327
+7ajs	B	0.435	X-ray diffraction	2.15	22	353	148	479	GOL	GLYCEROL	ASP,GLN	287,323
+7ajs	B	0.435	X-ray diffraction	2.15	22	353	148	479	RKH	4-(2-methyl-1-benzofuran-5-yl)pyridine-2,6-diamine	VAL,ASP	306,307
+7ajv	A	0.443	X-ray diffraction	2.1	22	359	148	485	CL	CHLORIDE ION	ASN,GLU	365,366
+7ajv	A	0.443	X-ray diffraction	2.1	22	359	148	485	RKK	4-(2,3-dibutylimidazo[4,5-b]pyridin-5-yl)pyridine-2,6-diamine	ALA,VAL	186,222
+7ajv	B	0.443	X-ray diffraction	2.1	22	359	148	485	CL	CHLORIDE ION	VAL	367
+7ajv	B	0.443	X-ray diffraction	2.1	22	359	148	485	RKK	4-(2,3-dibutylimidazo[4,5-b]pyridin-5-yl)pyridine-2,6-diamine	ILE,VAL,LYS,GLU,PHE,GLU,MET,LEU,SER,LEU,VAL,ASP	165,173,188,203,238,239,240,241,242,294,306,307
+7ajw	A	0.443	X-ray diffraction	2.8	22	359	148	485	CL	CHLORIDE ION	TYR,ASP,SER,ILE,GLN,TYR	246,287,310,322,323,327
+7ajw	A	0.443	X-ray diffraction	2.8	22	359	148	485	RKQ	4-[2-methyl-3-(2-phenoxyethyl)imidazo[4,5-b]pyridin-5-yl]pyridine-2,6-diamine	ILE,PHE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,MET,LEU,LEU,VAL,ASP	165,170,173,186,188,203,222,238,239,240,241,294,306,307
+7ajy	A	0.443	X-ray diffraction	2.2	22	359	148	485	CL	CHLORIDE ION	ASN,GLU	365,366
+7ajy	A	0.443	X-ray diffraction	2.2	22	359	148	485	RKZ	4-[2-methyl-3-[(2~{R})-2-phenoxypropyl]imidazo[4,5-b]pyridin-5-yl]pyridine-2,6-diamine	ILE,PHE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,MET,LEU,ASN,LEU	165,170,173,186,188,203,222,238,239,240,241,292,294
+7ajy	B	0.443	X-ray diffraction	2.2	22	359	148	485	CL	CHLORIDE ION	VAL	367
+7ajy	B	0.443	X-ray diffraction	2.2	22	359	148	485	RKZ	4-[2-methyl-3-[(2~{R})-2-phenoxypropyl]imidazo[4,5-b]pyridin-5-yl]pyridine-2,6-diamine	VAL,ASP	306,307
+7ak2	A	0.443	X-ray diffraction	2.1	22	359	148	485	DMS	DIMETHYL SULFOXIDE	ARG,SER	300,301
+7ak2	A	0.443	X-ray diffraction	2.1	22	359	148	485	PO4	PHOSPHATE ION	GLU	366
+7ak2	A	0.443	X-ray diffraction	2.1	22	359	148	485	RHH	4-[2-methyl-3-(2-pyridin-2-yloxyethyl)imidazo[4,5-b]pyridin-5-yl]pyridine-2,6-diamine	ILE,PHE,VAL,ALA,LYS,GLU,GLU,ASN,LEU,VAL,ASP	165,170,173,186,188,203,291,292,294,306,307
+7ak2	B	0.443	X-ray diffraction	2.1	22	359	148	485	DMS	DIMETHYL SULFOXIDE	LYS	264
+7ak2	B	0.443	X-ray diffraction	2.1	22	359	148	485	RHH	4-[2-methyl-3-(2-pyridin-2-yloxyethyl)imidazo[4,5-b]pyridin-5-yl]pyridine-2,6-diamine	VAL,PHE,GLU,MET,LEU	222,238,239,240,241
+7aka	A	0.443	X-ray diffraction	1.9	22	359	148	485	CL	CHLORIDE ION	GLU,VAL	366,367
+7aka	A	0.443	X-ray diffraction	1.9	22	359	148	485	DMS	DIMETHYL SULFOXIDE	GLN	182
+7aka	A	0.443	X-ray diffraction	1.9	22	359	148	485	PO4	PHOSPHATE ION	LYS,ARG	194,328
+7aka	A	0.443	X-ray diffraction	1.9	22	359	148	485	RK2	4-[2-methyl-3-[(2~{R})-2-pyridin-2-yloxypropyl]imidazo[4,5-b]pyridin-5-yl]pyridine-2,6-diamine	ILE,PHE,VAL,ALA,LYS,GLU,VAL,ASN,LEU	165,170,173,186,188,203,222,292,294
+7aka	B	0.443	X-ray diffraction	1.9	22	359	148	485	CL	CHLORIDE ION	ASN	365
+7aka	B	0.443	X-ray diffraction	1.9	22	359	148	485	PO4	PHOSPHATE ION	LYS,ARG,GLU	193,325,366
+7aka	B	0.443	X-ray diffraction	1.9	22	359	148	485	RK2	4-[2-methyl-3-[(2~{R})-2-pyridin-2-yloxypropyl]imidazo[4,5-b]pyridin-5-yl]pyridine-2,6-diamine	PHE,GLU,MET,LEU,SER,VAL,ASP	238,239,240,241,242,306,307
+7akb	A	0.443	X-ray diffraction	2.8	22	359	148	485				
+7akb	B	0.443	X-ray diffraction	2.8	22	359	148	485	RJZ	4-[3-[2-(6-bromanylpyridin-2-yl)oxyethyl]-2-methyl-imidazo[4,5-b]pyridin-5-yl]pyridine-2,6-diamine	ILE,GLY,LYS,PHE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,MET,LEU,ASN,LEU,VAL,ASP	165,166,167,170,173,186,188,203,222,238,239,240,241,292,294,306,307
+7ake	A	0.443	X-ray diffraction	2.3	22	359	148	485	CL	CHLORIDE ION	VAL	367
+7ake	A	0.443	X-ray diffraction	2.3	22	359	148	485	RK8	4-[3-[(2~{S})-2-(6-bromanylpyridin-2-yl)oxypropyl]-2-methyl-imidazo[4,5-b]pyridin-5-yl]pyridine-2,6-diamine	ILE,GLY,LYS,PHE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,MET,LEU	165,166,167,170,173,186,188,203,222,238,239,240,241
+7ake	B	0.443	X-ray diffraction	2.3	22	359	148	485	CL	CHLORIDE ION	ASN,GLU	365,366
+7ake	B	0.443	X-ray diffraction	2.3	22	359	148	485	RK8	4-[3-[(2~{S})-2-(6-bromanylpyridin-2-yl)oxypropyl]-2-methyl-imidazo[4,5-b]pyridin-5-yl]pyridine-2,6-diamine	LEU,VAL,ASP	294,306,307
+7akl	A	0.443	X-ray diffraction	2.0	22	359	148	485	CL	CHLORIDE ION	LYS,LEU,HIS,LYS,LEU	422,423,424,453,457
+7akl	A	0.443	X-ray diffraction	2.0	22	359	148	485	RK5	4-(2,3-dimethyl-1-benzofuran-5-yl)pyridine-2,6-diamine	ILE,VAL,ALA,LYS,GLU,VAL,PHE,GLU,MET,LEU,SER,LEU,VAL,ASP	165,173,186,188,203,222,238,239,240,241,242,294,306,307
+7fhs	A	0.471	X-ray diffraction	2.42	3	361	127	485	4VZ	(5~{Z})-5-[(3-ethoxy-4-oxidanyl-phenyl)methylidene]-2-sulfanylidene-1,3-thiazolidin-4-one	ILE,PHE,VAL,ALA,LYS,VAL,PHE,GLU,MET,LEU,VAL,ASP	165,170,173,186,188,222,238,239,240,241,306,307
+7fhs	A	0.471	X-ray diffraction	2.42	3	361	127	485	GOL	GLYCEROL	VAL,GLU	332,366
+7fhs	B	0.471	X-ray diffraction	2.42	3	361	127	485	GOL	GLYCEROL	LYS	390
+7fhs	C	0.471	X-ray diffraction	2.42	3	361	127	485	4VZ	(5~{Z})-5-[(3-ethoxy-4-oxidanyl-phenyl)methylidene]-2-sulfanylidene-1,3-thiazolidin-4-one	LEU	294
+7fhs	D	0.471	X-ray diffraction	2.42	3	361	127	485	GOL	GLYCEROL	GLN,TYR	320,321
+7fht	A	0.471	X-ray diffraction	2.68	3	361	127	485	4WD	(5~{Z})-5-[(3-ethynyl-4-methoxy-phenyl)methylidene]-2-sulfanylidene-1,3-thiazolidin-4-one	ILE,PHE,VAL,ALA,LYS	165,170,173,186,188
+7fht	B	0.471	X-ray diffraction	2.68	3	361	127	485				
+7fht	C	0.471	X-ray diffraction	2.68	3	361	127	485				
+7fht	D	0.471	X-ray diffraction	2.68	3	361	127	485	4WD	(5~{Z})-5-[(3-ethynyl-4-methoxy-phenyl)methylidene]-2-sulfanylidene-1,3-thiazolidin-4-one	VAL,PHE,GLU,MET,LEU,SER,LEU,VAL,ASP	222,238,239,240,241,242,294,306,307
+7o7k	A	0.471	X-ray diffraction	1.82	3	361	127	485	6ZV	"N-{5-[(4-ethylpiperazin-1-yl)methyl]pyridin-2-yl}-5-fluoro-4-[4-fluoro-2-methyl-1-(propan-2-yl)-1H-benzimidazol-6-yl]py
+rimidin-2-amine"	ILE,PHE,VAL,ALA,LYS,VAL,VAL,ASP	165,170,173,186,188,222,306,307
+7o7k	A	0.471	X-ray diffraction	1.82	3	361	127	485	EDO	1,2-ETHANEDIOL	ASP,ASN,GLU,TYR,PRO,TYR,ARG,PHE,ARG,PRO,LYS	143,144,160,177,279,321,325,326,438,464,465
+7o7k	A	0.471	X-ray diffraction	1.82	3	361	127	485	FLC	CITRATE ANION	GLY,SER,PHE,LYS,GLN,ASP	168,169,170,188,199,307
+7o7k	A	0.471	X-ray diffraction	1.82	3	361	127	485	PEG	DI(HYDROXYETHYL)ETHER	ILE,PRO,PRO,ALA,HIS	379,380,381,382,383
+7o7k	B	0.471	X-ray diffraction	1.82	3	361	127	485	6ZV	"N-{5-[(4-ethylpiperazin-1-yl)methyl]pyridin-2-yl}-5-fluoro-4-[4-fluoro-2-methyl-1-(propan-2-yl)-1H-benzimidazol-6-yl]py
+rimidin-2-amine"	PHE,GLU,MET,LEU,SER,ASN,LEU	238,239,240,241,242,292,294
+7o7k	B	0.471	X-ray diffraction	1.82	3	361	127	485	EDO	1,2-ETHANEDIOL	VAL,SER,GLU,LEU,SER,PRO	257,258,280,314,324,337
+7o7k	B	0.471	X-ray diffraction	1.82	3	361	127	485	FLC	CITRATE ANION	ASP,LYS,GLY,SER	287,289,309,310
+7oy6	C	0.471	X-ray diffraction	2.38	1	359	127	485	39I	~{N}4-(3-cyclopropyl-1~{H}-pyrazol-5-yl)-~{N}2-(phenylmethyl)thieno[3,2-d]pyrimidine-2,4-diamine	PHE,VAL,ALA,VAL,PHE,GLU,MET,LEU,SER,ASN,LEU,VAL	170,173,186,222,238,239,240,241,242,244,294,306
+7z5n	A	0.477	X-ray diffraction	2.77	1	364	126	489	3NG	5-[(3-chlorophenyl)amino]benzo[c][2,6]naphthyridine-8-carboxylic acid	VAL,LEU,VAL,ASP	222,294,306,307
+7z5n	A	0.477	X-ray diffraction	2.77	1	364	126	489	EDO	1,2-ETHANEDIOL	ARG,LEU,ASN,LYS,TYR,LYS	158,333,365,393,415,453
+7z5n	A	0.477	X-ray diffraction	2.77	1	364	126	489	PG4	TETRAETHYLENE GLYCOL	TRP,MET	184,240
+7z5n	A	0.477	X-ray diffraction	2.77	1	364	126	489	SO4	SULFATE ION	SER,GLU,ASN,ARG,SER,VAL,ASP,LYS,LYS	169,291,292,300,301,306,307,393,422
+7z5n	B	0.477	X-ray diffraction	2.77	1	364	126	489	3NG	5-[(3-chlorophenyl)amino]benzo[c][2,6]naphthyridine-8-carboxylic acid	ILE,LYS,LEU	165,167,241
+7z5n	B	0.477	X-ray diffraction	2.77	1	364	126	489	EDO	1,2-ETHANEDIOL	GLU,ASP,TYR,LYS	160,247,321,372
+7z5n	B	0.477	X-ray diffraction	2.77	1	364	126	489	PG4	TETRAETHYLENE GLYCOL	ASP,LYS	162,175
+7z5n	B	0.477	X-ray diffraction	2.77	1	364	126	489	SO4	SULFATE ION	GLY,SER,ASN,ARG	168,258,365,438
+7z5n	C	0.477	X-ray diffraction	2.77	1	364	126	489	3NG	5-[(3-chlorophenyl)amino]benzo[c][2,6]naphthyridine-8-carboxylic acid	GLY,PHE,VAL,ARG,VAL,GLN,ALA,LYS	166,170,173,179,180,182,186,188
+7z5n	C	0.477	X-ray diffraction	2.77	1	364	126	489	EDO	1,2-ETHANEDIOL	LYS,LYS,ASN,ARG,ARG,SER,GLU,LYS,HIS	193,194,211,226,250,362,366,422,424
+7z5n	C	0.477	X-ray diffraction	2.77	1	364	126	489	PEG	DI(HYDROXYETHYL)ETHER	LYS,TRP,LYS,GLN,GLN	175,184,194,199,201
+7z5n	C	0.477	X-ray diffraction	2.77	1	364	126	489	PGE	TRIETHYLENE GLYCOL	ASP,LYS,TRP	162,175,184
+7z5n	C	0.477	X-ray diffraction	2.77	1	364	126	489	SO4	SULFATE ION	ASN,PHE,GLN,ASN,HIS,LYS	137,170,182,260,424,453
+7z5n	D	0.477	X-ray diffraction	2.77	1	364	126	489	EDO	1,2-ETHANEDIOL	HIS,ALA,ASP	223,364,368
+7z5n	D	0.477	X-ray diffraction	2.77	1	364	126	489	PG4	TETRAETHYLENE GLYCOL	GLN,MET	201,229
+7z5n	D	0.477	X-ray diffraction	2.77	1	364	126	489	SO4	SULFATE ION	ARG,GLU,VAL,LYS	226,366,367,390
+7z5n	E	0.477	X-ray diffraction	2.77	1	364	126	489	EDO	1,2-ETHANEDIOL	PHE	196
+7z5n	E	0.477	X-ray diffraction	2.77	1	364	126	489	PEG	DI(HYDROXYETHYL)ETHER	PHE	196
+7z5n	E	0.477	X-ray diffraction	2.77	1	364	126	489	PG4	TETRAETHYLENE GLYCOL	HIS	227
+7z5n	E	0.477	X-ray diffraction	2.77	1	364	126	489	PGE	TRIETHYLENE GLYCOL	PHE,SER	196,310
+7z5n	E	0.477	X-ray diffraction	2.77	1	364	126	489	SO4	SULFATE ION	LYS	264
+7z5n	F	0.477	X-ray diffraction	2.77	1	364	126	489				
+7z5n	G	0.477	X-ray diffraction	2.77	1	364	126	489	EDO	1,2-ETHANEDIOL	TYR	219
+7z5n	G	0.477	X-ray diffraction	2.77	1	364	126	489	PEG	DI(HYDROXYETHYL)ETHER	TYR	319
+7z5n	G	0.477	X-ray diffraction	2.77	1	364	126	489	PGE	TRIETHYLENE GLYCOL	TYR	319
+7z5n	H	0.477	X-ray diffraction	2.77	1	364	126	489	3NG	5-[(3-chlorophenyl)amino]benzo[c][2,6]naphthyridine-8-carboxylic acid	PHE,GLU,MET	238,239,240
+7z5n	H	0.477	X-ray diffraction	2.77	1	364	126	489	EDO	1,2-ETHANEDIOL	ASN,ARG	251,328
+7z5n	H	0.477	X-ray diffraction	2.77	1	364	126	489	SO4	SULFATE ION	LYS	289
+7zh8	A	0.471	X-ray diffraction	2.3	24	382	127	485	1PE	PENTAETHYLENE GLYCOL	TRP	184
+7zh8	A	0.471	X-ray diffraction	2.3	24	382	127	485	EPE	4-(2-HYDROXYETHYL)-1-PIPERAZINE ETHANESULFONIC ACID	LYS	393
+7zh8	A	0.471	X-ray diffraction	2.3	24	382	127	485	PG4	TETRAETHYLENE GLYCOL	MET	229
+7zh8	A	0.471	X-ray diffraction	2.3	24	382	127	485	SO4	SULFATE ION	GLU,VAL	366,367
+7zh8	B	0.471	X-ray diffraction	2.3	24	382	127	485	1PE	PENTAETHYLENE GLYCOL	LYS	175
+7zh8	B	0.471	X-ray diffraction	2.3	24	382	127	485	EPE	4-(2-HYDROXYETHYL)-1-PIPERAZINE ETHANESULFONIC ACID	TYR,GLU	321,366
+7zh8	B	0.471	X-ray diffraction	2.3	24	382	127	485	GOL	GLYCEROL	PRO	279
+7zh8	B	0.471	X-ray diffraction	2.3	24	382	127	485	IWU	6-bromanyl-3H-[1,2,3]triazolo[4,5-b]pyridine	ALA,VAL,LEU,LEU,HIS,LYS,LEU	186,376,377,423,424,453,457
+7zh8	B	0.471	X-ray diffraction	2.3	24	382	127	485	PEG	DI(HYDROXYETHYL)ETHER	GLU	183
+7zh8	B	0.471	X-ray diffraction	2.3	24	382	127	485	PGE	TRIETHYLENE GLYCOL	ARG,TYR,ARG,GLU	255,321,438,441
+7zh8	B	0.471	X-ray diffraction	2.3	24	382	127	485	SO4	SULFATE ION	LYS,GLN,TYR	422,469,472
+7zh8	C	0.471	X-ray diffraction	2.3	24	382	127	485	1PE	PENTAETHYLENE GLYCOL	ASP	162
+7zh8	C	0.471	X-ray diffraction	2.3	24	382	127	485	CL	CHLORIDE ION	ASN	260
+7zh8	C	0.471	X-ray diffraction	2.3	24	382	127	485	IWU	6-bromanyl-3H-[1,2,3]triazolo[4,5-b]pyridine	LYS,VAL,PHE,GLU,LEU,VAL,ASP	188,222,238,239,241,306,307
+7zh8	C	0.471	X-ray diffraction	2.3	24	382	127	485	PEG	DI(HYDROXYETHYL)ETHER	HIS,GLU	223,239
+7zh8	C	0.471	X-ray diffraction	2.3	24	382	127	485	PGE	TRIETHYLENE GLYCOL	SER	258
+7zh8	C	0.471	X-ray diffraction	2.3	24	382	127	485	SO4	SULFATE ION	GLY	139
+7zh8	D	0.471	X-ray diffraction	2.3	24	382	127	485	CL	CHLORIDE ION	SER	169
+7zh8	D	0.471	X-ray diffraction	2.3	24	382	127	485	GOL	GLYCEROL	LEU	314
+7zh8	D	0.471	X-ray diffraction	2.3	24	382	127	485	IWU	6-bromanyl-3H-[1,2,3]triazolo[4,5-b]pyridine	PHE	170
+7zh8	D	0.471	X-ray diffraction	2.3	24	382	127	485	PEG	DI(HYDROXYETHYL)ETHER	LYS	225
+7zh8	D	0.471	X-ray diffraction	2.3	24	382	127	485	PG4	TETRAETHYLENE GLYCOL	GLN	201
+7zh8	D	0.471	X-ray diffraction	2.3	24	382	127	485	SO4	SULFATE ION	ARG,ASN,ILE	226,365,468
+8c3g	A	0.477	X-ray diffraction	2.08	2	365	126	489	EDO	1,2-ETHANEDIOL	HIS,LEU,TYR,TYR,ASP,ASN,ARG,GLY,LEU,GLY,GLN,ARG,TYR,GLN,ILE,TYR	223,224,243,246,247,251,255,256,314,315,316,317,319,320,468,472
+8c3g	A	0.477	X-ray diffraction	2.08	2	365	126	489	QS0	N-[2-methoxy-4-(4-methylpiperazin-1-yl)phenyl]-4-(1-methylpyrrolo[2,3-c]pyridin-3-yl)pyrimidin-2-amine	SER,TYR,ASP,LEU	242,243,247,294
+8c3g	A	0.477	X-ray diffraction	2.08	2	365	126	489	SO4	SULFATE ION	LYS	264
+8c3g	B	0.477	X-ray diffraction	2.08	2	365	126	489	EDO	1,2-ETHANEDIOL	ASN,LYS,GLU,PRO,GLU,LYS,ARG,LEU,PRO,LYS	144,218,353,359,366,390,421,423,464,465
+8c3g	B	0.477	X-ray diffraction	2.08	2	365	126	489	QS0	N-[2-methoxy-4-(4-methylpiperazin-1-yl)phenyl]-4-(1-methylpyrrolo[2,3-c]pyridin-3-yl)pyrimidin-2-amine	VAL,ASP	306,307
+8c3g	C	0.477	X-ray diffraction	2.08	2	365	126	489	EDO	1,2-ETHANEDIOL	TYR,ARG,LYS,LEU,GLU,LYS,HIS,ARG,ASN,TYR,VAL,TYR,ASP,ARG	140,179,191,207,208,225,227,231,232,327,332,338,339,458
+8c3g	C	0.477	X-ray diffraction	2.08	2	365	126	489	QS0	N-[2-methoxy-4-(4-methylpiperazin-1-yl)phenyl]-4-(1-methylpyrrolo[2,3-c]pyridin-3-yl)pyrimidin-2-amine	ILE,PHE,VAL,ALA,LYS,PHE,GLU,MET,LEU	165,170,173,186,188,238,239,240,241
+8c3g	C	0.477	X-ray diffraction	2.08	2	365	126	489	SO4	SULFATE ION	ARG	300
+8c3g	D	0.477	X-ray diffraction	2.08	2	365	126	489	EDO	1,2-ETHANEDIOL	VAL,PRO,PRO,LYS,THR,ARG,GLN	222,290,337,453,466,467,469
+8c3g	D	0.477	X-ray diffraction	2.08	2	365	126	489	QS0	N-[2-methoxy-4-(4-methylpiperazin-1-yl)phenyl]-4-(1-methylpyrrolo[2,3-c]pyridin-3-yl)pyrimidin-2-amine	VAL	222
+8c3g	D	0.477	X-ray diffraction	2.08	2	365	126	489	SO4	SULFATE ION	SER	301
+8c3q	A	0.477	X-ray diffraction	2.32	1	364	126	489	RUT	RUTIN	ILE,VAL,ALA,LYS,LEU,VAL,PHE,GLU,MET,LEU,ASN,GLU,ASN,LEU,VAL,ASP,PHE	165,173,186,188,207,222,238,239,240,241,244,291,292,294,306,307,308
+8c3q	B	0.477	X-ray diffraction	2.32	1	364	126	489	RUT	RUTIN	GLU	203
+8c3r	A	0.477	X-ray diffraction	2.06	1	364	126	489	ACT	ACETATE ION	LYS,LEU	453,457
+8c3r	A	0.477	X-ray diffraction	2.06	1	364	126	489	R7O	Gossypin	ILE,PHE,VAL,ALA,PHE,GLU,MET,LEU,SER,TYR,ASN,ASP	165,170,173,186,238,239,240,241,242,243,244,247
+8c3r	B	0.477	X-ray diffraction	2.06	1	364	126	489	ACT	ACETATE ION	LYS,LEU,HIS	422,423,424
+8c3r	B	0.477	X-ray diffraction	2.06	1	364	126	489	R7O	Gossypin	GLU,ASN,LEU,VAL,ASP	291,292,294,306,307
+8r8e	A	0.471	X-ray diffraction	2.22	3	361	127	485	1PE	PENTAETHYLENE GLYCOL	ASP	162
+8r8e	A	0.471	X-ray diffraction	2.22	3	361	127	485	EDO	1,2-ETHANEDIOL	THR	466
+8r8e	A	0.471	X-ray diffraction	2.22	3	361	127	485	EPE	4-(2-HYDROXYETHYL)-1-PIPERAZINE ETHANESULFONIC ACID	ASN,LYS,ARG	260,299,300
+8r8e	A	0.471	X-ray diffraction	2.22	3	361	127	485	GOL	GLYCEROL	LYS,GLU,ASP	194,280,287
+8r8e	A	0.471	X-ray diffraction	2.22	3	361	127	485	PEG	DI(HYDROXYETHYL)ETHER	MET	336
+8r8e	A	0.471	X-ray diffraction	2.22	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	GLN,TYR	199,321
+8r8e	A	0.471	X-ray diffraction	2.22	3	361	127	485	SO4	SULFATE ION	ASN,ARG,ARG,ASN,VAL	137,226,255,260,367
+8r8e	A	0.471	X-ray diffraction	2.22	3	361	127	485	YOX	2-cyclopentyl-7-iodanyl-1~{H}-indole-3-carbonitrile	ALA,LYS	186,188
+8r8e	A	0.471	X-ray diffraction	2.22	3	361	127	485	GOL	GLYCEROL	ILE,GLN,TYR	468,469,472
+8r8e	A	0.471	X-ray diffraction	2.22	3	361	127	485	PO4	PHOSPHATE ION	ARG	325
+8r8e	A	0.471	X-ray diffraction	2.22	3	361	127	485	SO4	SULFATE ION	ASN,SER,ASN	260,301,365
+8r8e	A	0.471	X-ray diffraction	2.22	3	361	127	485	YOX	2-cyclopentyl-7-iodanyl-1~{H}-indole-3-carbonitrile	ILE,VAL,VAL,PHE,LEU,LEU	165,173,222,238,241,294
+8r8e	B	0.471	X-ray diffraction	2.22	3	361	127	485	1PE	PENTAETHYLENE GLYCOL	TRP,GLN	184,201
+8r8e	B	0.471	X-ray diffraction	2.22	3	361	127	485	EDO	1,2-ETHANEDIOL	LYS,ASN,GLY,ARG,ASP,ARG,ILE	167,253,432,458,461,467,468
+8r8e	B	0.471	X-ray diffraction	2.22	3	361	127	485	EPE	4-(2-HYDROXYETHYL)-1-PIPERAZINE ETHANESULFONIC ACID	LEU,GLY,VAL,SER,SER,LYS	248,256,257,258,301,393
+8r8e	B	0.471	X-ray diffraction	2.22	3	361	127	485	GOL	GLYCEROL	LYS,LEU,PRO,LYS,ARG,LEU,SER,ARG,THR,ARG,ILE,GLN,TYR	193,248,298,299,300,314,324,458,466,467,468,469,472
+8r8e	B	0.471	X-ray diffraction	2.22	3	361	127	485	PEG	DI(HYDROXYETHYL)ETHER	VAL,TYR	376,472
+8r8e	B	0.471	X-ray diffraction	2.22	3	361	127	485	SO4	SULFATE ION	SER,SER,GLU,LYS,ARG,ILE,GLN,TYR	258,301,366,453,467,468,469,472
+8r8e	B	0.471	X-ray diffraction	2.22	3	361	127	485	YOX	2-cyclopentyl-7-iodanyl-1~{H}-indole-3-carbonitrile	ILE,LYS,PHE,VAL,VAL,PHE,GLU,MET,LEU,LEU,VAL	165,167,170,173,222,238,239,240,241,294,306
+8r8e	B	0.471	X-ray diffraction	2.22	3	361	127	485	PO4	PHOSPHATE ION	ARG	328
+8r8e	B	0.471	X-ray diffraction	2.22	3	361	127	485	SO4	SULFATE ION	ARG	255
+8r8e	B	0.471	X-ray diffraction	2.22	3	361	127	485	YOX	2-cyclopentyl-7-iodanyl-1~{H}-indole-3-carbonitrile	ALA	186
+8r8e	C	0.471	X-ray diffraction	2.22	3	361	127	485	1PE	PENTAETHYLENE GLYCOL	SER,LYS	163,175
+8r8e	C	0.471	X-ray diffraction	2.22	3	361	127	485	EDO	1,2-ETHANEDIOL	PRO,PRO,ALA,THR,TRP,VAL,GLU,THR,HIS	380,381,382,402,403,429,430,431,444
+8r8e	C	0.471	X-ray diffraction	2.22	3	361	127	485	EPE	4-(2-HYDROXYETHYL)-1-PIPERAZINE ETHANESULFONIC ACID	LYS,TYR,ASN,GLU,VAL,LYS,ARG,ARG	264,321,365,366,367,390,392,438
+8r8e	C	0.471	X-ray diffraction	2.22	3	361	127	485	GOL	GLYCEROL	PRO,TYR,GLN,ASP,GLN,ALA,PRO,GLY	279,321,323,386,387,388,418,419
+8r8e	C	0.471	X-ray diffraction	2.22	3	361	127	485	PEG	DI(HYDROXYETHYL)ETHER	ARG,LEU,PRO,GLY,LYS	317,377,418,419,422
+8r8e	C	0.471	X-ray diffraction	2.22	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	TYR,ILE,GLN	319,322,323
+8r8e	C	0.471	X-ray diffraction	2.22	3	361	127	485	SO4	SULFATE ION	ASP,ARG,LYS,ASN,LYS,LYS,LEU,ARG	138,158,264,365,407,422,423,437
+8r8e	C	0.471	X-ray diffraction	2.22	3	361	127	485	YOX	2-cyclopentyl-7-iodanyl-1~{H}-indole-3-carbonitrile	ASP	307
+8r8e	C	0.471	X-ray diffraction	2.22	3	361	127	485	GOL	GLYCEROL	LEU	314
+8r8e	C	0.471	X-ray diffraction	2.22	3	361	127	485	SO4	SULFATE ION	ARG,SER,ARG,GLU,VAL,ARG	226,258,300,366,367,438
+8r8e	D	0.471	X-ray diffraction	2.22	3	361	127	485	1PE	PENTAETHYLENE GLYCOL	MET	229
+8r8e	D	0.471	X-ray diffraction	2.22	3	361	127	485	PG4	TETRAETHYLENE GLYCOL	PHE	196
+8r8e	D	0.471	X-ray diffraction	2.22	3	361	127	485	SO4	SULFATE ION	ARG	438
+8r8e	D	0.471	X-ray diffraction	2.22	3	361	127	485	1PE	PENTAETHYLENE GLYCOL	LYS,TRP	175,184
+8r8e	D	0.471	X-ray diffraction	2.22	3	361	127	485	GOL	GLYCEROL	PRO,THR	279,466
+8r8e	D	0.471	X-ray diffraction	2.22	3	361	127	485	SO4	SULFATE ION	LYS,ARG	264,437
+8r8e	D	0.471	X-ray diffraction	2.22	3	361	127	485	YOX	2-cyclopentyl-7-iodanyl-1~{H}-indole-3-carbonitrile	PHE,LYS,GLU,MET,VAL,ASP	170,188,239,240,306,307
+8t2h	A	0.478	X-ray diffraction	1.85	1	365	126	490	XIR	(4P)-4-{(3M)-3-[3-fluoro-4-(4-methylpiperazin-1-yl)phenyl]-2-methyl-3H-imidazo[4,5-b]pyridin-5-yl}pyridin-2-amine	VAL,PHE,VAL	222,238,306
+8t2h	B	0.478	X-ray diffraction	1.85	1	365	126	490	GOL	GLYCEROL	TYR,ASN	243,253
+8t2h	B	0.478	X-ray diffraction	1.85	1	365	126	490	PG4	TETRAETHYLENE GLYCOL	LYS,TRP	175,184
+8t2h	B	0.478	X-ray diffraction	1.85	1	365	126	490	XIR	(4P)-4-{(3M)-3-[3-fluoro-4-(4-methylpiperazin-1-yl)phenyl]-2-methyl-3H-imidazo[4,5-b]pyridin-5-yl}pyridin-2-amine	ILE,GLY,LYS,PHE,VAL,ALA,LYS,GLU,GLU,MET,LEU,SER,ASP,LEU,ASP	165,166,167,170,173,186,188,203,239,240,241,242,247,294,307
+8yev	A	0.456	X-ray diffraction	2.25152331476	2	349	134	481	CUE	Coumestrol	PHE,GLU,MET,LEU	238,239,240,241
+8yev	B	0.456	X-ray diffraction	2.25152331476	2	349	134	481	CUE	Coumestrol	LYS,PHE,VAL,ALA,LYS,VAL,LEU,VAL	167,170,173,186,188,222,294,306
+9cy5	A	0.478	X-ray diffraction	2.49	1	365	126	490	A1A04	(4P)-4-{(4M)-4-[3-fluoro-4-(4-methylpiperazin-1-yl)phenyl]quinazolin-6-yl}pyridin-2-amine	ILE,GLY,LYS,PHE,VAL,ALA,LYS,GLU,PHE,GLU,LEU,LEU,VAL,ASP	165,166,167,170,173,186,188,203,238,239,241,294,306,307
+9cy5	A	0.478	X-ray diffraction	2.49	1	365	126	490	PG4	TETRAETHYLENE GLYCOL	TRP	184
+9cy5	B	0.478	X-ray diffraction	2.49	1	365	126	490	A1A04	(4P)-4-{(4M)-4-[3-fluoro-4-(4-methylpiperazin-1-yl)phenyl]quinazolin-6-yl}pyridin-2-amine	VAL	222
+9fpx	A	0.477	X-ray diffraction	2.69	2	365	126	489	CC9	curcumin	ILE,PHE,ALA,LYS,GLU,VAL,SER	165,170,186,188,203,222,242
+9fpx	A	0.477	X-ray diffraction	2.69	2	365	126	489	PG4	TETRAETHYLENE GLYCOL	ASP,LYS	162,175
+9fpx	B	0.477	X-ray diffraction	2.69	2	365	126	489	CC9	curcumin	PHE,GLU,MET,LEU,LEU,VAL,ASP	238,239,240,241,294,306,307
+9fpx	B	0.477	X-ray diffraction	2.69	2	365	126	489	PG4	TETRAETHYLENE GLYCOL	TRP	184
+9ft2	A	0.471	X-ray diffraction	2.9	3	361	127	485	A1IE6	3-[[[4-[(3-cyclobutyl-1~{H}-pyrazol-5-yl)amino]furo[3,2-d]pyrimidin-2-yl]amino]methyl]benzamide	ILE,PHE,VAL,ALA,VAL,PHE,GLU,MET,LEU,ASN,LEU,ASP	165,170,173,186,222,238,239,240,241,292,294,307
+9ft3	A	0.471	X-ray diffraction	2.7	3	361	127	485	A1IE7	~{N}4-(3-cyclobutyl-1~{H}-pyrazol-5-yl)-~{N}2-(pyridin-3-ylmethyl)thieno[3,2-d]pyrimidine-2,4-diamine	PHE,VAL,ALA,LYS,VAL,PHE,GLU,MET,LEU,SER,ASN,LEU,VAL	170,173,186,188,222,238,239,240,241,242,244,294,306
+9ft4	A	0.471	X-ray diffraction	3.0	3	361	127	485	A1IFJ	~{N}4-(5-cyclopropyl-1~{H}-pyrazol-3-yl)-~{N}2-(phenylmethyl)furo[3,2-d]pyrimidine-2,4-diamine	PHE,VAL,ALA,LYS,PHE,GLU,MET,LEU,SER,TYR,ASN,LEU,VAL	170,173,186,188,238,239,240,241,242,243,244,294,306
+9ft6	A	0.471	X-ray diffraction	3.0	3	361	127	485	A1IE8	~{N}4-(3-cyclobutyl-1~{H}-pyrazol-5-yl)-~{N}2-(pyridin-3-ylmethyl)furo[3,2-d]pyrimidine-2,4-diamine	ALA,VAL,PHE,GLU,MET,LEU,SER,TYR,ASN,GLU,ASN,LEU,VAL,ASP	186,222,238,239,240,241,242,243,244,291,292,294,306,307
+9fuf	A	0.471	X-ray diffraction	2.7	3	361	127	485	A1IFO	3-[[[4-[(3-cyclopropyl-1~{H}-pyrazol-5-yl)amino]thieno[3,2-d]pyrimidin-2-yl]amino]methyl]benzamide	ALA,VAL,PHE,GLU,MET,LEU,SER,ASN,LEU,VAL,ASP	186,222,238,239,240,241,242,292,294,306,307
+9yko	A	0.471	X-ray diffraction	2.77	1	359	127	485	A1CXN	(5,6-dihydroxy-1,3-benzothiazol-2-yl)(3,4-dihydroxyphenyl)methanone	ILE,PHE,VAL,ALA,LYS,VAL,VAL,ASP	165,170,173,186,188,222,306,307
+9yko	B	0.471	X-ray diffraction	2.77	1	359	127	485	A1CXN	(5,6-dihydroxy-1,3-benzothiazol-2-yl)(3,4-dihydroxyphenyl)methanone	PHE	238
+9yko	C	0.471	X-ray diffraction	2.77	1	359	127	485	A1CXN	(5,6-dihydroxy-1,3-benzothiazol-2-yl)(3,4-dihydroxyphenyl)methanone	GLU,MET,LEU,LEU	239,240,241,294
+9yko	D	0.471	X-ray diffraction	2.77	1	359	127	485				

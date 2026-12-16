@@ -1,0 +1,162 @@
+#!/bin/sh
+
+cat <<EOF
+
+====================================================================
+
+QBind - 3D-BioInfo Protein-ligand interactions
+
+Interactive installation script
+
+written by Marine Mathieu-Bugnon
+16 December 2026
+
+--------------------------------------------------------------------
+
+Check path of external required programs.
+
+EOF
+
+###################################
+##    Check path of softwares    ##
+###################################
+
+printf "Try to detect Nextflow... "
+NEXTFLOW=$(command -v nextflow)
+if [ -n "$NEXTFLOW" ]&&[ -x "$NEXTFLOW" ]; then
+  echo "found at $NEXTFLOW"
+else
+  echo "not found"
+  printf "Full path of Nextflow: "
+  read NEXTFLOW
+  echo $NEXTFLOW
+  if [ -n "$NEXTFLOW" ]&&[ -x "$NEXTFLOW" ]; then
+    echo "found at $NEXTFLOW"
+  else
+    echo "Install nextflow"
+    exit 1
+  fi
+fi
+echo
+
+if [ -x "$(command -v docker)" ]; then
+    echo "Docker found"
+else
+    echo "Install docker"
+    exit 1
+fi
+
+# download the docker image
+echo
+printf  "Do you want to download the docker image now? [y/n]"
+read DOWNLOAD
+if [ "$DOWNLOAD" = "y" ]; then
+    echo "To download the docker image, you should have a GitHub token with read:packages permission to the repository."
+    echo "Please enter your GitHub username:"
+    read -s USERNAME
+    echo "Please enter your GitHub token:"
+    read -s GITHUB_TOKEN
+    echo "$GITHUB_TOKEN" | docker login ghcr.io -u $USERNAME --password-stdin
+    # check if the login was successful
+    if [ $? -ne 0 ]; then
+        echo -e "\e[31mDocker login failed. Please check your GitHub token and username.\e[0m"
+        echo 'To download the docker image, login first: "echo "GITHUB_TOKEN" | docker login ghcr.io -u USERNAME --password-stdin"'
+        echo 'Then download the docker image: "docker pull ghcr.io/sib-mmg/qbind_docker:latest"'
+    else
+        echo "Docker login successful. Downloading the docker image..."
+        docker pull ghcr.io/sib-mmg/qbind_docker:latest
+        if [ $? -ne 0 ]; then
+            echo -e "\e[31mDocker image download failed. Please check your internet connection and try again.\e[0m"
+          echo 'To download the docker image, login first: "echo "GITHUB_TOKEN" | docker login ghcr.io -u USERNAME --password-stdin"'
+          echo 'Then download the docker image: "docker pull ghcr.io/sib-mmg/qbind_docker:latest"'
+        else
+            echo -e "\e[32mDocker image downloaded successfully.\e[0m"
+        fi
+    fi
+else
+    echo 'To download the docker image, login first: "echo "GITHUB_TOKEN" | docker login ghcr.io -u USERNAME --password-stdin"'
+    echo 'Then download the docker image: "docker pull ghcr.io/sib-mmg/qbind_docker:latest"'
+fi
+
+echo
+
+PIPELINES=$(cd "$(dirname "$0")"; pwd)
+echo "Pipelines location: $PIPELINES"
+echo
+
+mkdir -p $PIPELINES/data
+
+###################################
+##   Create change-paths file    ##
+###################################
+
+if [ -e "$PIPELINES/change-paths" ]; then
+  echo "Change-paths files are already present at $PIPELINES/."
+  echo "Overwritting."
+  echo
+fi
+
+cat > $PIPELINES/change-paths <<EOF
+
+#!/bin/sh
+
+if [ "$(uname)" = "Darwin" ]; then
+  sed -i '' "s#SETPROJECTPATH#$PIPELINES#g" $PIPELINES/test/run_test.sh
+  sed -i '' "s#SETNEXTFLOWPATH#$NEXTFLOW#g" $PIPELINES/test/run_test.sh
+else
+  sed -i "s#SETPROJECTPATH#$PIPELINES#g" $PIPELINES/test/run_test.sh
+  sed -i "s#SETNEXTFLOWPATH#$NEXTFLOW#g" $PIPELINES/test/run_test.sh
+fi
+
+EOF
+
+chmod a+x $PIPELINES/change-paths
+
+###################################
+## Create change-paths-back file ##
+###################################
+
+cat > $PIPELINES/change-paths-back <<EOF
+
+#!/bin/sh
+
+if [ "$(uname)" = "Darwin" ]; then
+  sed -i '' "s#$PIPELINES#SETPROJECTPATH#g" $PIPELINES/test/run_test.sh
+  sed -i '' "s#$NEXTFLOW#SETNEXTFLOWPATH#g" $PIPELINES/test/run_test.sh
+else
+  sed -i "s#$PIPELINES#SETPROJECTPATH#g" $PIPELINES/test/run_test.sh
+  sed -i "s#$NEXTFLOW#SETNEXTFLOWPATH#g" $PIPELINES/test/run_test.sh
+fi
+
+EOF
+
+chmod a+x $PIPELINES/change-paths-back
+
+###################################
+##         End of script         ##
+###################################
+
+echo "--------------------------------------------------------------------"
+echo
+echo "A shell script has been created at: $PIPELINES/change-paths"
+
+RUN=""
+while [ "$RUN" != "y" ] && [ "$RUN" != "n" ]
+do
+  printf "You can run it to change paths and use the pipelines. Do you want to run it now? [y/n] "
+  read RUN
+  if [ "$RUN" = "y" ]
+  then
+    bash $PIPELINES/change-paths
+  fi
+done
+
+cat<<EOF
+
+Documentation can be found in the doc directory.
+
+Please run bash ./test/run_test.sh to check your installation.
+
+====================================================================
+
+EOF

@@ -1,0 +1,11 @@
+chain_id,author_residue_number,chem_comp_id,to,from,type,close_to
+A,147,MET,M,,Expression tag,
+A,,MET,M,,Initiating methionine,
+A,,GLY,G,,Expression tag,
+A,,SER,S,,Expression tag,
+A,,HIS,H,,Expression tag,
+A,,LEU,L,,Expression tag,
+A,,VAL,V,,Expression tag,
+A,,PRO,P,,Expression tag,
+A,,ARG,R,,Expression tag,
+A,,SEP,S,,Expression tag,
