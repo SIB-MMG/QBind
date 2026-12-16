@@ -938,7 +938,7 @@ process calculate_EDIAm {
     // Get the density map using density-fitness
 
     label 'withdocker'
-    label 'slurm_job'
+    // label 'slurm_job'
     tag "${pdb_id}"
     errorStrategy 'ignore'
 

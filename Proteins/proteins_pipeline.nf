@@ -255,7 +255,7 @@ process calculate_pss {
     // Run PSS using the list of complexes and chains (remove those not working)
 
     label 'withdocker'
-    label 'slurm_job'
+    // label 'slurm_job'
     tag "${uniprot_id}"
     errorStrategy 'ignore'
 
@@ -385,7 +385,7 @@ process get_activity {
     // For each molecule, determine if it is active or not
 
     label 'withdocker'
-    label 'slurm_job'
+    // label 'slurm_job'
     tag "${uniprot_id}"
     errorStrategy 'ignore'
 

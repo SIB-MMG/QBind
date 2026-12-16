@@ -1,0 +1,16 @@
+**/.nextflow*
+**/work
+**/.DS_Store
+**/batch.list
+
+change-paths*
+
+data
+
+**/*.html
+
+**/update*log
+
+test/3czv
+test/AZM
+test/Q8N1Q1

@@ -1,6 +1,6 @@
 #!/bin/bash
-# version 11.02.26
-# @Marine Bugnon
+# version 16.12.26
+# @Marine Mathieu-Bugnon
 
 # check if has run change-paths
 

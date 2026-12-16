@@ -1,4 +1,4 @@
-# 3D-BioInfo - Protein-ligand interactions
+# QBind
 
 The ligand-protein interactions constitute the third activity of the 3D-BioInfo community.  
 
@@ -27,13 +27,15 @@ Run the install bash script to check for Nextflow and Docker, optionally log in 
 If you do not download the docker image during the installation, you must create a GitHub token for this repository, with read-write:packages permission:
 <pre>
 <code>echo "$GITHUB_TOKEN" | docker login ghcr.io -u USERNAME --password-stdin</code>
-<code>docker pull ghcr.io/sib-mmg/3dbioinfo:latest</code>
+<code>docker pull ghcr.io/sib-mmg/qbind_docker:latest</code>
 </pre>
 
 Run the test bash script to check if the pipelines are running correctly.
 <pre>
 <code>bash ./test/test.sh</code>
 </pre>
+
+If you want to use slurm for high demanding processes, uncomment <code>label 'slurm_job'</code> lines in [complexes_pipeline.nf](./Complexes/complexes_pipeline.nf) and [proteins_pipeline.nf](./Proteins/proteins_pipeline.nf).
 
 ## Usage
 
